@@ -15,3 +15,4 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D7 | 2026-12-31 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
 | D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | `codex` through the skill's `review_agent.py` (harness setting; it wins over any other entry here). |
 | D9 | 2026-12-31 | Publishing | - | No GitHub release and no change to the repo's visibility: the run ends at a built and verified release zip. |
+| D10 | 2026-12-31 | Phase handoff | local checkpoint or push | The unattended harness explicitly requests a commit and push to main at the phase boundary. D9 remains in force. |

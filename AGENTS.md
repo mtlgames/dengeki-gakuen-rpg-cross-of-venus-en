@@ -4,6 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root; build, warp and release arrive with their phases, see docs/status.md)
 - Build:    `python -X utf8 tools/build.py`    -> build/dengeki_en.nds (checks the dump against `rom.sha1` first)
+- Marker:   `python -X utf8 tools/marker.py --check` -> build/marker.nds, cold boots and width gate (docs/re/marker.md)
 - Check:    `python -X utf8 tools/check.py`    (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dengeki_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Doctor:   `python -X utf8 tools/doctor_check.py` (setup check; smokes the original dump)

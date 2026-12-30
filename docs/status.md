@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started (phase 4 Extract done 2026-12-31). The current build is Japanese.
+- **Phase:** 6. Translate, not started (phase 5 passed 2026-12-31). The normal build is still Japanese. The marker ROM is for QA only.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), guard canary blocked, smoke boot route `tools/routes/boot.txt` reaches first dialogue (~2,100 frames).
   - Phase 1 (research and recon): full RE notes recorded in `docs/re/README.md`, `docs/re/rom_map.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -18,7 +18,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - FMV playback (`VoiceDebugTest`): `opening.mods`, `ending.mods`, and `warp01.mods` inspected and documented in `docs/re/graphics.md` (no spoken dialogue lines; `warp*.mods` have baked-in zooming JP title/keyword tunnels).
   - Phase 3 (identity build): `python -X utf8 tools/build.py --identity` rebuilt 579 packs and recompressed all 12,820 entries, including 234 IFB scripts, 597 MOJI tables and both battle text tables. NitroFS rebuild matched all 134,217,728 bytes (SHA-1 `fd947cdb785bd793379babed47a8196d8a6c4d5c`, 22.8 s). Cold-boot smoke passed through name entry to Kizuna's first dialogue (`work/qa/smoke/final.png`). Keep this target independent of translation edits.
   - Phase 4 (extract): `python -X utf8 tools/extract.py --check` passed. 54,918 slots in five `script/*.tsv` files roundtrip through `tbl/jp.tbl` and `tbl/banner.tbl` (1,113,691 payload bytes). The scan of 15,243 blocks found no unexplained kana or name hits. See `docs/re/extraction.md` for row keys, protected fields and control codes.
-- **Next:** phase 5. Keep `--identity` independent. Build a marker target from the original ROM using the slot readers and `tools/text_formats.py`. Respect `kind=data`, including Japanese effect and card keys. Verify provisional box groups and exclusions in-game, measure pixel widths with cold-boot shots and pass the skill's `boxes.py` gate before translation. Plan the horizontal novel renderer, name/password grid and ARM9 relocations. Handle the separate DS banner CRC when editing titles.
+  - Phase 5 (engine spike and markers): `python -X utf8 tools/marker.py --check` exited 0. `build/marker.nds` took 13.0 s, SHA-1 `013f5792362137dccd000b32c9c2e3c45925de8c`. 13,028 in-game probes plus six DS titles, 57 measured groups, 59/59 scenes, smoke and printable ASCII passed. `boxes.py` reported zero problems. `tools/check.py --slow` passed all 24 tests. See [marker.md](re/marker.md) and [boxes.tsv](boxes.tsv) for per-row constraints, joined strings, horizontal novel pages, ARM9 relocation and new debug routes. Proof is under `work/qa/marker/`. The shots sample each layout. They do not prove every string in play.
+- **Next:** phase 6. Set up batch tooling, glossary, story and independent review gates plus the graphics inventory and redraws. Use `tools/marker.py` group and width rules alongside the original script columns. Preserve the 41,851 data slots and inspect the 33 additional exclusions. Review the 147 JP strings exceeding the English budgets before fitting translations. Coordinate the name/password grid with its artwork and the reader control orientation. Keep `--identity` and the phase 5 marker build independent of translation edits. Use Codex for independent review per D8.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`) is not checked, since this ran unattended; scripted input works.

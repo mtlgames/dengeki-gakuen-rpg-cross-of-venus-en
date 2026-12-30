@@ -494,6 +494,9 @@ L.on_frame(function(n)
     if sys == "Menu_Logo" then
       local sc = SCENES[SCENE]
       if sc.setup then sc.setup(fields) end
+      if PARTY then
+        set_gd_int(fields, 36, 0x7ff)
+      end
       local ok, err = set_scene_stack(fields, sc.boot, sc.ev or sc.boot, sc.ev_int)
       if not ok then error("warp.lua: set_scene_stack(" .. sc.boot .. ") failed: " .. tostring(err)) end
       if not sc.queue then queued = true end
@@ -516,11 +519,39 @@ L.on_frame(function(n)
       L.log("QUEUE " .. SCENE .. " frame " .. n)
     end
   end
+  -- Optional extensions follow the scene's normal input queue.
+  if warped and queued and EXTRA then
+    for count, key in EXTRA:gmatch("(%d+)%s+([%w%-]+)") do
+      L.press(key, tonumber(count))
+    end
+    EXTRA = nil
+  end
+  -- Ten-byte CardStatus records observed before/after buying two cards.
+  if CARDS and n == 200 then
+    local ids = GROW and {1, 301, 302, 303, 304, 305, 306, 307, 308} or {201, 301, 1, 2, 3, 4, 5}
+    for i, id in ipairs(ids) do
+      local p = 0x020c3f44 + (i-1)*10
+      w16(p, id)
+      w16(p+4, 0x401)
+    end
+  end
+  -- Map000_04 tests 2044/2047 for Youko. Flag 490 skips her introduction.
+  if YOUKO and n == 470 then
+    for _, bit in ipairs({2044, 2047, 490}) do set_gd_flag_bit(fields, bit) end
+  end
+  if YOUKO and n > 600 and gd_int(fields,4)==36 and gd_int(fields,5)==36 then
+    set_gd_int(fields,4,48)
+    set_gd_int(fields,5,20)
+    set_gd_int(fields,6,0)
+    set_gd_int(fields,7,48*16)
+    set_gd_int(fields,8,20*16)
+  end
   if warped and queued and not hopped and fields ~= 0 then
     local sc = SCENES[SCENE]
     if sc.hop_slot0_intern then
       if find_str_id("Menu_EnvSetting") ~= nil then
         local ok, err = set_scene_hop(fields, sc.hop_slot0_intern, sc.hop_slot0_intern, sc.boot, sc.boot)
+        if not ok and n % 100 == 0 then L.log("HOP_WAIT " .. err) end
         if ok then
           hopped = true
           L.log("HOP_INTERN " .. sc.hop_slot0_intern .. " frame " .. n)
@@ -571,3 +602,14 @@ L.on_frame(function(n)
     end
   end
 end)
+
+-- Force a drop at the start of the three-slot results loop (--debugger).
+if DROP then
+  L.on_exec(0x0207629c, function()
+    local battle = u32(0x020f80ac)
+    if battle >= 0x02000000 and battle < 0x023fff00 then
+      w16(battle + 0x3c, DROP)
+      L.log("DROP " .. DROP)
+    end
+  end)
+end

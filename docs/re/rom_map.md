@@ -37,7 +37,7 @@ Autoload blocks (12 bytes each at `arm9 + 0xb9580`):
 - **NitroFS / ROM space:** ~5.61 MiB free between `0x7a64de0` and `0x8000000`. All `.pack` files and standalone data files can be freely rebuilt and resized via NitroFS (`ndsrom.py save()`).
 - **Hook RAM (Main RAM for ARM9 code/width tables):**
   - `0x020f8760` (`static_bss_end` / Main RAM arena lo) is referenced in only **2 places** in ARM9: `0x02000bb0` (`ModuleParams + 0x10`) and `0x02005d58` (`OS_GetInitArenaLo` literal).
-  - Following `platform-nds.md`, any resident ARM9 hook code/data (e.g., VWF width table + novel horizontal renderer) should be added as a 3rd autoload block loaded at `0x020f8760` with `0x02000bb0` and `0x02005d58` raised to `0x020f8760 + hook_size` (aligned to `0x20`).
+  - The marker build adds a third autoload block at `0x020f8760` and raises **only** `0x02005d58` to its 32-byte-aligned end. Keep `0x02000bb0` unchanged. The BSS clear at `0x020008a8` runs after autoload and would erase the new block. See [marker.md](marker.md).
   - Note: zero runs inside `arm9.bin` (e.g. `0x020aa8c8..0x020aacf0`, `0x428` bytes) are NOT assumed free without write-watch/xref proof; use the autoload arena mechanism instead.
 
 ## 3. NitroFS File Inventory (**verified** — 3,000 files, all flat in `/data`)

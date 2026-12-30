@@ -1,0 +1,58 @@
+group	wrap	line_max	shot	note
+dialogue	self	36	work/qa/marker/states/ch01.png	3 I14712 x16..232. Cap line three at 34 before the arrow at x228.
+map	none	38	work/qa/marker/states/menu_item.png	1 I31259 x20..248 on the red location strip.
+choice	none	12	work/qa/marker/travel/final.png	1 I13284 Youko's travel selector, x92..164 between the pointer and equal right margin.
+speaker	none	18	work/qa/marker/states/ch01.png	1 I41216 x16..124 inside the 130 px nameplate.
+debug	px	33	work/qa/marker/states/debug_menu.png	1 I03388 x50..248. Battle setup uses x34. Longer JP diagnostics extend beyond the screen.
+cursor	none	2	work/qa/marker/states/debug_menu.png	1 46 x30..42 before the debug selection.
+fighter	none	14	work/qa/marker/levelup.png	1 A00006 x14..98 before the result suffix.
+battle-name	none	26	work/qa/marker/attack.png	1 B00353 x50..206 inside the centred attack banner.
+battle-Item	none	30	work/qa/marker/loot.png	1 B00217 x14..194 above the result suffix. Also 31 bytes before NUL.
+battle-result	px	20	work/qa/marker/levelup.png	1 A00013 x98..218 after reserving 14 for a name. Item results use a separate second line.
+drop	none	16	work/qa/marker/loot.png	1 A00016 Second row after item and <br>. Keep the combined message at 50 bytes.
+default	none	8	work/qa/marker/player.png	1 I42462 Eight cells for the fallback player name in a joined result.
+quote	px	1	work/qa/marker/buy/f000680.png	1 2 One ASCII opener before a selected item or typed name. JP uses a double-width quote.
+confirm	px	18	work/qa/marker/boot/f001610.png	1 I09644 Name check reserves the opener and five double-width letters.
+purchase	stored	28	work/qa/marker/buy/f000680.png	2 I08747 One closing quote beside the item then a new line above Yes and No.
+input	none	36	work/qa/marker/states/name_entry.png	1 I09614 Centred x20..236 above the typed name.
+slot	px	30	work/qa/marker/states/save_screen.png	1 I09820 x40..220 beside the slot number. Allow for the level column on a used save.
+slot-prefix	none	8	work/qa/marker/load/final.png	1 I09864 Centred slot label followed by a one-digit slot number.
+slot-action	none	22	work/qa/marker/load/final.png	1 I09865 Same row after the slot number. 31 combined cells.
+notice	px	32	work/qa/marker/states/card_menu.png	3 I00264 x20..212. Also cap smaller question boxes at 32, reserve a row for buttons.
+award	px	28	work/qa/marker/states/zukan_book.png	3 I11201 x32..200 inside the inset frame, arrow at x220.
+casino	px	34	work/qa/marker/states/minigame_3.png	3 I11977 x20..224 with arrow at x236.
+key-name	none	30	work/qa/marker/key/final.png	1 I42496 x32..212 inside the wide key item field.
+key-desc	stored	36	work/qa/marker/key/final.png	2 I42497 x24..240 below key items.
+Gakuen_Bunko	stored	36	work/qa/marker/states/bookshelf.png	3 I08430 x16..232 below chapter spines.
+Gakuen_TanpenSelect	none	36	work/qa/marker/states/tanpen_select.png	1 I08887 x16..232 below the story spines.
+Gakuen_Tutorial	none	30	work/qa/marker/states/tutorials.png	1 I09030 x36..216 before scrollbar. Repeat heading also shown on bottom.
+Menu_MemberSelect	none	36	work/qa/marker/states/menu_formation.png	1 I09556 x20..236 between party rows.
+Menu_Status	none	10	work/qa/marker/friend/f001650.png	1 I10115 x74..134 under helper statistics.
+zukan	none	12	work/qa/marker/states/zukan_char.png	1 I11383 x140..212 in the empty voice control.
+credits	px	40	work/qa/marker/states/ending.png	1 I10649 x8..248 centred. Avoid the outer 8 px even for long staff lines.
+level	stored	34	work/qa/marker/lvl/final.png	2 I09479 x32..236 below the stat list.
+type	none	8	work/qa/marker/ability/final.png	1 I08668 After 24 cells of card title in a 36-cell line.
+digit	none	2	work/qa/marker/growth/f000890.png	1 52 x178..190 in growth points column. Keep digits numeric.
+card-join	px	12	work/qa/marker/growth/final.png	2 I00335 Up to 8 after card name, BR then 12 before the points.
+card-points	px	16	work/qa/marker/growth/final.png	1 I00336 After 12 cells of label and 2 of points.
+card-confirm	none	30	work/qa/marker/growth/f000980.png	1 I00329 x38..218 over buttons in the lower inset.
+filter	none	22	work/qa/marker/stock2/final.png	1 I00376 x60..192 before the filter panel edge at x200.
+novel	stored	38	work/qa/marker/states/novel_reader.png	13 M06745 x14..242, y6..186, 14 px pitch. One LF-delimited page per MOJI slot.
+books	px	31	work/qa/marker/book/f000770.png	1 M00018 x33..219 before the encyclopedia scrollbar.
+CharacterList	none	31	work/qa/marker/charlist/f000620.png	1 M00880 x36..222 between the pointer and scrollbar.
+CardList	px	22	work/qa/marker/cards/f000580.png	1 M10948 x20..152 before price. Also x36..168 in growth before the points.
+character	none	32	work/qa/marker/states/zukan_char.png	1 M00982 x24..216 under character name.
+series	none	32	work/qa/marker/states/zukan_char.png	1 M00983 x24..216 under series.
+profile	stored	22	work/qa/marker/states/zukan_char.png	6 M00984 x24..156 to the left of the portrait.
+book-title	stored	36	work/qa/marker/book/final.png	2 M02192 x24..240 above cover.
+author	none	20	work/qa/marker/book/final.png	1 M02193 x24..144 to the left of the cover.
+illustrator	stored	20	work/qa/marker/book/final.png	3 M02194 x24..144 below the author.
+synopsis	stored	38	work/qa/marker/book/final.png	6 M02195 x20..248 on lower page.
+card-name	none	36	work/qa/marker/states/zukan_card.png	1 M04047 x20..236 above the encyclopedia card.
+card-description	px	34	work/qa/marker/states/zukan_card.png	3 M04048 x24..228 below the encyclopedia card.
+shop-name	px	24	work/qa/marker/ability2/final.png	1 M09348 x36..180 on upper list and x16..160 before type on lower screen.
+shop-description	px	34	work/qa/marker/ability2/final.png	3 M09349 x16..220 below type. Four rows total including title.
+skill-name	px	20	work/qa/marker/states/menu_waza.png	1 M11376 x40..160 before LV.
+skill-description	stored	36	work/qa/marker/states/menu_waza.png	2 M11377 x24..240 below skills.
+item-name	none	20	work/qa/marker/buy/f000580.png	1 M11432 x32..152 before price. Also used in pause inventory.
+item-description	stored	36	work/qa/marker/states/menu_item.png	2 M11433 x24..240 under list. Shop starts at x16.

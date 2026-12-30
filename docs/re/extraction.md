@@ -32,6 +32,8 @@ The following are provisional display decisions based on pool context and table 
 - Card records have 16 fields. Names and descriptions are fields 0 and 1. Fields 3 and 4 contain attribute and type keys shared with IFB code such as `getAttributeDisp` and shop icon selection. Field 10 has a sentinel `テーマ` used by `isExistUnitCardTheme`. Actual theme names are display candidates. Check the card screens for direct rendering of any keys and use translated display labels if needed.
 - MOJI protects asset lists, filenames, numeric stats, `NODATA` and the name-entry grid. Change the grid with the keyboard code and art. Keep the two ARM9 format strings intact.
 
+For the phase 5 display assignments and additional exclusions see [marker.md](marker.md). Use the marker classifier alongside the original inventory for translation batches.
+
 ## Coverage and limits
 
 The readers account for all 234 IFBs, 597 MOJI tables and two battle tables, including empty entries. They reconstruct entire members byte for byte. MOJI pointers must account for consecutive NUL-terminated records up to EOF. ARM9 targets are checked independently against three padded ranges, with a byte-aligned scan for extra or interior pointers. The banner reader checks every field's padding.
