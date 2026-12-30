@@ -1,4 +1,4 @@
-# Name tables: JP = English = shorter form for narrower lists (tools/names.py picks the longest that fits).
+# Name tables: JP = English, one full form everywhere. A list too narrow for it uses the letters of tools/narrow.py.
 # JP is NFKC-normalised, spaces removed, line break "/". English line break "/" only where the JP has one.
 # --- attacks, skills
 兜割 = Helm Splitter
@@ -63,7 +63,7 @@
 血液逆流 = Blood Reversal
 黒色の双翼 = Jet-Black Wings
 衛星光波 = Satellite Beam
-科学では説明できないもの = What Science Can't Explain = Beyond Science
+科学では説明できないもの = What Science Can't Explain
 泣くと強くなる = Tears Make Me Stronger
 緊急事態発生 = Emergency!
 ダンボールハウス = Cardboard House
@@ -75,7 +75,7 @@
 氷柱 = Icicle
 氷刺 = Ice Spike
 氷弾 = Ice Bullet
-科学の音に凍てつく影 = Shadow Frozen by Science's Sound = Science-Frozen Shadow
+科学の音に凍てつく影 = Shadow Frozen by Science's Sound
 かみつき = Bite
 自爆 = Self-Destruct
 バブルルート = Babel Root
@@ -122,7 +122,6 @@
 雪の女王 = Snow Queen
 節制 = Temperance
 凍れる魔女 = Frozen Witch
-エメメンツィア = Emerenzia
 マクスウェル = Maxwell
 コウとクー = Ko and Ku
 雷華夢想・翔破 = Raika Muso: Shoha
@@ -130,9 +129,9 @@
 かまいたち = Kamaitachi
 フォルテシモ = Fortissimo
 フォルテッシモ = Fortissimo
-フランク王国の車輪刑 = Frankish Breaking Wheel = Frankish Wheel
+フランク王国の車輪刑 = Frankish Breaking Wheel
 カーテンフォール = Curtain Fall
-猫子の援護射撃 = Nekoko's Covering Fire = Nekoko's Cover Fire
+猫子の援護射撃 = Nekoko's Covering Fire
 V-Sw = V-Sw
 人体穿孔機 = Human Perforator
 まーちゃんの包丁 = Maa-chan's Knife
@@ -144,14 +143,10 @@ V-Sw = V-Sw
 祝福魔術 = Blessing Magic
 魔滅の声 = Sheol Fear
 後白河の威光 = Goshirakawa's Glory
-後白河法皇 = Cloistered Emperor Goshirakawa
 死神の唄 = Reaper's Song
-死神の鎌 = Reaper's Scythe
 ベアトリーチェの微笑み = Beatrice's Smile
 霧 = Mist
-ヨルガスミ = Night Haze
 びんかんソーセージ = Sensitive Sausage
-食害 = Devouring Blight
 エデンの恍惚 = Ecstasy of Eden
 異界へ導く鈴 = Bell to the Otherworld
 ドジっ娘台風 = Klutzy Girl Typhoon
@@ -166,7 +161,6 @@ V-Sw = V-Sw
 小さな国の救世主 = Savior of a Small Country
 白銀の微笑み = Silver Smile
 超回復 = Super Recovery
-死者蘇生 = Raise the Dead
 タイムタイム = Time Time
 《核》 = <<Core>>
 ビアトリスの本 = Beatrix's Book
@@ -183,13 +177,11 @@ V-Sw = V-Sw
 竜宮流房術の会得書 = Ryugu Bedchamber Arts
 罪歌 = Saika
 秘めた想い = Hidden Feelings
-エンジェルブレイド = Angel Blade
 万象之剣 = Sword of All Creation
 鳴神尊 = Narukami-no-Mikoto
 ジャバウォック = Jabberwock
-金焔イグニス・アウルム = Golden Flame Ignis Aurum = Ignis Aurum
+金焔イグニス・アウルム = Golden Flame Ignis Aurum
 生命の輝石 = Radiant Stone of Life
-輝石 = Radiant Stone
 ドゥリンダルテ = Durindarte
 シドの剣 = Sword of Sid
 神銀鋼 = Divine Silver Steel
@@ -200,16 +192,13 @@ V-Sw = V-Sw
 振り子のピアス = Pendulum Earring
 テンとトエ = Ten and Toe
 幸運招来 = Beckoning Fortune
-幸福招来 = Beckoning Happiness
 相馬広香のお弁当 = Hiroka Soma's Lunchbox
 夜の王 = King of the Night
-ロクシェ空軍の腕章 = Roxche Air Force Armband = Roxche Armband
+ロクシェ空軍の腕章 = Roxche Air Force Armband
 冥海のマスク = Mask of the Dark Sea
 美亜の尻尾 = Mia's Tail
 龍也のノートパソコン = Tatsuya's Laptop
-谷崎の特攻服 = Tanizaki's Biker Coat
 電波遮断 = Signal Jammer
-サブマリンガール = Submarine Girl
 ユメヲタツホノオ = Flame That Severs Dreams
 # --- card themes
 超能力 = Superpowers
@@ -458,40 +447,40 @@ E.G.コンバット = E.G. Combat
 いぬかみっ! = Inukami!
 いぬかみっ!EXわん! = Inukami! EX Woof!
 イリスの虹 = Iris's Rainbow
-イリヤの空、UFOの夏 = Iriya no Sora, UFO no Natsu = Iriya no Sora
-イリヤの空 = Iriya no Sora
+イリヤの空、UFOの夏 = Iriya no Sora, UFO no Natsu
+イリヤの空 = Iriya no Sora, UFO no Natsu
 インフィニティ・ゼロ = Infinity Zero
 インフィニティ・ゼロ/冬〜whitesnow = Infinity Zero/Winter ~white snow
 ヴァルプルギスの後悔 = Walpurgis's Regret
 ヴぁんぷ! = Vamp!
 ウィザーズ・ブレイン = Wizard's Brain
-ウェスタディアの双星 = Twin Stars of Westadia = Westadia's Twin Stars
+ウェスタディアの双星 = Twin Stars of Westadia
 ウェスタディアの双星/真逆の英雄登場の章 = Twin Stars of Westadia/Enter the Opposite Heroes
 うさぎの映画館 = The Rabbit Cinema
 海をみあげて = Looking Up at the Sea
-嘘つきみーくんと壊れたまーちゃん = Lying Mii-kun and Broken Maa-chan = Mii-kun & Maa-chan
-嘘つきみーくん壊れたまーちゃん = Lying Mii-kun, Broken Maa-chan = Mii-kun & Maa-chan
-みーくんとまーちゃん = Mii-kun & Maa-chan
+嘘つきみーくんと壊れたまーちゃん = Lying Mii-kun and Broken Maa-chan
+嘘つきみーくん壊れたまーちゃん = Lying Mii-kun and Broken Maa-chan
+みーくんとまーちゃん = Lying Mii-kun and Broken Maa-chan
 A/Bエクストリーム = A/B Extreme
 A/Bエクストリーム/CASE-314[エンペラー] = A/B Extreme/CASE-314 [Emperor]
 Fエフ = F
-オオカミさんと七人の仲間たち = Ookami-san & Her Seven Companions = Ookami-san
-オオカミさん = Ookami-san
+オオカミさんと七人の仲間たち = Ookami-san & Her Seven Companions
+オオカミさん = Ookami-san & Her Seven Companions
 狼と香辛料 = Spice and Wolf
 想いはいつも線香花火 = Love Is Always a Sparkler
 お留守バンシー = House-Sitting Banshee
-俺の妹がこんなに可愛いわけがない = My Little Sister Can't Be This Cute = My Little Sister
-僕の妹がこんなに可愛いわけがない = My Little Sister Can't Be This Cute = My Sister Can't Be This Cute
-俺の妹 = My Little Sister
+俺の妹がこんなに可愛いわけがない = My Little Sister Can't Be This Cute
+僕の妹がこんなに可愛いわけがない = My Little Sister Can't Be This Cute
+俺の妹 = My Little Sister Can't Be This Cute
 陰陽ノ京 = Capital of Yin and Yang
 Kaguya = Kaguya
 Kaguya/〜月のウサギの銀の箱舟〜 = Kaguya/~Silver Ark of the Moon Rabbit~
 かぐや日記 = Kaguya Diary
 かぐや日記/〜GIRLmeetsBOYfromAKITSUSHIMA〜 = Kaguya Diary/~GIRL meets BOY from AKITSUSHIMA~
 カクレヒメ = Hidden Princess
-夏月の海に囁く呪文 = Spell Whispered to the Summer Sea = Spell to the Summer Moon Sea
+夏月の海に囁く呪文 = Spell Whispered to the Summer Sea
 カスタムチャイルド = Custom Child
-学校を出よう! = Let's Get Out of School! = Let's Escape School!
+学校を出よう! = Let's Get Out of School!
 哀しみキメラ = Chimera of Sorrow
 彼女は帰星子女 = She's a Star Returnee
 彼女はQ(クイーン) = She Is Q (Queen)
@@ -507,27 +496,27 @@ Kaguya/〜月のウサギの銀の箱舟〜 = Kaguya/~Silver Ark of the Moon Rab
 キーリ = Kieli
 キーリ/死者たちは荒野に眠る = Kieli/The Dead Sleep in the Wilderness
 機械仕掛けの蛇奇使い = The Clockwork Snake Handler
-機械じかけの竜と偽りの王子 = Clockwork Dragon & False Prince = Clockwork Dragon
-機械じかけの竜 = Clockwork Dragon
-騎條エリと緋色の迷宮 = Eri Kijo & the Scarlet Labyrinth = Eri & Scarlet Labyrinth = The Scarlet Labyrinth
+機械じかけの竜と偽りの王子 = Clockwork Dragon & False Prince
+機械じかけの竜 = Clockwork Dragon & False Prince
+騎條エリと緋色の迷宮 = Eri Kijo & the Scarlet Labyrinth
 奇蹟の表現 = Expression of Miracles
 キノの旅 = Kino's Journey
 キノの旅/theBeautifulWorld = Kino's Journey/the Beautiful World
-きみと歩くひだまりを = Walking the Sunlight with You = Walks in the Sun
+きみと歩くひだまりを = Walking the Sunlight with You
 君のための物語 = A Story for You
 吸血鬼のおしごと = A Vampire's Work
 吸血鬼のひめごと = A Vampire's Secret
-麒麟は一途に恋をする = The Kirin Loves Single-Mindedly = The Lovestruck Kirin
+麒麟は一途に恋をする = The Kirin Loves Single-Mindedly
 銀色のオリンシス = Silver Olynssis
 銀色ふわり = Softly Silver
-銀槌のアレキサンドラ = Alexandra of the Silver Hammer = Silver Hammer Alexandra = Hammer of Alexandra
+銀槌のアレキサンドラ = Alexandra of the Silver Hammer
 クリス・クロス = Criss Cross
 クリス・クロス/混沌の魔王 = Criss Cross/The Demon King of Chaos
 Xトーク = X-Talk
 X(クロス)トーク = X (Cross) Talk
-皇帝ペンギンが翔んだ空 = The Sky Emperor Penguins Flew = Where Emperor Penguins Flew
+皇帝ペンギンが翔んだ空 = The Sky Emperor Penguins Flew
 サインをつかめ! = Catch the Sign!
-桜田家のヒミツ = The Sakurada Family Secret = Sakurada Family Secret = Sakuradas' Secret
+桜田家のヒミツ = The Sakurada Family Secret
 桜田家のヒミツ/〜お父さんは下っぱ戦闘員〜 = The Sakurada Family Secret/~Dad Is a Lowly Henchman~
 座敷童にできるコト = What a Zashiki-warashi Can Do
 さよならピアノソナタ = Goodbye Piano Sonata
@@ -543,8 +532,8 @@ C3-シーキューブ- = C3 -C-Cube-
 シゴフミ/〜StoriesofLastLetter〜 = Shigofumi/~Stories of Last Letter~
 獅子の玉座[レギウス] = The Lion's Throne [Regius]
 獅子の玉座<レギウス> = Lion's Throne <Regius>
-司書とハサミと短い鉛筆 = Librarian, Scissors, Short Pencil = Librarian & Short Pencil = Librarian and Scissors
-しにがみのバラッド。 = Ballad of a Shinigami. = Shinigami's Ballad.
+司書とハサミと短い鉛筆 = Librarian, Scissors, Short Pencil
+しにがみのバラッド。 = Ballad of a Shinigami.
 シフト = Shift
 シフト/-世界はクリアを待っている- = Shift/-The World Awaits Completion-
 灼眼のシャナ = Shakugan no Shana
@@ -553,8 +542,8 @@ C3-シーキューブ- = C3 -C-Cube-
 シュプルのおはなし = Tales of Spur
 シュプルのおはなし/Grandpa'sTreasureBox = Tales of Spur/Grandpa's Treasure Box
 シリアスレイジ = Serious Rage
-私立!三十三間堂学院 = Private! Sanjusangendo Academy = Sanjusangendo Academy
-私立三十三間堂学院 = Private Sanjusangendo Academy = Sanjusangendo Academy
+私立!三十三間堂学院 = Private! Sanjusangendo Academy
+私立三十三間堂学院 = Private! Sanjusangendo Academy
 新フォーチュン・クエスト = New Fortune Quest
 新・フォーチュン・クエスト = New Fortune Quest
 新フォーチュン・クエスト/白い竜の飛来した街 = New Fortune Quest/The Town Where the White Dragon Came
@@ -565,9 +554,9 @@ C3-シーキューブ- = C3 -C-Cube-
 ストップ☆まりかちゃん = Stop☆Marika-chan
 世界の中心、針山さん = Hariyama, Center of the World
 世界は悪魔で満ちている? = Is the World Full of Devils?
-世界平和は一家団欒のあとに = World Peace After Family Time = World Peace
-世界平和は一家団欒の後に = World Peace After Family Time = World Peace
-世界平和 = World Peace
+世界平和は一家団欒のあとに = World Peace After Family Time
+世界平和は一家団欒の後に = World Peace After Family Time
+世界平和 = World Peace After Family Time
 絶世少女ディフェンソル = Peerless Girl Defensor
 閉じられた世界 = The Closed World
 絶望系/閉じられた世界 = Despair Type/The Closed World
@@ -577,14 +566,14 @@ C3-シーキューブ- = C3 -C-Cube-
 想刻のペンデュラム = Pendulum of Engraved Memories
 ソウル・アンダーテイカー = Soul Undertaker
 そらいろな = Sorairona
-空ノ鐘の響く惑星で = On a Planet Where Sky Bells Ring = Where Sky Bells Ring
+空ノ鐘の響く惑星で = On a Planet Where Sky Bells Ring
 タイム・リープ = Time Leap
 タイム・リープ/あしたはきのう = Time Leap/Tomorrow Is Yesterday
 タザリア王国物語 = Tales of Thazaria
 DADDYFACE = DADDYFACE
-旅に出よう、滅び行く世界の果てまで。 = Let's Go, to the Dying World's End = Let's Go on a Journey = Let's Go Journeying
-旅に出よう、滅びゆく世界の果てまで。 = Let's Go, to the Dying World's End = Let's Go on a Journey = Let's Go Journeying
-旅に出よう = Let's Go on a Journey = Let's Go Journeying
+旅に出よう、滅び行く世界の果てまで。 = Let's Go, to the Dying World's End
+旅に出よう、滅びゆく世界の果てまで。 = Let's Go, to the Dying World's End
+旅に出よう = Let's Go, to the Dying World's End
 ダブル・キャスト = Double Cast
 ダブル・ブリッド = Double Brid
 ダブルブリッド = Double Brid
@@ -592,11 +581,11 @@ DADDYFACE = DADDYFACE
 断章のグリム = Fragmentary Grimm
 断章のグリム/灰かぶり = Fragmentary Grimm/Cinderella
 小さな国の救世主/なりゆき軍師の巻 = Savior of a Small Country/The Accidental Tactician
-ツァラトゥストラへの階段 = Stairway to Zarathustra = Zarathustra's Stairs
-ツァラトゥストラ = Zarathustra
+ツァラトゥストラへの階段 = Stairway to Zarathustra
+ツァラトゥストラ = Stairway to Zarathustra
 つきこい = Tsukikoi
 月の盾 = Shield of the Moon
-月と貴女に花束を = Flowers for the Moon and You = Flowers for Moon & You
+月と貴女に花束を = Flowers for the Moon and You
 土くれのティターニア = Titania of Clay
 でぃ・えっち・えぃ = D.H.A.
 ディストーション = Distortion
@@ -609,12 +598,12 @@ TETORA = TETORA
 デュラララ!! = Durarara!!
 天空のアルカミレス = Alcamires of the Heavens
 電撃!!イージス5 = Dengeki!! Aegis 5
-天国に涙はいらない = No Tears Needed in Heaven = No Tears in Heaven
+天国に涙はいらない = No Tears Needed in Heaven
 天使のレシピ = Angel's Recipe
-とある魔術の禁書目録 = A Certain Magical Index = Certain Magical Index
-藤堂家はカミガカリ = The Todo Family Is Possessed = The Possessed Todos
+とある魔術の禁書目録 = A Certain Magical Index
+藤堂家はカミガカリ = The Todo Family Is Possessed
 12DEMONS = 12 DEMONS
-時の魔法と烏羽玉の夜 = Time Magic and the Jet-Black Night = Time Magic & a Jet-Black Night
+時の魔法と烏羽玉の夜 = Time Magic and the Jet-Black Night
 骸骨ナイフでジャンプ = Jump with a Skeleton Knife
 エアリアルシティ = Aerial City
 都市シリーズ/エアリアルシティ = City Series/Aerial City
@@ -633,27 +622,27 @@ TETORA = TETORA
 とらドラ! = Toradora!
 ドリームノッカー = Dream Knocker
 ドリームノッカー/チョコの奇妙な文化祭 = Dream Knocker/Choco's Bizarre School Festival
-鳥籠荘の今日も眠たい住人たち = Sleepy Residents of Birdcage Manor = Birdcage Manor
-鳥籠荘 = Birdcage Manor
+鳥籠荘の今日も眠たい住人たち = Sleepy Residents of Birdcage Manor
+鳥籠荘 = Sleepy Residents of Birdcage Manor
 トリックスターズ = Tricksters
 9S[ナインエス] = 9S [Nine S]
 9S = 9S
 なつき☆フルスイング! = Natsuki☆Full Swing!
 なつき☆フルスイング!/ケツバット女、笑う夏希。 = Natsuki☆Full Swing!/The Butt-Bat Girl, Laughing Natsuki.
-泣空ヒツギの死者蘇生学 = Hitsugi Nakizora's Necromancy = Hitsugi's Necromancy
-七姫物語 = Tale of Seven Princesses = Seven Princesses' Tale
+泣空ヒツギの死者蘇生学 = Hitsugi Nakizora's Necromancy
+七姫物語 = Tale of Seven Princesses
 七不思議の作り方 = How to Make Seven Wonders
 二階の妖怪王女 = Upstairs Yokai Princess
 ニ四〇九階の彼女 = The Girl on the 2409th Floor
 猫の地球儀 = The Cat's Globe
 猫の地球儀/焔の章 = The Cat's Globe/Chapter of Flame
 IX = IX
-乃木坂春香の秘密 = Haruka Nogizaka's Secret = Nogizaka's Secret
+乃木坂春香の秘密 = Haruka Nogizaka's Secret
 HyperHybridOrganization = Hyper Hybrid Organization
 HyperHybridOrganization/運命の日 = Hyper Hybrid Organization/The Day of Destiny
 バウワウ! = Bowwow!
 バウワウ!/TwoDogNight = Bowwow!/Two Dog Night
-葉桜が来た夏 = Summer the Leafy Cherry Came = Summer Hazakura Came
+葉桜が来た夏 = Summer the Leafy Cherry Came
 バッカーノ! = Baccano!
 バッカーノ = Baccano!
 バッカーノ!/TheRollingBootlegs = Baccano!/The Rolling Bootlegs
@@ -672,20 +661,20 @@ BITTER×SWEETBLOOD = BITTER×SWEET BLOOD
 ひなた橋のゴーストペイン = Ghost Pain of Hinata Bridge
 火目の巫女 = Fire-Eyed Shrine Maiden
 フォーソルティアの風 = Wind of Forsaultia
-ブギーポップは笑わない = Boogiepop and Others = Boogiepop
+ブギーポップは笑わない = Boogiepop and Others
 付喪堂骨董店 = Tsukumodo Antique Shop
 "不思議"取り扱います/付喪堂骨董店 = We Handle "Wonders"/Tsukumodo Antique Shop
 ブライトライツ・ホーリーランド = Bright Lights, Holy Land
 ブラックロッド = Black Rod
 ペイン・キャプチャー = Pain Capture
-ほうかご百物語 = Afterschool Hundred Tales = 100 Afterschool Tales
-撲殺天使ドクロちゃん = Bludgeoning Angel Dokuro-chan = Dokuro-chan
+ほうかご百物語 = Afterschool Hundred Tales
+撲殺天使ドクロちゃん = Bludgeoning Angel Dokuro-chan
 ぼくと魔女式アポカリプス = My Witch-Style Apocalypse
 ボクのセカイをまもるヒト = The One Who Protects My World
 僕は彼女の9番目 = I'm Her Number Nine
 僕らはどこにも開かない = We Open to Nowhere
 MAMA = MAMA
-護くんに女神の祝福を! = Goddess's Blessing on Mamoru-kun = Mamoru-kun's Blessing
+護くんに女神の祝福を! = Goddess's Blessing on Mamoru-kun
 マルティプレックス = Multiplex
 マルティプレックス/彼女とぼくのコミイッタ日々 = Multiplex/My Complicated Days with Her
 みずたまぱにっく。 = Polka-Dot Panic.
@@ -694,7 +683,7 @@ MAMA = MAMA
 Missing = Missing
 Missing/神隠しの物語 = Missing/A Tale of Spiriting Away
 ミナミノミナミノ = Minamino Minamino
-ミミズクと夜の王 = The Owl and the King of the Night = The Owl & the Night King
+ミミズクと夜の王 = The Owl and the King of the Night
 MewMew! = Mew Mew!
 MewMew!/CrazyCat'sNight = Mew Mew!/Crazy Cat's Night
 冥王と獣のダンス = Dance of Pluto and the Beast
@@ -702,10 +691,10 @@ MewMew!/CrazyCat'sNight = Mew Mew!/Crazy Cat's Night
 メグとセロン/三三〇五年の夏休み上 = Meg and Seron/Summer Vacation of 3305, Part 1
 めしあのいちにち = A Day with the Messiah
 毛布おばけと金曜日の階段 = Blanket Ghost and Friday Stairs
-森口織人の陰陽道 = Orito Moriguchi's Onmyodo = Moriguchi's Onmyodo
+森口織人の陰陽道 = Orito Moriguchi's Onmyodo
 憂鬱アンドロイド = Melancholy Android
-ゆらゆらと揺れる海の彼方 = Beyond the Gently Swaying Sea = Beyond the Swaying Sea
-ゆらゆらと揺れる海 = The Gently Swaying Sea = The Swaying Sea
+ゆらゆらと揺れる海の彼方 = Beyond the Gently Swaying Sea
+ゆらゆらと揺れる海 = Beyond the Gently Swaying Sea
 ラキア = Rakia
 烙印の紋章 = Crest of the Brand
 烙印の紋章/たそがれの星に竜は吠える = Crest of the Brand/A Dragon Howls at the Twilight Star
@@ -741,26 +730,26 @@ DRAGONBUSTER = DRAGONBUSTER
 ロミオの災難 = Romeo's Misfortune
 ワーズ・ワースの放課後 = Words Worth's After School
 我が家のお稲荷さま。 = Our Home's Fox Deity.
-我が家のお稲荷さん = Our Home's Fox Deity
+我が家のお稲荷さん = Our Home's Fox Deity.
 わたしたちの田村くん = Our Tamura-kun
 影の皇子 = The Shadow Prince
 イスカリオテ = Iscariot
-静野さんとこの蒼緋 = Aohi of the Shizuno House = Shizuno's Aohi
-マギ・ストラット・エンゲージ = Magi Strut Engage = Magi Strut
-マギ・ストラット = Magi Strut
+静野さんとこの蒼緋 = Aohi of the Shizuno House
+マギ・ストラット・エンゲージ = Magi Strut Engage
+マギ・ストラット = Magi Strut Engage
 モーフィアスの教室 = Morpheus's Classroom
-境界線上のホライゾン = Horizon in the Middle of Nowhere = Horizon: Nowhere
-住めば都のコスモス荘 = Cosmos House, Home Sweet Home = Cosmos House
+境界線上のホライゾン = Horizon in the Middle of Nowhere
+住めば都のコスモス荘 = Cosmos House, Home Sweet Home
 らでぃかるぷりんせす! = Radical Princess!
 雪蟷螂 = Snow Mantis
-空ろの箱と雫のマリア = The Empty Box and Zeroth Maria = Empty Box, Zeroth Maria = Zeroth Maria
+空ろの箱と雫のマリア = The Empty Box and Zeroth Maria
 電波女と青春男 = Psychoelectric Girl
-ふしあわせなら手をつなごう! = If You're Unhappy, Hold Hands! = If You're Unhappy
-ふしあわせなら = If You're Unhappy
+ふしあわせなら手をつなごう! = If You're Unhappy, Hold Hands!
+ふしあわせなら = If You're Unhappy, Hold Hands!
 ラドウィンの冒険 = Radwin's Adventure
-繭の少女と街の防人 = Cocoon Girl & City Guardian = The Cocoon Girl
+繭の少女と街の防人 = Cocoon Girl & City Guardian
 5656(ゴロゴロ)! = 5656 (Goro-Goro)!
-ツァラトゥストラへの階段 = Stairway to Zarathustra = Zarathustra's Stairs
+ツァラトゥストラへの階段 = Stairway to Zarathustra
 短編集がありません = No short stories available
 嘘つきみーくんと壊れたまーちゃん/幸せの背景は不幸 = Lying Mii-kun and Broken Maa-chan/Behind Happiness Lies Misfortune
 タザリア王国物語/影の皇子 = Tales of Thazaria/The Shadow Prince
@@ -770,3 +759,18 @@ DRAGONBUSTER = DRAGONBUSTER
 騎條エリと緋色の迷宮/英国亭幻想事件ファイル = Eri Kijo & the Scarlet Labyrinth/Eikokutei Fantasy Case Files
 吸血鬼のおしごと/TheStyleofVampires = A Vampire's Work/The Style of Vampires
 Cキューブ = C3 (C-Cube)
+# --- the battle tables kept draft names of some cards (docs/decisions.md T13): the name of the card itself, by its number
+battle-Item:ジャンピング土下座 = Minori's Judgment
+battle-Item:エメメンツィア = Frozen Witch
+battle-Item:後白河法皇 = Goshirakawa's Glory
+battle-Item:死神の鎌 = Reaper's Song
+battle-Item:ヨルガスミ = Mist
+battle-Item:食害 = Sensitive Sausage
+battle-Item:小さな国の救世主 = Moonlit Berry Princess
+battle-Item:死者蘇生 = Super Recovery
+battle-Item:エンジェルブレイド = Hidden Feelings
+battle-Item:輝石 = Radiant Stone of Life
+battle-Item:サブマリンガール = Beckoning Fortune
+battle-Item:谷崎の特攻服 = Tatsuya's Laptop
+battle-name:エンジェルブレイド = Hidden Feelings
+battle-name:幸福招来 = Beckoning Fortune

@@ -27,11 +27,13 @@ Nobody was there to ask, so these are the project's own choices. The owner can o
 | T2 | 2026-12-31 | Kana and kanji puzzles | Rebuilt so they can be solved in English: chapter 5 levers spell Excalibolg (Ex, c, a, li, bo, l, g), the chapter 6 floor letters spell PALMTOP, chapter 7 passwords are Meioutei, Asura Machina and Belial Doll, the chapter 9 stone reads GUTS. |
 | T3 | 2026-12-31 | Short story reader | The DS stays held sideways, as the menus and controls of the reader are drawn. The left page comes first, right on the D-pad turns forward and the scroll bar runs left to right (Japanese books go the other way). 29 letters by 16 lines a page. |
 | T4 | 2026-12-31 | Title logo | "Cross of Venus" was already English. The small Japanese line above it reads DENGEKI GAKUEN RPG; the katakana reading below it is gone. |
-| T5 | 2026-12-31 | Book titles | Official English titles where one was published, otherwise translated. Pictures of the Japanese books and the cards made from their covers stay as printed. |
+| T5 | 2026-12-31 | Book titles | Official English titles where one was published, otherwise translated. Pictures of the Japanese books and the cards made from their covers are still as printed; the phase 6 review found that D5 (translate cards) doesn't allow this without the owner's word, so it is open work, not a ruling (`docs/status.md`). |
 | T6 | 2026-12-31 | Attribute icons | N, F, L, M for Neutral, Fight, Love, Mind: the icons are 16 pixels wide, and the menus spell the words out. |
 | T7 | 2026-12-31 | Encyclopedia tabs | The Japanese order stays (it is the order in the data), so the tabs read A, Ka, Sa, Ta, Na, Ha, Ma, Ya, Ra, Wa. |
 | T8 | 2026-12-31 | Chapter cards | "Chapter N" with the English title. The foreign readings printed over two titles (Nuit Étoile, Asura Machina) are dropped from the cards. |
 | T9 | 2026-12-31 | Recipes, not art | Redrawn pictures are described in `gfx/*.tsv` and drawn on the player's own ROM by the build, so the repo holds no game art. |
 | T10 | 2026-12-31 | Dokuro-chan's coarser jokes | The joke stays, in the milder of two possible wordings where school-age characters are the target. |
 | T11 | 2026-12-31 | Developer menu (`Main_Debug.pack`) | Not translated: no player can open it. |
-| T12 | 2026-12-31 | Word-tunnel videos (`warp*.mods`) | Stay Japanese for now: no free encoder for the format. Listed in `docs/status.md` for the owner. |
+| T12 | 2026-12-31 | Word-tunnel videos (`warp*.mods`) | Lettered in English. The project has its own encoder (`tools/mobiclip.py`); the build redraws all 18 from the player's cart and needs ffmpeg and numba for it. |
+| T13 | 2026-12-31 | Names too long for a list | One full name everywhere (D4). Where a list is too narrow, the name is drawn in letters 4 or 3 pixels wide (`tools/narrow.py`) instead of being shortened. |
+| T14 | 2026-12-31 | Chapter 6 title | "Something-or-Other Tiger" on the banner and the save slot, since "Palmtop" is the answer to that chapter's floor puzzle. |

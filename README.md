@@ -37,15 +37,15 @@ Current progress: [docs/status.md](docs/status.md).
 
 ## Build from your own dump
 
-Needs Python 3.12+ and your own dump of the Japanese game. The current build reconstructs the Japanese ROM byte-for-byte. The `_en` output name is reserved for the translation.
+Needs Python 3.12+, [ffmpeg](https://ffmpeg.org) on the PATH and your own dump of the Japanese game.
 
 ```sh
 git clone https://github.com/mtlgames/dengeki-gakuen-rpg-cross-of-venus-en
 cd dengeki-gakuen-rpg-cross-of-venus-en
-python -m pip install ndspy==4.2.0 pytest
+python -m pip install ndspy==4.2.0 numpy pillow numba pytest
 # copy your dump to: rom/dengeki.nds
 #   (134217728 bytes, SHA-1 fd947cdb785bd793379babed47a8196d8a6c4d5c; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py --identity               # -> build/dengeki_en.nds
+python -X utf8 tools/build.py                          # -> build/dengeki_en.nds
 python -X utf8 tools/check.py                          # fast tests
 python -X utf8 tools/check.py --slow                   # includes the full rebuild with a dump
 ```

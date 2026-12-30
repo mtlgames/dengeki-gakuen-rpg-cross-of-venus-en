@@ -156,7 +156,7 @@ Tables below are enforced by `tools/batches.py check`. Separate alternate forms 
 | 零時迷子 | Reiji Maigo | | | |
 | ブルートザオガー | Blutsauger | | the hero's sword | |
 | 魔術師 | sorcerer / sorcerers | | | mage, wizard, magician |
-| 魔術 | magic / magical / sorcery / sorcerer / spell | | | |
+| 魔術 | magic / magical / sorcery / sorcerer / spell / Musical Index | | "A Certain Musical Index" is Kanade's slip in short story 5, for 筋少目録 | |
 | 魔導書 | grimoire / grimoires | | | |
 | 幻想殺し | Imagine Breaker | | | |
 | 歩く教会 | Walking Church | | | |
@@ -168,7 +168,7 @@ Tables below are enforced by `tools/batches.py check`. Separate alternate forms 
 | パースエイダー | persuader / persuaders | | a gun, in Kino's world | |
 | モトラド | motorrad | | a motorcycle, in Kino's world | |
 | エスカリボルグ | Excalibolg | | Dokuro's spiked bat | |
-| 手乗りタイガー | Palmtop Tiger | | | |
+| 手乗りタイガー | Palmtop Tiger / Something-or-Other Tiger | | the chapter 6 title keeps the floor puzzle's answer back | |
 | 機巧魔神 | Asura Machina | | read アスラ・マキーナ | |
 | アスラ・マキーナ | Asura Machina | | | |
 | ベリアル・ドール | Belial Doll | | | |

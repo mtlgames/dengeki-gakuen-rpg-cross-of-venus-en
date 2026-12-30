@@ -56,13 +56,13 @@ M00054	Main_Zukan	BookList.bin		46	0x937	14	0xc0	BookList	うさぎの映画館	
 M00055	Main_Zukan	BookList.bin		47	0x946	9	0xc4		BK_40.bin		data
 M00056	Main_Zukan	BookList.bin		48	0x950	12	0xc8	BookList	海をみあげて	Looking Up at the Sea	text
 M00057	Main_Zukan	BookList.bin		49	0x95d	10	0xcc		BK_147.bin		data
-M00058	Main_Zukan	BookList.bin		50	0x968	32	0xd0	BookList	嘘つきみーくんと壊れたまーちゃん	Mii-kun & Maa-chan	text
+M00058	Main_Zukan	BookList.bin		50	0x968	32	0xd0	BookList	嘘つきみーくんと壊れたまーちゃん	Lying Mii-kun and Broken Maa-chan	text
 M00059	Main_Zukan	BookList.bin		51	0x989	10	0xd4		BK_141.bin		data
 M00060	Main_Zukan	BookList.bin		52	0x994	17	0xd8	BookList	A/Bエクストリーム	A/B Extreme	text
 M00061	Main_Zukan	BookList.bin		53	0x9a6	9	0xdc		BK_03.bin		data
 M00062	Main_Zukan	BookList.bin		54	0x9b0	6	0xe0	BookList	F エフ	F	text
 M00063	Main_Zukan	BookList.bin		55	0x9b7	9	0xe4		BK_13.bin		data
-M00064	Main_Zukan	BookList.bin		56	0x9c1	28	0xe8	BookList	オオカミさんと七人の仲間たち	Ookami-san	text
+M00064	Main_Zukan	BookList.bin		56	0x9c1	28	0xe8	BookList	オオカミさんと七人の仲間たち	Ookami-san & Her Seven Companions	text
 M00065	Main_Zukan	BookList.bin		57	0x9de	9	0xec		BK_42.bin		data
 M00066	Main_Zukan	BookList.bin		58	0x9e8	10	0xf0	BookList	狼と香辛料	Spice and Wolf	text
 M00067	Main_Zukan	BookList.bin		59	0x9f3	10	0xf4		BK_215.bin		data
@@ -70,7 +70,7 @@ M00068	Main_Zukan	BookList.bin		60	0x9fe	20	0xf8	BookList	想いはいつも線�
 M00069	Main_Zukan	BookList.bin		61	0xa13	10	0xfc		BK_185.bin		data
 M00070	Main_Zukan	BookList.bin		62	0xa1e	14	0x100	BookList	お留守バンシー	House-Sitting Banshee	text
 M00071	Main_Zukan	BookList.bin		63	0xa2d	9	0x104		BK_43.bin		data
-M00072	Main_Zukan	BookList.bin		64	0xa37	32	0x108	BookList	俺の妹がこんなに可愛いわけがない	My Little Sister	text
+M00072	Main_Zukan	BookList.bin		64	0xa37	32	0x108	BookList	俺の妹がこんなに可愛いわけがない	My Little Sister Can't Be This Cute	text
 M00073	Main_Zukan	BookList.bin		65	0xa58	10	0x10c		BK_107.bin		data
 M00074	Main_Zukan	BookList.bin		66	0xa63	8	0x110	BookList	陰陽ノ京	Capital of Yin and Yang	text
 M00075	Main_Zukan	BookList.bin		67	0xa6c	10	0x114		BK_140.bin		data
@@ -82,7 +82,7 @@ M00080	Main_Zukan	BookList.bin		72	0xa9c	10	0x128	BookList	かぐや日記	Kaguy
 M00081	Main_Zukan	BookList.bin		73	0xaa7	9	0x12c		BK_44.bin		data
 M00082	Main_Zukan	BookList.bin		74	0xab1	10	0x130	BookList	カクレヒメ	Hidden Princess	text
 M00083	Main_Zukan	BookList.bin		75	0xabc	9	0x134		BK_45.bin		data
-M00084	Main_Zukan	BookList.bin		76	0xac6	18	0x138	BookList	夏月の海に囁く呪文	Spell to the Summer Moon Sea	text
+M00084	Main_Zukan	BookList.bin		76	0xac6	18	0x138	BookList	夏月の海に囁く呪文	Spell Whispered to the Summer Sea	text
 M00085	Main_Zukan	BookList.bin		77	0xad9	10	0x13c		BK_144.bin		data
 M00086	Main_Zukan	BookList.bin		78	0xae4	18	0x140	BookList	カスタムチャイルド	Custom Child	text
 M00087	Main_Zukan	BookList.bin		79	0xaf7	9	0x144		BK_46.bin		data
@@ -112,7 +112,7 @@ M00110	Main_Zukan	BookList.bin		102	0xc3a	6	0x1a0	BookList	キーリ	Kieli	text
 M00111	Main_Zukan	BookList.bin		103	0xc41	9	0x1a4		BK_51.bin		data
 M00112	Main_Zukan	BookList.bin		104	0xc4b	20	0x1a8	BookList	機械仕掛けの蛇奇使い	The Clockwork Snake Handler	text
 M00113	Main_Zukan	BookList.bin		105	0xc60	10	0x1ac		BK_152.bin		data
-M00114	Main_Zukan	BookList.bin		106	0xc6b	20	0x1b0	BookList	騎條エリと緋色の迷宮	Eri & Scarlet Labyrinth	text
+M00114	Main_Zukan	BookList.bin		106	0xc6b	20	0x1b0	BookList	騎條エリと緋色の迷宮	Eri Kijo & the Scarlet Labyrinth	text
 M00115	Main_Zukan	BookList.bin		107	0xc80	10	0x1b4		BK_154.bin		data
 M00116	Main_Zukan	BookList.bin		108	0xc8b	10	0x1b8	BookList	奇蹟の表現	Expression of Miracles	text
 M00117	Main_Zukan	BookList.bin		109	0xc96	10	0x1bc		BK_151.bin		data
@@ -160,7 +160,7 @@ M00158	Main_Zukan	BookList.bin		150	0xeab	8	0x260	BookList	シゴフミ	Shigofum
 M00159	Main_Zukan	BookList.bin		151	0xeb4	9	0x264		BK_60.bin		data
 M00160	Main_Zukan	BookList.bin		152	0xebe	22	0x268	BookList	獅子の玉座　[レギウス]	The Lion's Throne [Regius]	text
 M00161	Main_Zukan	BookList.bin		153	0xed5	10	0x26c		BK_165.bin		data
-M00162	Main_Zukan	BookList.bin		154	0xee0	22	0x270	BookList	司書とハサミと短い鉛筆	Librarian & Short Pencil	text
+M00162	Main_Zukan	BookList.bin		154	0xee0	22	0x270	BookList	司書とハサミと短い鉛筆	Librarian, Scissors, Short Pencil	text
 M00163	Main_Zukan	BookList.bin		155	0xef7	9	0x274		BK_61.bin		data
 M00164	Main_Zukan	BookList.bin		156	0xf01	20	0x278	BookList	しにがみのバラッド。	Ballad of a Shinigami.	text
 M00165	Main_Zukan	BookList.bin		157	0xf16	9	0x27c		BK_62.bin		data
@@ -208,7 +208,7 @@ M00206	Main_Zukan	BookList.bin		198	0x1175	24	0x320	BookList	ソウル・アン�
 M00207	Main_Zukan	BookList.bin		199	0x118e	9	0x324		BK_72.bin		data
 M00208	Main_Zukan	BookList.bin		200	0x1198	10	0x328	BookList	そらいろな	Sorairona	text
 M00209	Main_Zukan	BookList.bin		201	0x11a3	9	0x32c		BK_73.bin		data
-M00210	Main_Zukan	BookList.bin		202	0x11ad	18	0x330	BookList	空ノ鐘の響く惑星で	Where Sky Bells Ring	text
+M00210	Main_Zukan	BookList.bin		202	0x11ad	18	0x330	BookList	空ノ鐘の響く惑星で	On a Planet Where Sky Bells Ring	text
 M00211	Main_Zukan	BookList.bin		203	0x11c0	10	0x334		BK_159.bin		data
 M00212	Main_Zukan	BookList.bin		204	0x11cb	14	0x338	BookList	タイム・リープ	Time Leap	text
 M00213	Main_Zukan	BookList.bin		205	0x11da	9	0x33c		BK_74.bin		data
@@ -216,7 +216,7 @@ M00214	Main_Zukan	BookList.bin		206	0x11e4	16	0x340	BookList	タザリア王国�
 M00215	Main_Zukan	BookList.bin		207	0x11f5	10	0x344		BK_142.bin		data
 M00216	Main_Zukan	BookList.bin		208	0x1200	9	0x348	BookList	DADDYFACE	DADDYFACE	ascii
 M00217	Main_Zukan	BookList.bin		209	0x120a	9	0x34c		BK_09.bin		data
-M00218	Main_Zukan	BookList.bin		210	0x1214	36	0x350	BookList	旅に出よう、滅び行く世界の果てまで。	Let's Go on a Journey	text
+M00218	Main_Zukan	BookList.bin		210	0x1214	36	0x350	BookList	旅に出よう、滅び行く世界の果てまで。	Let's Go, to the Dying World's End	text
 M00219	Main_Zukan	BookList.bin		211	0x1239	10	0x354		BK_213.bin		data
 M00220	Main_Zukan	BookList.bin		212	0x1244	16	0x358	BookList	ダブル・キャスト	Double Cast	text
 M00221	Main_Zukan	BookList.bin		213	0x1255	9	0x35c		BK_75.bin		data
@@ -260,7 +260,7 @@ M00258	Main_Zukan	BookList.bin		250	0x1443	18	0x3f0	BookList	藤堂家はカミ�
 M00259	Main_Zukan	BookList.bin		251	0x1456	10	0x3f4		BK_195.bin		data
 M00260	Main_Zukan	BookList.bin		252	0x1461	8	0x3f8	BookList	12DEMONS	12 DEMONS	ascii
 M00261	Main_Zukan	BookList.bin		253	0x146a	9	0x3fc		BK_01.bin		data
-M00262	Main_Zukan	BookList.bin		254	0x1474	20	0x400	BookList	時の魔法と烏羽玉の夜	Time Magic & a Jet-Black Night	text
+M00262	Main_Zukan	BookList.bin		254	0x1474	20	0x400	BookList	時の魔法と烏羽玉の夜	Time Magic and the Jet-Black Night	text
 M00263	Main_Zukan	BookList.bin		255	0x1489	10	0x404		BK_167.bin		data
 M00264	Main_Zukan	BookList.bin		256	0x1494	20	0x408	BookList	骸骨ナイフでジャンプ	Jump with a Skeleton Knife	text
 M00265	Main_Zukan	BookList.bin		257	0x14a9	10	0x40c		BK_148.bin		data
@@ -284,7 +284,7 @@ M00282	Main_Zukan	BookList.bin		274	0x1576	10	0x450	BookList	とらドラ！	Tor
 M00283	Main_Zukan	BookList.bin		275	0x1581	9	0x454		BK_86.bin		data
 M00284	Main_Zukan	BookList.bin		276	0x158b	16	0x458	BookList	ドリームノッカー	Dream Knocker	text
 M00285	Main_Zukan	BookList.bin		277	0x159c	9	0x45c		BK_87.bin		data
-M00286	Main_Zukan	BookList.bin		278	0x15a6	28	0x460	BookList	鳥籠荘の今日も眠たい住人たち	Birdcage Manor	text
+M00286	Main_Zukan	BookList.bin		278	0x15a6	28	0x460	BookList	鳥籠荘の今日も眠たい住人たち	Sleepy Residents of Birdcage Manor	text
 M00287	Main_Zukan	BookList.bin		279	0x15c3	10	0x464		BK_188.bin		data
 M00288	Main_Zukan	BookList.bin		280	0x15ce	16	0x468	BookList	トリックスターズ	Tricksters	text
 M00289	Main_Zukan	BookList.bin		281	0x15df	9	0x46c		BK_88.bin		data
@@ -360,7 +360,7 @@ M00358	Main_Zukan	BookList.bin		350	0x19a8	22	0x580	BookList	僕らはどこに�
 M00359	Main_Zukan	BookList.bin		351	0x19bf	10	0x584		BK_207.bin		data
 M00360	Main_Zukan	BookList.bin		352	0x19ca	4	0x588	BookList	MAMA	MAMA	ascii
 M00361	Main_Zukan	BookList.bin		353	0x19cf	9	0x58c		BK_19.bin		data
-M00362	Main_Zukan	BookList.bin		354	0x19d9	22	0x590	BookList	護くんに女神の祝福を！	Mamoru-kun's Blessing	text
+M00362	Main_Zukan	BookList.bin		354	0x19d9	22	0x590	BookList	護くんに女神の祝福を！	Goddess's Blessing on Mamoru-kun	text
 M00363	Main_Zukan	BookList.bin		355	0x19f0	10	0x594		BK_162.bin		data
 M00364	Main_Zukan	BookList.bin		356	0x19fb	18	0x598	BookList	マルティプレックス	Multiplex	text
 M00365	Main_Zukan	BookList.bin		357	0x1a0e	10	0x59c		BK_110.bin		data
@@ -372,7 +372,7 @@ M00370	Main_Zukan	BookList.bin		362	0x1a51	7	0x5b0	BookList	Missing	Missing	asci
 M00371	Main_Zukan	BookList.bin		363	0x1a59	9	0x5b4		BK_21.bin		data
 M00372	Main_Zukan	BookList.bin		364	0x1a63	16	0x5b8	BookList	ミナミノミナミノ	Minamino Minamino	text
 M00373	Main_Zukan	BookList.bin		365	0x1a74	10	0x5bc		BK_113.bin		data
-M00374	Main_Zukan	BookList.bin		366	0x1a7f	16	0x5c0	BookList	ミミズクと夜の王	The Owl & the Night King	text
+M00374	Main_Zukan	BookList.bin		366	0x1a7f	16	0x5c0	BookList	ミミズクと夜の王	The Owl and the King of the Night	text
 M00375	Main_Zukan	BookList.bin		367	0x1a90	10	0x5c4		BK_114.bin		data
 M00376	Main_Zukan	BookList.bin		368	0x1a9b	9	0x5c8	BookList	Mew Mew！	Mew Mew!	text
 M00377	Main_Zukan	BookList.bin		369	0x1aa5	9	0x5cc		BK_20.bin		data
@@ -524,7 +524,7 @@ M00522	Main_Zukan	BookList1.bin		78	0x711	14	0x140	BookList1	うさぎの映画�
 M00523	Main_Zukan	BookList1.bin		79	0x720	9	0x144		BK_40.bin		data
 M00524	Main_Zukan	BookList1.bin		80	0x72a	16	0x148	BookList1	エアリアルシティ	Aerial City	text
 M00525	Main_Zukan	BookList1.bin		81	0x73b	9	0x14c		BK_41.bin		data
-M00526	Main_Zukan	BookList1.bin		82	0x745	28	0x150	BookList1	オオカミさんと七人の仲間たち	Ookami-san	text
+M00526	Main_Zukan	BookList1.bin		82	0x745	28	0x150	BookList1	オオカミさんと七人の仲間たち	Ookami-san & Her Seven Companions	text
 M00527	Main_Zukan	BookList1.bin		83	0x762	9	0x154		BK_42.bin		data
 M00528	Main_Zukan	BookList1.bin		84	0x76c	14	0x158	BookList1	お留守バンシー	House-Sitting Banshee	text
 M00529	Main_Zukan	BookList1.bin		85	0x77b	9	0x15c		BK_43.bin		data
@@ -562,7 +562,7 @@ M00560	Main_Zukan	BookList1.bin		116	0x90e	22	0x1d8	BookList1	じーちゃん・
 M00561	Main_Zukan	BookList1.bin		117	0x925	9	0x1dc		BK_59.bin		data
 M00562	Main_Zukan	BookList1.bin		118	0x92f	8	0x1e0	BookList1	シゴフミ	Shigofumi	text
 M00563	Main_Zukan	BookList1.bin		119	0x938	9	0x1e4		BK_60.bin		data
-M00564	Main_Zukan	BookList1.bin		120	0x942	22	0x1e8	BookList1	司書とハサミと短い鉛筆	Librarian & Short Pencil	text
+M00564	Main_Zukan	BookList1.bin		120	0x942	22	0x1e8	BookList1	司書とハサミと短い鉛筆	Librarian, Scissors, Short Pencil	text
 M00565	Main_Zukan	BookList1.bin		121	0x959	9	0x1ec		BK_61.bin		data
 M00566	Main_Zukan	BookList1.bin		122	0x963	20	0x1f0	BookList1	しにがみのバラッド。	Ballad of a Shinigami.	text
 M00567	Main_Zukan	BookList1.bin		123	0x978	9	0x1f4		BK_62.bin		data
@@ -654,7 +654,7 @@ M00652	Main_Zukan	BookList1.bin		208	0xe32	14	0x348	BookList1	ほうかご百物
 M00653	Main_Zukan	BookList1.bin		209	0xe41	10	0x34c		BK_105.bin		data
 M00654	Main_Zukan	BookList1.bin		210	0xe4c	24	0x350	BookList1	ぼくと魔女式アポカリプス	My Witch-Style Apocalypse	text
 M00655	Main_Zukan	BookList1.bin		211	0xe65	10	0x354		BK_106.bin		data
-M00656	Main_Zukan	BookList1.bin		212	0xe70	32	0x358	BookList1	僕の妹がこんなに可愛いわけがない	My Sister Can't Be This Cute	text
+M00656	Main_Zukan	BookList1.bin		212	0xe70	32	0x358	BookList1	僕の妹がこんなに可愛いわけがない	My Little Sister Can't Be This Cute	text
 M00657	Main_Zukan	BookList1.bin		213	0xe91	10	0x35c		BK_107.bin		data
 M00658	Main_Zukan	BookList1.bin		214	0xe9c	24	0x360	BookList1	ボクのセカイをまもるヒト	The One Who Protects My World	text
 M00659	Main_Zukan	BookList1.bin		215	0xeb5	10	0x364		BK_108.bin		data
@@ -668,7 +668,7 @@ M00666	Main_Zukan	BookList2.bin		2	0x386	14	0x10	BookList2	ミステリクロノ
 M00667	Main_Zukan	BookList2.bin		3	0x395	10	0x14		BK_112.bin		data
 M00668	Main_Zukan	BookList2.bin		4	0x3a0	16	0x18	BookList2	ミナミノミナミノ	Minamino Minamino	text
 M00669	Main_Zukan	BookList2.bin		5	0x3b1	10	0x1c		BK_113.bin		data
-M00670	Main_Zukan	BookList2.bin		6	0x3bc	16	0x20	BookList2	ミミズクと夜の王	The Owl & the Night King	text
+M00670	Main_Zukan	BookList2.bin		6	0x3bc	16	0x20	BookList2	ミミズクと夜の王	The Owl and the King of the Night	text
 M00671	Main_Zukan	BookList2.bin		7	0x3cd	10	0x24		BK_114.bin		data
 M00672	Main_Zukan	BookList2.bin		8	0x3d8	12	0x28	BookList2	メグとセロン	Meg and Seron	text
 M00673	Main_Zukan	BookList2.bin		9	0x3e5	10	0x2c		BK_115.bin		data
@@ -722,13 +722,13 @@ M00720	Main_Zukan	BookList2.bin		56	0x678	15	0xe8	BookList2	悪魔のミカタ66
 M00721	Main_Zukan	BookList2.bin		57	0x688	10	0xec		BK_139.bin		data
 M00722	Main_Zukan	BookList2.bin		58	0x693	8	0xf0	BookList2	陰陽ノ京	Capital of Yin and Yang	text
 M00723	Main_Zukan	BookList2.bin		59	0x69c	10	0xf4		BK_140.bin		data
-M00724	Main_Zukan	BookList2.bin		60	0x6a7	32	0xf8	BookList2	嘘つきみーくんと壊れたまーちゃん	Mii-kun & Maa-chan	text
+M00724	Main_Zukan	BookList2.bin		60	0x6a7	32	0xf8	BookList2	嘘つきみーくんと壊れたまーちゃん	Lying Mii-kun and Broken Maa-chan	text
 M00725	Main_Zukan	BookList2.bin		61	0x6c8	10	0xfc		BK_141.bin		data
 M00726	Main_Zukan	BookList2.bin		62	0x6d3	8	0x100	BookList2	影の皇子	The Shadow Prince	text
 M00727	Main_Zukan	BookList2.bin		63	0x6dc	10	0x104		BK_142.bin		data
 M00728	Main_Zukan	BookList2.bin		64	0x6e7	6	0x108	BookList2	塩の街	City of Salt	text
 M00729	Main_Zukan	BookList2.bin		65	0x6ee	10	0x10c		BK_143.bin		data
-M00730	Main_Zukan	BookList2.bin		66	0x6f9	18	0x110	BookList2	夏月の海に囁く呪文	Spell to the Summer Moon Sea	text
+M00730	Main_Zukan	BookList2.bin		66	0x6f9	18	0x110	BookList2	夏月の海に囁く呪文	Spell Whispered to the Summer Sea	text
 M00731	Main_Zukan	BookList2.bin		67	0x70c	10	0x114		BK_144.bin		data
 M00732	Main_Zukan	BookList2.bin		68	0x717	10	0x118	BookList2	火目の巫女	Fire-Eyed Shrine Maiden	text
 M00733	Main_Zukan	BookList2.bin		69	0x722	10	0x11c		BK_145.bin		data
@@ -748,7 +748,7 @@ M00746	Main_Zukan	BookList2.bin		82	0x7c9	20	0x150	BookList2	機械仕掛けの�
 M00747	Main_Zukan	BookList2.bin		83	0x7de	10	0x154		BK_152.bin		data
 M00748	Main_Zukan	BookList2.bin		84	0x7e9	13	0x158	BookList2	機甲都市 伯林	Panzer City Berlin	text
 M00749	Main_Zukan	BookList2.bin		85	0x7f7	10	0x15c		BK_153.bin		data
-M00750	Main_Zukan	BookList2.bin		86	0x802	20	0x160	BookList2	騎條エリと緋色の迷宮	Eri & Scarlet Labyrinth	text
+M00750	Main_Zukan	BookList2.bin		86	0x802	20	0x160	BookList2	騎條エリと緋色の迷宮	Eri Kijo & the Scarlet Labyrinth	text
 M00751	Main_Zukan	BookList2.bin		87	0x817	10	0x164		BK_154.bin		data
 M00752	Main_Zukan	BookList2.bin		88	0x822	16	0x168	BookList2	吸血鬼のおしごと	A Vampire's Work	text
 M00753	Main_Zukan	BookList2.bin		89	0x833	10	0x16c		BK_155.bin		data
@@ -758,13 +758,13 @@ M00756	Main_Zukan	BookList2.bin		92	0x85a	10	0x178	BookList2	銀色ふわり	Sof
 M00757	Main_Zukan	BookList2.bin		93	0x865	10	0x17c		BK_157.bin		data
 M00758	Main_Zukan	BookList2.bin		94	0x870	20	0x180	BookList2	銀槌のアレキサンドラ	Alexandra of the Silver Hammer	text
 M00759	Main_Zukan	BookList2.bin		95	0x885	10	0x184		BK_158.bin		data
-M00760	Main_Zukan	BookList2.bin		96	0x890	18	0x188	BookList2	空ノ鐘の響く惑星で	Where Sky Bells Ring	text
+M00760	Main_Zukan	BookList2.bin		96	0x890	18	0x188	BookList2	空ノ鐘の響く惑星で	On a Planet Where Sky Bells Ring	text
 M00761	Main_Zukan	BookList2.bin		97	0x8a3	10	0x18c		BK_159.bin		data
 M00762	Main_Zukan	BookList2.bin		98	0x8ae	14	0x190	BookList2	君のための物語	A Story for You	text
 M00763	Main_Zukan	BookList2.bin		99	0x8bd	10	0x194		BK_160.bin		data
 M00764	Main_Zukan	BookList2.bin		100	0x8c8	6	0x198	BookList2	月の盾	Shield of the Moon	text
 M00765	Main_Zukan	BookList2.bin		101	0x8cf	10	0x19c		BK_161.bin		data
-M00766	Main_Zukan	BookList2.bin		102	0x8da	22	0x1a0	BookList2	護くんに女神の祝福を！	Mamoru-kun's Blessing	text
+M00766	Main_Zukan	BookList2.bin		102	0x8da	22	0x1a0	BookList2	護くんに女神の祝福を！	Goddess's Blessing on Mamoru-kun	text
 M00767	Main_Zukan	BookList2.bin		103	0x8f1	10	0x1a4		BK_162.bin		data
 M00768	Main_Zukan	BookList2.bin		104	0x8fc	22	0x1a8	BookList2	皇帝ペンギンが翔んだ空	The Sky Emperor Penguins Flew	text
 M00769	Main_Zukan	BookList2.bin		105	0x913	10	0x1ac		BK_163.bin		data
@@ -774,7 +774,7 @@ M00772	Main_Zukan	BookList2.bin		108	0x93c	22	0x1b8	BookList2	獅子の玉座　
 M00773	Main_Zukan	BookList2.bin		109	0x953	10	0x1bc		BK_165.bin		data
 M00774	Main_Zukan	BookList2.bin		110	0x95e	22	0x1c0	BookList2	私立！　三十三間堂学院	Private! Sanjusangendo Academy	text
 M00775	Main_Zukan	BookList2.bin		111	0x975	10	0x1c4		BK_166.bin		data
-M00776	Main_Zukan	BookList2.bin		112	0x980	20	0x1c8	BookList2	時の魔法と烏羽玉の夜	Time Magic & a Jet-Black Night	text
+M00776	Main_Zukan	BookList2.bin		112	0x980	20	0x1c8	BookList2	時の魔法と烏羽玉の夜	Time Magic and the Jet-Black Night	text
 M00777	Main_Zukan	BookList2.bin		113	0x995	10	0x1cc		BK_167.bin		data
 M00778	Main_Zukan	BookList2.bin		114	0x9a0	18	0x1d0	BookList2	アカイロ／ロマンス	Crimson/Romance	text
 M00779	Main_Zukan	BookList2.bin		115	0x9b3	10	0x1d4		BK_168.bin		data
@@ -816,7 +816,7 @@ M00814	Main_Zukan	BookList2.bin		150	0xbb7	18	0x260	BookList2	想刻のペンデ
 M00815	Main_Zukan	BookList2.bin		151	0xbca	10	0x264		BK_186.bin		data
 M00816	Main_Zukan	BookList2.bin		152	0xbd5	12	0x268	BookList2	断章のグリム	Fragmentary Grimm	text
 M00817	Main_Zukan	BookList2.bin		153	0xbe2	10	0x26c		BK_187.bin		data
-M00818	Main_Zukan	BookList2.bin		154	0xbed	28	0x270	BookList2	鳥籠荘の今日も眠たい住人たち	Birdcage Manor	text
+M00818	Main_Zukan	BookList2.bin		154	0xbed	28	0x270	BookList2	鳥籠荘の今日も眠たい住人たち	Sleepy Residents of Birdcage Manor	text
 M00819	Main_Zukan	BookList2.bin		155	0xc0a	10	0x274		BK_188.bin		data
 M00820	Main_Zukan	BookList2.bin		156	0xc15	18	0x278	BookList2	天空のアルカミレス	Alcamires of the Heavens	text
 M00821	Main_Zukan	BookList2.bin		157	0xc28	10	0x27c		BK_189.bin		data
@@ -866,7 +866,7 @@ M00864	Main_Zukan	BookList2.bin		200	0xe76	16	0x328	BookList2	憂鬱アンドロ
 M00865	Main_Zukan	BookList2.bin		201	0xe87	10	0x32c		BK_211.bin		data
 M00866	Main_Zukan	BookList2.bin		202	0xe92	12	0x330	BookList2	葉桜が来た夏	Summer the Leafy Cherry Came	text
 M00867	Main_Zukan	BookList2.bin		203	0xe9f	10	0x334		BK_212.bin		data
-M00868	Main_Zukan	BookList2.bin		204	0xeaa	36	0x338	BookList2	旅に出よう、滅び行く世界の果てまで。	Let's Go on a Journey	text
+M00868	Main_Zukan	BookList2.bin		204	0xeaa	36	0x338	BookList2	旅に出よう、滅び行く世界の果てまで。	Let's Go, to the Dying World's End	text
 M00869	Main_Zukan	BookList2.bin		205	0xecf	10	0x33c		BK_213.bin		data
 M00870	Main_Zukan	BookList2.bin		206	0xeda	12	0x340	BookList2	輪環の魔導師	Mage of the Ring	text
 M00871	Main_Zukan	BookList2.bin		207	0xee7	10	0x344		BK_214.bin		data
@@ -1214,7 +1214,7 @@ M01212	Main_Zukan	CH_39.bin		4	0xa0	10	0x18		SCH_39.bin		data
 M01213	Main_Zukan	CH_39.bin		5	0xab	6	0x1c		NODATA		data
 M01214	Main_Zukan	CH_40.bin		0	0x20	12	0x8	character	水無神　操緒	Misao Minakami	text
 M01215	Main_Zukan	CH_40.bin		1	0x2d	14	0xc	series	アスラクライン	Asura Cryin'	text
-M01216	Main_Zukan	CH_40.bin		2	0x3c	110	0x10	profile	中学生になる直前に飛<BR>行機事故で死亡したが<BR>それ以降は幼なじみの<BR>智春に守護霊として取<BR>り憑いている。	Died in a plane crash just before middle school. She's haunted her childhood friend Tomoharu as his guardian spirit since.	text
+M01216	Main_Zukan	CH_40.bin		2	0x3c	110	0x10	profile	中学生になる直前に飛<BR>行機事故で死亡したが<BR>それ以降は幼なじみの<BR>智春に守護霊として取<BR>り憑いている。	Died in a plane crash just before middle school. Now haunts her childhood friend Tomoharu as his guardian spirit.	text
 M01217	Main_Zukan	CH_40.bin		3	0xab	12	0x14		ac01_zkn.iba		data
 M01218	Main_Zukan	CH_40.bin		4	0xb8	10	0x18		SCH_40.bin		data
 M01219	Main_Zukan	CH_40.bin		5	0xc3	6	0x1c		NODATA		data
@@ -1244,7 +1244,7 @@ M01242	Main_Zukan	CH_44.bin		4	0xbc	10	0x18		SCH_44.bin		data
 M01243	Main_Zukan	CH_44.bin		5	0xc7	6	0x1c		NODATA		data
 M01244	Main_Zukan	CH_45.bin		0	0x20	4	0x8	character	絶夢	Zetsumu	text
 M01245	Main_Zukan	CH_45.bin		1	0x25	10	0xc	series	オリジナル	Original	text
-M01246	Main_Zukan	CH_45.bin		2	0x30	111	0x10	profile	自らの存在がただの創<BR>造物ではないことを証<BR>明するためにエンター<BR>テイナーに挑戦したも<BR>う1人の主人公。	The other protagonist. He challenged the Entertainers to prove he's no mere creation.	text
+M01246	Main_Zukan	CH_45.bin		2	0x30	111	0x10	profile	自らの存在がただの創<BR>造物ではないことを証<BR>明するためにエンター<BR>テイナーに挑戦したも<BR>う1人の主人公。	The other hero of the story. He challenged the Entertainers to prove he's no mere creation.	text
 M01247	Main_Zukan	CH_45.bin		3	0xa0	12	0x14		or02_zkn.iba		data
 M01248	Main_Zukan	CH_45.bin		4	0xad	10	0x18		SCH_45.bin		data
 M01249	Main_Zukan	CH_45.bin		5	0xb8	6	0x1c		NODATA		data
@@ -1748,7 +1748,7 @@ M01746	Main_Zukan_book	BK_78.bin		4	0xe4	15	0x18		zarathustra.iba		data
 M01747	Main_Zukan_book	BK_79.bin		0	0x1c	8	0x8	book-title	つきこい	Tsukikoi	text
 M01748	Main_Zukan_book	BK_79.bin		1	0x25	8	0xc	author	山科千晶	Chiaki Yamashina	text
 M01749	Main_Zukan_book	BK_79.bin		2	0x2e	8	0x10	illustrator	高野音彦	Otohiko Takano	text
-M01750	Main_Zukan_book	BK_79.bin		3	0x37	168	0x14	synopsis	夜空にぽっかり浮かんだ月の下、俺は一<BR>人の女性に出会った。――死んだ彼氏を<BR>その交差点で何年も待ち続ける女、イズ<BR>ミと、そんな彼女に惹かれてしまった俺<BR>の物語。	Under a moon floating all alone in the night sky, I met a woman. --This is the story of Izumi, who has waited years at that crossing for her dead boyfriend, and of me, who fell for her.	text
+M01750	Main_Zukan_book	BK_79.bin		3	0x37	168	0x14	synopsis	夜空にぽっかり浮かんだ月の下、俺は一<BR>人の女性に出会った。――死んだ彼氏を<BR>その交差点で何年も待ち続ける女、イズ<BR>ミと、そんな彼女に惹かれてしまった俺<BR>の物語。	Under a lone moon, I met a woman. This is the story of Izumi, who's waited years at that crossing for her dead boyfriend--and how I couldn't help falling for her.	text
 M01751	Main_Zukan_book	BK_79.bin		4	0xe0	11	0x18		tukikoi.iba		data
 M01752	Main_Zukan_book	BK_80.bin		0	0x1c	18	0x8	book-title	でぃ・えっち・えぃ	D.H.A.	text
 M01753	Main_Zukan_book	BK_80.bin		1	0x2f	10	0xc	author	ゆうきりん	Rin Yuuki	text
@@ -1808,7 +1808,7 @@ M01806	Main_Zukan_book	BK_90.bin		4	0xe9	11	0x18		2409kai.iba		data
 M01807	Main_Zukan_book	BK_91.bin		0	0x1c	27	0x8	book-title	バウワウ！<BR>Two Dog Night	Bowwow!\nTwo Dog Night	text
 M01808	Main_Zukan_book	BK_91.bin		1	0x38	8	0xc	author	成田良悟	Ryohgo Narita	text
 M01809	Main_Zukan_book	BK_91.bin		2	0x41	14	0x10	illustrator	ヤスダスズヒト	Suzuhito Yasuda	text
-M01810	Main_Zukan_book	BK_91.bin		3	0x50	162	0x14	synopsis	九龍城さながらの無法都市と化した<BR>人工島を訪れた二人の少年。<BR>彼らはその街で全く違う道を歩む。<BR>だがその姿は、鏡に映る己を吠える<BR>犬のようでもあった――。	Two boys come to an artificial island turned lawless city, the very image of Kowloon Walled City. There they walk completely different paths. Yet they were like dogs barking at themselves in a mirror--	text
+M01810	Main_Zukan_book	BK_91.bin		3	0x50	162	0x14	synopsis	九龍城さながらの無法都市と化した<BR>人工島を訪れた二人の少年。<BR>彼らはその街で全く違う道を歩む。<BR>だがその姿は、鏡に映る己を吠える<BR>犬のようでもあった――。	Two boys come to an artificial island turned lawless city, the very image of Kowloon Walled City. There they walk completely different paths. Yet they're like dogs barking at themselves in a mirror--	text
 M01811	Main_Zukan_book	BK_91.bin		4	0xf3	10	0x18		vowwow.iba		data
 M01812	Main_Zukan_book	BK_92.bin		0	0x1c	36	0x8	book-title	バッカーノ！<BR>The Rolling Bootlegs	Baccano!\nThe Rolling Bootlegs	text
 M01813	Main_Zukan_book	BK_92.bin		1	0x41	8	0xc	author	成田良悟	Ryohgo Narita	text
@@ -2233,7 +2233,7 @@ M02231	Main_Zukan_book2	BK_175.bin		4	0xf6	14	0x18		sinfortune.iba		data
 M02232	Main_Zukan_book2	BK_176.bin		0	0x1c	20	0x8	book-title	神栖麗奈は此処にいる	Reina Kamisu Is Here	text
 M02233	Main_Zukan_book2	BK_176.bin		1	0x31	8	0xc	author	御影瑛路	Eiji Mikage	text
 M02234	Main_Zukan_book2	BK_176.bin		2	0x3a	12	0x10	illustrator	イラストナシ	No illustrations	text
-M02235	Main_Zukan_book2	BK_176.bin		3	0x47	154	0x14	synopsis	おかしいくらいに美しい少女・神栖麗奈。<BR>彼女は親友にして家族を殺した仇。世界<BR>を救うための同志にして恋人を殺した敵。<BR>愛する先輩にして、そして……？	Reina Kamisu, a girl of uncanny beauty. A best friend and a family's killer. An ally in saving the world and a lover's killer. A beloved senpai, and...?	text
+M02235	Main_Zukan_book2	BK_176.bin		3	0x47	154	0x14	synopsis	おかしいくらいに美しい少女・神栖麗奈。<BR>彼女は親友にして家族を殺した仇。世界<BR>を救うための同志にして恋人を殺した敵。<BR>愛する先輩にして、そして……？	Reina Kamisu, uncannily beautiful. Your best friend and your family's killer. Your ally in saving the world and your lover's killer. Your beloved senpai, and...?	text
 M02236	Main_Zukan_book2	BK_176.bin		4	0xe2	15	0x18		kamisureina.iba		data
 M02237	Main_Zukan_book2	BK_177.bin		0	0x1c	18	0x8	book-title	神無き世界の英雄伝	Heroes of a Godless World	text
 M02238	Main_Zukan_book2	BK_177.bin		1	0x2f	8	0xc	author	鴨志田一	Hajime Kamoshida	text
@@ -2253,7 +2253,7 @@ M02251	Main_Zukan_book2	BK_179.bin		4	0xff	15	0x18		hariyamasan.iba		data
 M02252	Main_Zukan_book2	BK_180.bin		0	0x1c	24	0x8	book-title	世界は悪魔で満ちている？	Is the World Full of Devils?	text
 M02253	Main_Zukan_book2	BK_180.bin		1	0x35	10	0xc	author	相原あきら	Akira Aihara	text
 M02254	Main_Zukan_book2	BK_180.bin		2	0x40	8	0x10	illustrator	南野彼方	Kanata Minamino	text
-M02255	Main_Zukan_book2	BK_180.bin		3	0x49	144	0x14	synopsis	同級生の女の子の“とんでもない秘密”<BR>を知ってしまったマコトくん。<BR>彼はその弱みを使って……！あくまで<BR>悪魔なユーモアラブコメディ、登場!!	Makoto-kun has discovered the "outrageous secret" of a girl in his class. What the devil will he do with it...!? A devilishly funny romantic comedy!	text
+M02255	Main_Zukan_book2	BK_180.bin		3	0x49	144	0x14	synopsis	同級生の女の子の“とんでもない秘密”<BR>を知ってしまったマコトくん。<BR>彼はその弱みを使って……！あくまで<BR>悪魔なユーモアラブコメディ、登場!!	Makoto-kun knows a classmate's "outrageous secret". How the devil will he use it against her...!? A devilishly funny romantic comedy!	text
 M02256	Main_Zukan_book2	BK_180.bin		4	0xda	18	0x18		sekaihaakumade.iba		data
 M02257	Main_Zukan_book2	BK_181.bin		0	0x1c	26	0x8	book-title	世界平和は一家団欒のあとに	World Peace After Family Time	text
 M02258	Main_Zukan_book2	BK_181.bin		1	0x37	8	0xc	author	橋本和也	Kazuya Hashimoto	text
@@ -2423,7 +2423,7 @@ M02421	Main_Zukan_book3	BK_213.bin		4	0xee	15	0x18		tabinideyou.iba		data
 M02422	Main_Zukan_book3	BK_214.bin		0	0x1c	34	0x8	book-title	輪環の魔導師<BR>闇語りのアルカイン	Mage of the Ring\nArcain the Darkteller	text
 M02423	Main_Zukan_book3	BK_214.bin		1	0x3f	10	0xc	author	渡瀬草一郎	Soichiro Watase	text
 M02424	Main_Zukan_book3	BK_214.bin		2	0x4a	7	0x10	illustrator	碧 風羽	Foo Midori	text
-M02425	Main_Zukan_book3	BK_214.bin		3	0x52	148	0x14	synopsis	全ての魔導師が畏怖する魔導具――<BR>“還流の輪環”。その伝説の魔導具を<BR>巡ってセロの運命は大きく変わろうと<BR>していた！壮大なファンタジー冒険譚!!	The magic tool that every mage fears: the "Ring of Reflux." Sero's fate is about to change greatly over that legendary tool! A grand fantasy adventure!!	text
+M02425	Main_Zukan_book3	BK_214.bin		3	0x52	148	0x14	synopsis	全ての魔導師が畏怖する魔導具――<BR>“還流の輪環”。その伝説の魔導具を<BR>巡ってセロの運命は大きく変わろうと<BR>していた！壮大なファンタジー冒険譚!!	Every mage fears the legendary magic tool known as the "Ring of Reflux." Now it's about to turn Sero's world upside down! A grand fantasy adventure!!	text
 M02426	Main_Zukan_book3	BK_214.bin		4	0xe7	19	0x18		rinkannomadousi.iba		data
 M02427	Main_Zukan_book3	BK_215.bin		0	0x1c	10	0x8	book-title	狼と香辛料	Spice and Wolf	text
 M02428	Main_Zukan_book3	BK_215.bin		1	0x27	8	0xc	author	支倉凍砂	Isuna Hasekura	text
@@ -3758,7 +3758,7 @@ M03756	Main_Zukan_card2	CD_02_082.bin		13	0xe4	1	0x3c		0		data
 M03757	Main_Zukan_card2	CD_02_082.bin		14	0xe6	1	0x40		0		data
 M03758	Main_Zukan_card2	CD_02_082.bin		15	0xe8	1	0x44		1		data
 M03759	Main_Zukan_card2	CD_02_083.bin		0	0x48	10	0x8	card-name	生命の輝石	Radiant Stone of Life	text
-M03760	Main_Zukan_card2	CD_02_083.bin		1	0x53	104	0xc	card-description	特別な力を持った物質を精錬した石<BR>カードのゲージのたまる時間を短縮して<BR>回復系カードの効果を上昇する	A stone refined from a potent substance. Fills card gauges faster and boosts recovery cards.	text
+M03760	Main_Zukan_card2	CD_02_083.bin		1	0x53	104	0xc	card-description	特別な力を持った物質を精錬した石<BR>カードのゲージのたまる時間を短縮して<BR>回復系カードの効果を上昇する	A stone refined from a potent substance. Fills card gauges faster and boosts Healing cards.	text
 M03761	Main_Zukan_card2	CD_02_083.bin		2	0xbc	12	0x10		sou_ef21.iba		data
 M03762	Main_Zukan_card2	CD_02_083.bin		3	0xc9	2	0x14		無		data
 M03763	Main_Zukan_card2	CD_02_083.bin		4	0xcc	10	0x18		アビリティ		data
@@ -6785,7 +6785,7 @@ M06783	System	bunsyou1.bin		38	0x23fe	320	0xa0	novel	<R1>解説<R2>かいせつ<
 M06784	System	bunsyou1.bin		39	0x253f	336	0xa4	novel	ですよ。ベッドに横たわって、{lf}頭に<R1>装置<R2>そうち<R3>を<R1>被<R2>かぶ<R3>って、そのまま<R1>一晩<R2>ひとばん<R3>{lf}ぐっすり<R1>寝<R2>ね<R3>ているだけで終わりま{lf}す。その時の<R1>記憶<R2>きおく<R3>を<R1>吸<R2>す<R3>い出して、{lf}<R1>保存<R2>ほぞん<R3><R1>装置<R2>そうち<R3>に<R1>移<R2>うつ<R3>しておくのです」{lf}「取っておくことが、できる{lf}と？」	You lie down on a bed, put a device on your head and sleep soundly through the night, and that's all there is to it. Your memories at that moment are drawn out and transferred to a storage device."\n"So you can keep them?"	text
 M06785	System	bunsyou1.bin		40	0x2690	258	0xa8	novel	「そうです。そしてその人が死ぬ{lf}と、そのセーブポイントから、そ{lf}こで<R1>保存<R2>ほぞん<R3>しておいた<R1>記憶<R2>きおく<R3>からやり{lf}直すことになります。<R1>不慮<R2>ふりょ<R3>の事故{lf}で死んだとしても、または“この{lf}人生は失敗した”と思って自殺し{lf}ても同じことです」	"That's right. And when that person dies, they start over from the save point, from the memories that were stored there. It's the same whether they die in an unforeseen accident, or kill themselves because they feel that 'this life was a failure'."	text
 M06786	System	bunsyou1.bin		41	0x2793	276	0xac	novel	「とはいっても、時間を<R1>戻<R2>もど<R3>すこと{lf}はできないのでは？」{lf}「その通り。だから、“やり直し{lf}の人生”は、この世界ではないの{lf}です。<R1>平行<R2>へいこう<R3>していくつもあるとさ{lf}れるどこか別の世界が、その<R1>保存<R2>ほぞん<R3>{lf}<R1>装置<R2>そうち<R3>につながっているのでしょ	"But surely you can't turn back time?"\n"Exactly. That's why the 'do-over life' isn't in this world. There are said to be any number of other worlds running parallel to this one, and that storage device is presumably connected to one of them."	text
-M06787	System	bunsyou1.bin		42	0x28a8	212	0xb0	novel	う」{lf}「はあ……」{lf}「そして“その世界における彼、{lf}または彼女”をそこからやり直し{lf}ます。つまり、この世界でセーブ{lf}した人が朝起きて<R1>病院<R2>びょういん<R3>を出た時、{lf}それが<R1>昨日<R2>きのう<R3>までの世界の続きなの	"I see..."\n"And you start over from there as 'your counterpart in that world'. In other words, when someone who saved in this world wakes up in the morning and leaves the hospital, is that the same world they were in yesterday,	text
+M06787	System	bunsyou1.bin		42	0x28a8	212	0xb0	novel	う」{lf}「はあ……」{lf}「そして“その世界における彼、{lf}または彼女”をそこからやり直し{lf}ます。つまり、この世界でセーブ{lf}した人が朝起きて<R1>病院<R2>びょういん<R3>を出た時、{lf}それが<R1>昨日<R2>きのう<R3>までの世界の続きなの	"Hmm..."\n"And you start over from there as 'your counterpart in that world'. In other words, when someone who saved in this world wakes up in the morning and leaves the hospital, is that the same world they were in yesterday,	text
 M06788	System	bunsyou1.bin		43	0x297d	290	0xb4	novel	か、それともやり直しの別の世界{lf}なのか<R1>判別<R2>はんべつ<R3>することは<R1>絶対<R2>ぜったい<R3>に{lf}<R1>不可能<R2>ふかのう<R3>、ということでしょうね」{lf}「なるほど」{lf}　キノが<R1>頷<R2>うなず<R3>いて、エルメスがそこ{lf}で<R1>訊<R2>たず<R3>ねます。{lf}「確かに、<R1>確認<R2>かくにん<R3>のしようがない。	or is it another world, where they're starting over? I suppose it's absolutely impossible to tell."\n"I see," said Kino with a nod. Then Hermes had a question.\n"True, there's no way to check.	text
 M06789	System	bunsyou1.bin		44	0x2aa0	276	0xb8	novel	じゃあ、<R1>実際<R2>じっさい<R3>に“やり直してい{lf}る”とみんなが<R1>実感<R2>じっかん<R3>することは{lf}<R1>不可能<R2>ふかのう<R3>なら、そのシステムは<R1>存在<R2>そんざい<R3>{lf}しないと同じなんじゃない？」{lf}　その言葉に、{lf}「その通りです」{lf}　住人は<R1>頷<R2>うなず<R3>きました。そして、	But then, if it's impossible for anyone to actually feel that they're 'starting over', isn't that the same as the system not existing at all?"\nAt these words, the resident nodded.\n"Exactly.	text
 M06790	System	bunsyou1.bin		45	0x2bb5	210	0xbc	novel	「でも、私達は一つのことを知っ{lf}ています」{lf}「なんでしょうか？」「何を？」{lf}「“人生は何度何回失敗しても、{lf}<R1>簡単<R2>かんたん<R3>にやり直しがきく”というと{lf}てつもない<R1>希望<R2>きぼう<R3>があるってことを{lf}です」	But there is one thing we do know."\n"What would that be?"\n"What?"\n"That we have an incredible hope: 'No matter how many times you fail at life, you can easily start it over.'"	text
@@ -6794,7 +6794,7 @@ M06792	System	bunsyou1.bin		47	0x2d8b	280	0xc4	novel	「なるほどねえ。で
 M06793	System	bunsyou1.bin		48	0x2ea4	274	0xc8	novel	ず、今自殺する理由は私にはあり{lf}ません。もっとも、先ほど言った{lf}とおり、それが何度も何度も失敗{lf}した後の<R1>偶然<R2>ぐうぜん<R3>うまくいった一回、{lf}ではない<R1>確証<R2>かくしょう<R3>は何もありません{lf}が――、今いるこの私は、きちん{lf}ともしもの時のことを<R1>準備<R2>じゅんび<R3>しつ	I have no reason to kill myself. Of course, as I said earlier, I have no proof at all that this isn't the one time it happened to go well, after failing over and over again. But the me who's here now is properly prepared for the worst	text
 M06794	System	bunsyou1.bin		49	0x2fb7	234	0xcc	novel	つ、とっても幸せに<R1>暮<R2>く<R3>らしている{lf}のだからこれでいいんです」{lf}「なるほど……。そう思えば{lf}……」{lf}　キノが<R1>呟<R2>つぶや<R3>きました。{lf}　住人は、キノの<R1>漏<R2>も<R3>らした言葉は{lf}気にせずに、説明を<R1>続<R2>つづ<R3>けます。	and living very happily, so that's fine by me."\n"I see... If you think of it that way..." murmured Kino.\nThe resident paid no mind to the words Kino had let slip, and went on explaining.	text
 M06795	System	bunsyou1.bin		50	0x30a2	322	0xd0	novel	「こうして、この国の人は全員幸{lf}せです。不幸だと思う人は一度死{lf}んで、人生をやり直せばいいだけ{lf}ですから。自らの<R1>境遇<R2>きょうぐう<R3>を<R1>恨<R2>うら<R3>み、そ{lf}の恨みを<R1>罪<R2>つみ<R3>のない<R1>他者<R2>たしゃ<R3>にぶつける{lf}ような人も<R1>皆無<R2>かいむ<R3>です。そんなこと{lf}をする<R1>暇<R2>ひま<R3>があったら、セーブポイ	"And so everyone in this country is happy. Anyone who thinks they're unhappy only has to die once and start life over. There's also absolutely no one who resents their lot in life and takes it out on innocent people. If you have time to do that,	text
-M06796	System	bunsyou1.bin		51	0x31e5	218	0xd4	novel	ントからやり直した方が早いです{lf}からね。だからここは、過ごしや{lf}すくてとてもいい国ですよ。{lf}人が、人として人生を<R1>謳歌<R2>おうか<R3>でき{lf}る、<R1>素晴<R2>すば<R3>らしい場所です。旅人さ{lf}んもどうですか？」{lf}「どう、とは？」	it's quicker to start over from the save point. That's why this is such a good, comfortable country to live in. It's a wonderful place, where people can enjoy life to the full, as people. How about it, traveler?"\n"How about what?"	text
+M06796	System	bunsyou1.bin		51	0x31e5	218	0xd4	novel	ントからやり直した方が早いです{lf}からね。だからここは、過ごしや{lf}すくてとてもいい国ですよ。{lf}人が、人として人生を<R1>謳歌<R2>おうか<R3>でき{lf}る、<R1>素晴<R2>すば<R3>らしい場所です。旅人さ{lf}んもどうですか？」{lf}「どう、とは？」	it's quicker to start over from the save point. That's why this is such a good, comfortable country to live in. It's a wonderful place where people can live life to the fullest, as human beings should. How about it, traveler?"\n"How about what?"	text
 M06797	System	bunsyou1.bin		52	0x32c0	254	0xd8	novel	「この国の住人になりませんか？{lf}　――幸せなのはいいんですけ{lf}ど、やり直し<R1>希望<R2>きぼう<R3>の人達がポンポ{lf}ン死んでしまうので、この世界の{lf}この国の人口は<R1>減<R2>へ<R3>ってるんですよ{lf}ね」{lf}　キノは、ひとまずその<R1>誘<R2>さそ<R3>いを<R1>断<R2>ことわ<R3>	"Won't you become a citizen here? Being happy is all very well, but the people who want to start over keep dropping dead left and right, so in this world, the population of this country is shrinking, you see."\nKino declined the invitation, for the time being,	text
 M06798	System	bunsyou1.bin		53	0x33bf	216	0xdc	novel	ると、{lf}「そのシステム、ですが、いつ頃{lf}どうやって<R1>造<R2>つく<R3>られたんですか？」{lf}　住人が答えます。{lf}「五年ほど前です。とある天才技{lf}術者集団がこの国に流れ着いて、{lf}“自国で禁止された<R1>驚異<R2>きょうい<R3>のシステ	and then asked,\n"About that system. When was it built, and how?"\nThe resident answered.\n"About five years ago. A certain group of genius engineers drifted into this country, and they built it here,	text
 M06799	System	bunsyou1.bin		54	0x3498	230	0xe0	novel	ム”として<R1>我<R2>わ<R3>が国で作り上げまし{lf}た。それはもう、<R1>熱狂<R2>ねっきょう<R3>的に<R1>迎<R2>むか<R3>えら{lf}れましたよ」{lf}「では、次の質問を。――五年{lf}前、この国の人口はどれほどあり{lf}ましたか？」{lf}「確か、今より三倍は多かったと	saying it was 'an astounding system that was banned in our own country'. Oh, it was welcomed with wild enthusiasm."\n"Then here's my next question. Five years ago, what was the population of this country?"\n"I believe it was at least three times	text
@@ -6811,7 +6811,7 @@ M06809	System	bunsyou2.bin		2	0x2a6	310	0x10	novel	ちゃんって、<R1>一応<
 M06810	System	bunsyou2.bin		3	0x3dd	238	0x14	novel	んと<R1>説得<R2>せっとく<R3>しようとしてんじゃねェ{lf}ぞ！？　そんなん理由になってた{lf}まるか！　あのドクロは出てるん{lf}だろ！？　このゲームに！　どう{lf}やって出てるんだ！？　ヤツこそ{lf}ＣＥＲＯを通れねェ<R1>前科<R2>ぜんか<R3>持ちじゃ{lf}ねえかよォ！」	Don't you try and talk me round all nice and proper! Like hell that's a reason! That Dokuro's in it, ain't she?! In this game! How'd she get in?! If anybody's got a record that'd never get past CERO, it's her!"	text
 M06811	System	bunsyou2.bin		4	0x4cc	214	0x18	novel	「こ、声が大きいよゼブルちゃ{lf}んッ！！」{lf}「というかそもそもだ！　どうし{lf}てオレみたいな使い勝手のいい新{lf}キャラを最終巻で出すんだよ！　{lf}現にドクロはこの<R1>短編<R2>たんぺん<R3>にだってま{lf}だ顔出してねェじゃねェか！！　	"Y-you're too loud, Zebul-chan!!"\n"And another thing! Who brings in a handy new character like me in the very last volume?! Look, Dokuro hasn't even shown her face in this short story yet!!	text
 M06812	System	bunsyou2.bin		5	0x5a3	260	0x1c	novel	あいつに<R1>関<R2>かか<R3>わるクリエイターは{lf}<R1>結局<R2>けっきょく<R3>みんなアイツを持て<R1>余<R2>あま<R3>して{lf}るんだよォ！　だからオレを使{lf}え！　もっと<R1>出番<R2>でばん<R3>をよこせってん{lf}だァッ！！」{lf}「ゼブルちゃんてそんなにぶっ{lf}ちゃけキャラだったっけ！？　	Every creator who gets mixed up with her ends up not knowing what to do with her! So use me! Gimme more scenes, I'm telling ya!!"\n"Were you always this brutally frank, Zebul-chan?!	text
-M06813	System	bunsyou2.bin		6	0x6a8	224	0x20	novel	というか、キミのコトに<R1>関<R2>かん<R3>しては{lf}作者もけっこう<R1>悔<R2>く<R3>やんでるみたい{lf}なんで、だからこそ、言いっこな{lf}しでお願い…！」{lf}「答えろクサカベサクラ！　オレ{lf}はそんなにマイナーか！？　マイ{lf}ナーな存在なのか！？」	I mean, the author seems to have quite a few regrets about you himself, so please, I'm begging you, let's leave it unsaid...!"\n"Answer me, Sakura Kusakabe! Am I that minor?! Am I some minor nobody?!"	text
+M06813	System	bunsyou2.bin		6	0x6a8	224	0x20	novel	というか、キミのコトに<R1>関<R2>かん<R3>しては{lf}作者もけっこう<R1>悔<R2>く<R3>やんでるみたい{lf}なんで、だからこそ、言いっこな{lf}しでお願い…！」{lf}「答えろクサカベサクラ！　オレ{lf}はそんなにマイナーか！？　マイ{lf}ナーな存在なのか！？」	I mean, the author seems to have his own regrets about you, so please, I'm begging you, let's drop it...!"\n"Answer me, Sakura Kusakabe! Am I that obscure?! Does nobody know who I am?!"	text
 M06814	System	bunsyou2.bin		7	0x789	244	0x24	novel	「そ、そういえば、このあいだ{lf}僕、ドクロちゃんとゼブルちゃん{lf}の名前で、グーグル<R1>検索<R2>けんさく<R3>してみた{lf}んだけど……」{lf}「ナゼゆえに！？　い、いや、今{lf}は理由を<R1>問<R2>と<R3>うまい！　言え！　{lf}<R1>結果<R2>けっか<R3>はどうだったんだ！？」	"C-come to think of it, the other day I tried Googling Dokuro-chan's name and yours, Zebul-chan..."\n"What for?! N-no, I won't ask why now! Spit it out! What'd you get?!"	text
 M06815	System	bunsyou2.bin		8	0x87e	282	0x28	novel	「ドクロちゃんは<R1>約<R2>やく<R3>六十万件の{lf}ヒットで、ゼブルちゃんは……」{lf}「おいもったいぶるなッ！　<R1>幾<R2>いく<R3>つ{lf}だったんだ！？　<R1>贅沢<R2>ぜいたく<R3>は言わ{lf}ねぇ、ドクロは<R1>一応<R2>いちおう<R3>タイトルにも{lf}なってるからな。で、オレのヒッ{lf}ト数はどんくらいだったんだ！？	"Dokuro-chan got about six hundred thousand hits, and Zebul-chan got..."\n"Hey, don't keep me hanging! How many was it?! I won't ask for the moon. Dokuro's name is in the title, after all. So, how many hits did I get?!	text
 M06816	System	bunsyou2.bin		9	0x999	214	0x2c	novel	　五十万か？　四十万か！？」{lf}「二千ヒットだった」{lf}「っておおおィィィィッ！！！？{lf}　なんだそれ！　もはやケタが<R1>違<R2>ちが<R3>{lf}う！！　そんなモノなのかオレの{lf}力は！！　っていうかやっぱりも{lf}う本当に殺すぞお前ッ！」	Five hundred thousand? Four hundred thousand?!"\n"Two thousand."\n"WHAAAAAT?!! What the hell is that?! That's not even the same number of digits!! Is that all I'm worth?!! Y'know what, I really am gonna kill you!"	text
@@ -6971,7 +6971,7 @@ M06969	System	bunsyou3.bin		122	0x6107	198	0x1f0	novel	た。でも慌てるこ�
 M06970	System	bunsyou3.bin		123	0x61ce	166	0x1f4	novel	『待ち人来たり？』{lf}「そうみたい。元いた場所に戻っ{lf}てろって」{lf}『じゃあ操緒も一緒に――』{lf}「ううん、いい」{lf}　こちらにふわりと飛んでこよう{lf}とする操緒ちゃんを私は手で制し	'So, is the one you've been waiting for on his way?'\n"It looks that way. He told me to go back to where I started."\n'Then I'll come with--'\n"No, that's all right."\nI held up a hand as Misao-chan started to float over.	text
 M06971	System	bunsyou3.bin		124	0x6275	200	0x1f8	novel	た。操緒ちゃんがきょとんとした{lf}顔をする。{lf}『え、なんで？』{lf}「たぶん、私は<R1>ここ<R2>・　・<R3>にいるべき人{lf}間じゃないの。今ここ、すごく時{lf}空が歪んでるらしくって、私はそ{lf}れで何かの間違いで迷い込んだよ	Misao-chan gave me a blank look.\n'Huh? Why?'\n"I don't think I belong in this world. Time and space are badly warped here right now, and I think I only wandered in by accident.	text
 M06972	System	bunsyou3.bin		125	0x633e	206	0x1fc	novel	うなものだから、本来ここの人間{lf}の操緒ちゃんと一緒にいると、た{lf}だでさえ歪んでいる空間がさらに{lf}歪んじゃうみたい」{lf}『そっ……か』{lf}　<R1>曖昧<R2>あいまい<R3>な説明だけれども、操緒{lf}ちゃんはわかってくれたようだ。	You belong here, Misao-chan, so if we stay together, I think we'll only make the distortion worse."\n'I... see.'\nIt was a vague explanation, but Misao-chan seemed to understand.	text
-M06973	System	bunsyou3.bin		126	0x640d	210	0x200	novel	その透き通った瞳に寂しさのよう{lf}なものが浮かぶ。たぶん今、私も{lf}同じような目をしていると思うけ{lf}れど、彼女がそんな目をしてくれ{lf}ることが嬉しくもあった。{lf}　それから私は、操緒ちゃんの足{lf}元で横たわるコートの娘に目を向	Something like loneliness rose in those clear eyes. I was probably looking at her the same way, but it also made me happy that she would look like that for me.\nThen I turned my eyes to the girl in the coat lying at Misao-chan's feet.	text
+M06973	System	bunsyou3.bin		126	0x640d	210	0x200	novel	その透き通った瞳に寂しさのよう{lf}なものが浮かぶ。たぶん今、私も{lf}同じような目をしていると思うけ{lf}れど、彼女がそんな目をしてくれ{lf}ることが嬉しくもあった。{lf}　それから私は、操緒ちゃんの足{lf}元で横たわるコートの娘に目を向	Something like loneliness crept into those clear eyes. I was probably looking at her the same way. Still, it made me happy to know she'd miss me.\nThen I turned to the girl in the coat lying at Misao-chan's feet.	text
 M06974	System	bunsyou3.bin		127	0x64e0	172	0x204	novel	けた。{lf}「その娘もたぶん、どこかまった{lf}く違う世界から迷い込んだと思{lf}う。これ以上空間を乱すわけには{lf}いかないから私はここでお別れだ{lf}けど、操緒ちゃんはその娘につい{lf}ててあげて」	"I think that girl strayed in from some completely different world, too. I can't disturb space any more than I already have, so this is goodbye for me. But please stay with her, Misao-chan."	text
 M06975	System	bunsyou3.bin		128	0x658d	184	0x208	novel	『う、うん。わかった。でも、{lf}柚島ちゃん一人で平気？　さっき{lf}みたいなのがまだいるかもしれ{lf}ないし……』{lf}「平気よ。ある程度の傷なら自分{lf}で治せばいいし。それより、操緒{lf}ちゃんこそ大丈夫？」	'O-okay. I will. But will you be all right by yourself, Yuzushima-chan? There might be more of those things from before...'\n"I'll be fine. If I get hurt a little, I can just heal myself. What about you, Misao-chan? Will you be okay?"	text
 M06976	System	bunsyou3.bin		129	0x6646	180	0x20c	novel	『大丈夫だよ。操緒にはそもそも{lf}何も当たらないし』{lf}　実はさっきもあの尖った触角に{lf}刺されちゃったんだよね、となか{lf}なかに衝撃的な告白を聞いて{lf}しまった。{lf}　でもどうやらこのコートの娘の	'I'm fine. Nothing can hurt me anyway.'\nIn fact, those pointy feelers had gone right through her earlier, too, Misao-chan added. That was quite a confession.\nStill, it looked as if I could leave	text
@@ -6981,7 +6981,7 @@ M06979	System	bunsyou3.bin		132	0x68b7	168	0x218	novel	から」{lf}　私がそ
 M06980	System	bunsyou3.bin		133	0x6960	184	0x21c	novel	『でもわかった。ちゃんと伝えと{lf}くよ』{lf}　そう言って、操緒ちゃんはまた{lf}ふわりと私の前に降り立った。{lf}二人、じっと見つめ合う。{lf}握手したいところだけど、どうも{lf}それは無理そうだ。でも、そんな	'I get it, though. I'll be sure to tell them.'\nWith that, Misao-chan floated down in front of me again. The two of us gazed at each other.\nI wanted to shake her hand, but that didn't seem to be possible. Still,	text
 M06981	System	bunsyou3.bin		134	0x6a19	190	0x220	novel	ものができなくても通じ合えるも{lf}のはいくらでもある。{lf}「ちょっとヘタレな智春くんによ{lf}ろしくね。たぶん、空間が安定す{lf}れば見つかると思う」{lf}『うん。そちらこそ、無茶しがち{lf}な軋人くんによろしくね』	there are plenty of ways to reach each other without that.\n"Say hi to your slightly wimpy Tomoharu-kun for me. I think you'll find him once space settles down."\n'I will. And you say hi to your reckless Kishito-kun.'	text
 M06982	System	bunsyou3.bin		135	0x6ad8	196	0x224	novel	「任せて。あんまり変なことに首{lf}突っ込まないように<R1>手綱<R2>たづな<R3>でもつけ{lf}ておくから」{lf}『あ、いいねそれ。うちの智春に{lf}も試してみようかな』{lf}　また二人で笑い、私たちは心の{lf}中で握手をかわした。	"Leave it to me. I'll put a leash on him or something, so he doesn't go sticking his nose into too much weird stuff."\n'Ooh, I like it. Maybe I'll try that on my Tomoharu, too.'\nWe laughed together once more, and in our hearts, we shook hands.	text
-M06983	System	bunsyou3.bin		136	0x6b9d	144	0x228	novel	「じゃあね」{lf}『じゃあね』{lf}　そうして、私は音楽室を出て校{lf}庭に向かった。いつまでもこちら{lf}に手を振ってくれる優しい幽霊の{lf}視線を背中に感じながら。{lf}	"Bye."\n'Bye.'\nAnd so I left the Music Room and headed for the schoolyard, feeling on my back the gaze of a kind ghost who went on waving to me for as long as I was in sight.	text
+M06983	System	bunsyou3.bin		136	0x6b9d	144	0x228	novel	「じゃあね」{lf}『じゃあね』{lf}　そうして、私は音楽室を出て校{lf}庭に向かった。いつまでもこちら{lf}に手を振ってくれる優しい幽霊の{lf}視線を背中に感じながら。{lf}	"Bye."\n'Bye.'\nAnd so I left the Music Room and headed for the schoolyard. I could feel that kind ghost watching me go, waving until I was out of sight.	text
 M06984	System	bunsyou3.bin		137	0x6c2e	53	0x22c	novel	　幽霊嫌いも、かなり克服できた{lf}んじゃないかなと思う。	I think I've pretty well gotten over my fear of ghosts, too.	text
 M06985	System	bunsyou4.bin		0	0x298	188	0x8	novel	　０{lf}　{lf}　目の前にあったのは真っ暗な<R1>闇<R2>やみ<R3>{lf}に包まれた<R1>廊下<R2>ろうか<R3>だった。{lf}　昼間はどちらかというと開放感{lf}に<R1>溢<R2>あふ<R3>れていて明るい感じの、開け{lf}た造りの学園。	0\n\nThe hallway that lay before our eyes was swallowed up in pitch-black darkness.\nBy day, this was a bright, open sort of school, with an airy layout that all but overflowed with a sense of freedom.	text
 M06986	System	bunsyou4.bin		1	0x355	202	0xc	novel	　それが今は何かが<R1>迫<R2>せま<R3>ってくるよ{lf}うな暗闇の<R1>圧迫感<R2>あっぱくかん<R3>にさらされて、{lf}まるで違った場所のように見えて{lf}いる。{lf}「ぶ、不気味な感じだね、おに～{lf}さん……」{lf}「ん、あ、ああ……」	Now, though, under the crushing weight of a darkness that seemed to be closing in on us from all sides, it looked like a different place entirely.\n"Th-this is kinda creepy, huh, mister~...?"\n"Hm? Y-yeah..."	text
@@ -7034,7 +7034,7 @@ M07032	System	bunsyou4.bin		47	0x258d	268	0xc4	novel	た無口な少女』{lf}�
 M07033	System	bunsyou4.bin		48	0x269a	212	0xc8	novel	一感想だが、目的である音楽室{lf}（三階）に向かうためには目下の{lf}ところ次の三つが問題となる。{lf}　一つはここから階段に行く途中{lf}にある第二購買部：『購買部をさ{lf}まよう飢えた噛みつきシスター』{lf}　もう一つは階段を上った先にあ	or just my own personal impression. The point was that three of them posed an immediate problem if we were to reach the music room (third floor).\nThe first was at the second school store, on the way to the stairs: "The Famished Biting Sister Who Wanders the School Store."\nThe next was in the hallway	text
 M07034	System	bunsyou4.bin		49	0x276f	246	0xcc	novel	る廊下：『廊下を疾走する喋る{lf}バイクとゴーストライダー』{lf}　そしてその廊下を少し進んだと{lf}ころにある食堂：『炎に包まれた{lf}炎髪灼眼のメロンパン好き少女』{lf}　これらは音楽室に行くにあたっ{lf}てどういう<R1>経路<R2>けいろ<R3>を使っても<R1>不可避<R2>ふかひ<R3>	at the top of those stairs: "The Talking Motorcycle and Ghost Rider That Race Down the Hallway."\nAnd then, a little way along that hallway, the cafeteria: "The Flame-Haired Burning-Eyed Girl, Wreathed in Flames, Who Loves Melon Bread."\nWhatever route we took to the music room,	text
 M07035	System	bunsyou4.bin		50	0x2866	194	0xd0	novel	の場所なのだ。{lf}「う、うう～……もう楽譜なんて{lf}い～じゃん……後は葉月さんたち{lf}に任せて<R1>証拠隠滅<R2>しょうこいんめつ<R3>してもらおう{lf}よ～……」{lf}　美夏が半泣き状態になりながら{lf}そんなことを言う。	these were places we could not avoid.\n"U-ugh... Who cares about the sheet music anymore~... Let's just leave the rest to Hazuki-san and the others and have them destroy the evidence~..."\nMika was half in tears as she said it.	text
-M07036	System	bunsyou4.bin		51	0x2929	224	0xd4	novel	　普段のかしましぶりからはあま{lf}り想像できない弱気な<R1>台詞<R2>せりふ<R3>。{lf}　一見あらゆる面で正反対に見え{lf}るこのお嬢様姉妹だが、こういっ{lf}たホラー系のものが苦手って点で{lf}はこの上なく共通してるんだよ{lf}な。しかも十四歳という歳も	It was a timid line, hard to imagine from the racket she usually made.\nAt first glance these two young ladies seemed like opposites in every respect, but when it came to being bad with this sort of horror stuff, the sisters could not have been more alike. And what with	text
+M07036	System	bunsyou4.bin		51	0x2929	224	0xd4	novel	　普段のかしましぶりからはあま{lf}り想像できない弱気な<R1>台詞<R2>せりふ<R3>。{lf}　一見あらゆる面で正反対に見え{lf}るこのお嬢様姉妹だが、こういっ{lf}たホラー系のものが苦手って点で{lf}はこの上なく共通してるんだよ{lf}な。しかも十四歳という歳も	It was a timid remark, hard to imagine from someone who usually made such a racket.\nAt first glance the sisters seemed like polar opposites, but when it came to scary stuff, they were two of a kind. And what with	text
 M07037	System	bunsyou4.bin		52	0x2a0a	206	0xd8	novel	相まって、実のところこっちの{lf}ツインテール娘の方が怖がりの度{lf}合いは高かったりもするわけで。{lf}「お、おに～さん、手、離したり{lf}したら、や、やだからね。も、も{lf}しわたしの許可なく離したりした{lf}ら、お、おしおきなんだ	her being only fourteen, it was actually the girl with the twintails who was the more frightened of the two.\n"M-mister, d-don't you dare let go of my hand, okay? I-if you let go without my permission, y-you're getting	text
 M07038	System	bunsyou4.bin		53	0x2ad9	172	0xdc	novel	からっ……！」{lf}「あー、分かってるって」{lf}　というかこれだけしっかりとし{lf}がみつかれたらたとえ振りほどこ{lf}うとしても振りほどけんだろう。{lf}　なのでそのことはさして問題{lf}じゃない。	punished, got it~...!"\n"Yeah, yeah, I know."\nIn fact, with her clinging on this tightly, I probably couldn't have shaken her off if I'd tried.\nSo that wasn't much of a problem.	text
 M07039	System	bunsyou4.bin		54	0x2b86	150	0xe0	novel	　むしろ俺としてはもっと気にか{lf}かることがある。{lf}　それは――{lf}　ぎゅ～～。{lf}　現在の対ツインテール娘的状況{lf}だったりする。{lf}　力いっぱいぴったりと腕にしが	If anything, there was something else that weighed on my mind far more.\nNamely--\nSqueeeze.\n--my current situation vis-a-vis the girl with the twintails.\nClinging to my arm with all her might	text
@@ -7183,15 +7183,15 @@ M07181	System	bunsyou5.bin		32	0x1820	220	0x88	novel	ツは四天王の中でも
 M07182	System	bunsyou5.bin		33	0x18fd	174	0x8c	novel	戦ってくれるんですよ」{lf}奏「なるほど。登場するヒロイン{lf}も<R1>豪華<R2>ごうか<R3>な顔ぶれですね」{lf}操「そうでしょう、そうで{lf}しょう」{lf}奏「そのぶんバストは貧相な人が{lf}多いですけど」	fight right alongside them!\nKanade: I see. It's quite a lavish lineup of heroines, isn't it?\nMisao: Isn't it? Isn't it just?\nKanade: Although a lot of them are rather less lavish in the bust.	text
 M07183	System	bunsyou5.bin		34	0x19ac	228	0x90	novel	操「ちょっ……こらっ！　失礼な{lf}ことを言うな！」{lf}奏「あの、でも、本当にすごい{lf}顔ぶれで……まずは<R1>伊里野加奈<R2>いりや　かな<R3>{lf}さんですね。電撃文庫の中でも名{lf}作の<R1>誉<R2>ほま<R3>れ高い『イリヤのソバ、{lf}ＵＦＯ焼きそば』から」	Misao: Wha-- Hey! Don't be so rude!\nKanade: Um, but it really is an amazing lineup... First we have Kana Iriya-san. She's from a work renowned as a masterpiece even among Dengeki Bunko titles, "Iriya no Soba, UFO Yakisoba."	text
 M07184	System	bunsyou5.bin		35	0x1a91	184	0x94	novel	操「空！　『イリヤの空、ＵＦＯ{lf}の夏』！　なによそのカップ焼き{lf}そばのＣＭみたいなボケは！　{lf}いくらなんでも強引すぎる{lf}だろ！」{lf}奏「続いて、こちらも人気作品で{lf}すけれども、『キノコの旅』の	Misao: Sora! It's "Iriya no Sora, UFO no Natsu"! What kind of gag is that, a commercial for instant yakisoba?! Talk about forced!\nKanade: Next, from another popular series, we have the heroine of "Kinoko's Journey,"	text
-M07185	System	bunsyou5.bin		36	0x1b4a	186	0x98	novel	ヒロインのキノコさん」{lf}操「コはいらないから！　〝たけ{lf}のこの里〟の仲間みたくなっ{lf}ちゃってるから！　『キノの旅』{lf}のキノさんね」{lf}奏「はい。そして『とある魔術の{lf}筋少目録』から、インデックス	Kinoko-san.\nMisao: Drop the "ko"! That's a mushroom! She'll end up on the snack shelf next to the Takenoko no Sato! It's Kino-san, from "Kino's Journey"!\nKanade: Yes. And from "A Certain Magical King-Show Index," we have Index-san.	text
-M07186	System	bunsyou5.bin		37	0x1c05	186	0x9c	novel	さん」{lf}操「『禁書目録《イン{lf}デックス》』ね。<R1>大槻<R2>おおつき<R3>ケンヂさん{lf}たちのバンドのディスコグラフィ{lf}とは違うんだから。とあるまじゅ{lf}ちゅの……『とある魔術の禁書{lf}目録』だから！」	Misao: Just "Index"! King-Show is Kenji Ohtsuki's band! This isn't a list of their records! It's "A Shertain Mashical"... "A Certain Magical Index"!	text
+M07185	System	bunsyou5.bin		36	0x1b4a	186	0x98	novel	ヒロインのキノコさん」{lf}操「コはいらないから！　〝たけ{lf}のこの里〟の仲間みたくなっ{lf}ちゃってるから！　『キノの旅』{lf}のキノさんね」{lf}奏「はい。そして『とある魔術の{lf}筋少目録』から、インデックス	Kinoko-san.\nMisao: Drop the "ko"! That's a mushroom! She'll end up on the snack shelf next to the Takenoko no Sato! It's Kino-san, from "Kino's Journey"!\nKanade: Yes. And from "A Certain Musical Index," we have Index-san.	text
+M07186	System	bunsyou5.bin		37	0x1c05	186	0x9c	novel	さん」{lf}操「『禁書目録《イン{lf}デックス》』ね。<R1>大槻<R2>おおつき<R3>ケンヂさん{lf}たちのバンドのディスコグラフィ{lf}とは違うんだから。とあるまじゅ{lf}ちゅの……『とある魔術の禁書{lf}目録』だから！」	Misao: "Magical"! We're not talking about the discography of Kenji Ohtsuki's band, King-Show! It's "A Shertain Mashical"... "A Certain Magical Index"!	text
 M07187	System	bunsyou5.bin		38	0x1cc0	208	0xa0	novel	奏「（ぷっ）……<R1>噛<R2>か<R3>んだ……」{lf}操「うるさい！」{lf}奏「次は『<R1>灼眼<R2>しゃくがん<R3>のシャナ』の{lf}ヒロインの、あー……{lf}メロンパンナさん？」{lf}操「違うわ！　そこは普通に{lf}シャナさんでいいでしょうが！　	Kanade: (Pfft) ...You tripped over it...\nMisao: Shut up!\nKanade: Next is the heroine of "Shakugan no Shana," um... Melonpanna-san?\nMisao: Wrong! What's so hard about just saying Shana-san?!	text
 M07188	System	bunsyou5.bin		39	0x1d91	186	0xa4	novel	メロンパンナちゃんは全然べつの{lf}作品のヒロインだから。いや、た{lf}しかにメロンパンは好きだけれど{lf}も！」{lf}奏「メロメロパーンチ！」{lf}操「かないみかさんの声マネをす{lf}るな！　もうワケわからんわ！」	Melonpanna-chan is the heroine of a totally different show! I mean, okay, Shana does love her melon bread, but still!\nKanade: Melo-Melo Paaaunch!\nMisao: Don't do Mika Kanai's voice! I can't even follow you anymore!	text
 M07189	System	bunsyou5.bin		40	0x1e4c	188	0xa8	novel	奏「そして次のヒロインは『とら{lf}ドラ！』から、<R1>逢坂<R2>あいさか<R3>タイガー道場{lf}さん」{lf}操「道場をつけるな、道場を！」{lf}奏「え？　弟子１号のほうでした{lf}か？」{lf}操「どっちも違う！　道場がいら	Kanade: And our next heroine, from "Toradora!", is Tiger Dojo Aisaka-san.\nMisao: Lose the dojo! The dojo!\nKanade: Huh? Did you mean Disciple No. 1?\nMisao: Neither one! I'm saying we don't need	text
 M07190	System	bunsyou5.bin		41	0x1f09	208	0xac	novel	ないって言ってんの。『とら{lf}ドラ！』の<R1>逢坂大河<R2>あいさか　たいが<R3>さん！　名前{lf}に道場なんてついてる人間がいる{lf}かっ！」{lf}奏「あの……道場六三郎さん{lf}とか……」{lf}操「それは<R1>道場<R2>みちば<R3>っていう名字	any dojo! It's Taiga Aisaka-san, from "Toradora!" Who on earth has "Dojo" in their name?!\nKanade: Um... Rokusaburo Dojo-san, for instance...\nMisao: That's a surname, and it's read	text
 M07191	System	bunsyou5.bin		42	0x1fda	200	0xb0	novel	だよ！　料理の鉄人は関係ない{lf}だろ！」{lf}奏「あー……続けて『<R1>撲殺<R2>ぼくさつ<R3>天使{lf}ドクロちゃん』のヒロインの、{lf}ド・クロ・チャンさん」{lf}操「いや、いちおうあってるけど{lf}さ……なんでオシャレなフレンチ	"Michiba"! What does an Iron Chef have to do with this?!\nKanade: Ah... Moving on, the heroine of "Bludgeoning Angel Dokuro-chan," D'Eau Cou Roux Chan-san.\nMisao: Well, okay, technically that's right... but why say it like the name of some chic French	text
 M07192	System	bunsyou5.bin		43	0x20a3	196	0xb4	novel	レストランの店名みたいな発音な{lf}のよ？　いいかげん料理から離れ{lf}なさいよ。だいたい、チャンさん{lf}て変でしょ。敬称、二個もいらな{lf}いでしょ」{lf}奏「あー……じゃあ、ドクロ？」{lf}操「全部取るな！　ドクロちゃん	restaurant? Get off the subject of food already. And anyway, "Chan-san" is just weird. Nobody needs two honorifics.\nKanade: Ah... Then, Dokuro?\nMisao: Don't take them all off! It's Dokuro-chan!	text
-M07193	System	bunsyou5.bin		44	0x2168	252	0xb8	novel	な！　フルネームは<R1>三塚井<R2>みつかい<R3>ドクロ{lf}ちゃん！」{lf}奏「そしてさらに『<R1>野坂昭如<R2>のさか　あきゆき<R3>の{lf}秘密』から野坂昭如さん」{lf}操「ちょっと待てっ！　野坂昭如{lf}は『<R1>火垂<R2>ほた<R3>るの墓』の原作者でしょ{lf}うが！　電撃作品のヒロインでも	Dokuro-chan, full name Dokuro Mitsukai!\nKanade: And then, from "Akiyuki Nosaka's Secret," we also have Akiyuki Nosaka-san.\nMisao: Hold it right there! Akiyuki Nosaka is the man who wrote "Grave of the Fireflies"! He's not the heroine of a Dengeki title	text
+M07193	System	bunsyou5.bin		44	0x2168	252	0xb8	novel	な！　フルネームは<R1>三塚井<R2>みつかい<R3>ドクロ{lf}ちゃん！」{lf}奏「そしてさらに『<R1>野坂昭如<R2>のさか　あきゆき<R3>の{lf}秘密』から野坂昭如さん」{lf}操「ちょっと待てっ！　野坂昭如{lf}は『<R1>火垂<R2>ほた<R3>るの墓』の原作者でしょ{lf}うが！　電撃作品のヒロインでも	Dokuro-chan! Full name, Dokuro Mitsukai-chan!\nKanade: And then, from "Akiyuki Nosaka's Secret," we also have Akiyuki Nosaka-san.\nMisao: Hold it right there! Akiyuki Nosaka is the man who wrote "Grave of the Fireflies"! He's not the heroine of a Dengeki title	text
 M07194	System	bunsyou5.bin		45	0x2265	204	0xbc	novel	なんでもないっての！」{lf}奏「でも、気になりませんか、{lf}野坂昭如の秘密？」{lf}操「いやそれは気になるけど、今{lf}はそういう話をしてるんじゃない{lf}から！」{lf}奏「じゃあ『<R1>芋洗坂係長<R2>いもあらいざかかかりちょう<R3>の	or anything of the kind!\nKanade: But don't you wonder what it is? Akiyuki Nosaka's secret?\nMisao: Well, sure I do, but that's not what we're talking about right now!\nKanade: Then how about "Section Chief Imoaraizaka's	text
 M07195	System	bunsyou5.bin		46	0x2332	202	0xc0	novel	秘密』？」{lf}操「〝坂〟しかあってないでしょ{lf}うが！　『<R1>乃木坂春香<R2>のぎざか　はるか<R3>の秘密』の{lf}乃木坂春香さんだってば！　〝白{lf}銀の星屑《ニュイ・エト{lf}ワーレ》〟と呼ばれている学園{lf}のアイドルですよ」	Secret"?\nMisao: The only part you got right is the "zaka"! It's Haruka Nogizaka-san, from "Haruka Nogizaka's Secret"! She's the idol of her whole school, the one they call the Silver Stardust!	text
 M07196	System	bunsyou5.bin		47	0x23fd	190	0xc4	novel	奏「〝黑鐵《クロガネ》の生贄{lf}《イケニエ》〟の操緒さんとは、{lf}えらい違いですね」{lf}操「悪かったわねっ！」{lf}奏「以上の電撃文庫作品の人気{lf}ヒロインたち、ほか一名と協力し{lf}て戦うゲームというわけです」	Kanade: That's a far cry from Misao-san, who gets called "the Sacrifice to Kurogane."\nMisao: Well, excuse me!\nKanade: And so, it's a game where you fight alongside all of these popular Dengeki Bunko heroines, plus one other.	text
@@ -7437,7 +7437,7 @@ M07435	System	bunsyou6.bin		185	0xb8dd	196	0x2ec	novel	声を掛ける。{lf}　
 M07436	System	bunsyou6.bin		186	0xb9a2	200	0x2f0	novel	「はぁ？」{lf}「それだけじゃなくって、電撃文{lf}庫の色々な女の子達に会ったす{lf}よ！」{lf}「<R1>解<R2>わか<R3>った解った。病院にいこう{lf}な。な！」{lf}　<R1>妄言<R2>もうげん<R3>にしか聞こえぬ事を<R1>呟<R2>つぶや<R3>く	"Huh?"\n"And not just her! I met all kinds of girls from Dengeki Bunko!"\n"Okay, okay. Let's get you to a hospital. All right?"\nAt this muttering, which sounded like nothing but delusion,	text
 M07437	System	bunsyou6.bin		187	0xba6b	308	0x2f4	novel	<R1>遊馬崎<R2>ゆまさき<R3>に、<R1>門田<R2>かどた<R3>はいつもの事かと{lf}<R1>溜息<R2>ためいき<R3>を吐いた。{lf}　ところが、今日の遊馬崎にはど{lf}ことなくいつも以上の<R1>余裕<R2>よゆう<R3>が感じ{lf}られる。{lf}「<R1>無駄<R2>むだ<R3>っすよ、現代医学じゃ<R1>解明<R2>かいめい<R3>{lf}できない<R1>素敵<R2>すてき<R3>ファンタジーな一時	Kadota sighed, figuring it was just Yumasaki being Yumasaki.\nToday, however, Yumasaki seemed somehow even more sure of himself than usual.\n"It's no use. It was a wonderful, fantastic time that modern medicine can't explain!	text
 M07438	System	bunsyou6.bin		188	0xbba0	254	0x2f8	novel	だったんすから！　その<R1>証拠<R2>しょうこ<R3>にほ{lf}ら、サインを<R1>貰<R2>もら<R3>ってきたっす{lf}よ！」{lf}　そう言って、<R1>遊馬崎<R2>ゆまさき<R3>はリュック{lf}の中から<R1>分厚<R2>ぶあつ<R3>い<R1>色紙<R2>しきし<R3>の束を取り出{lf}した。{lf}「こんな事もあろうかと、常に	And here's the proof. Look, I got their autographs!"\nWith that, Yumasaki took a thick stack of autograph boards out of his backpack.\n"I'm so glad I always carry around ten or so	text
-M07439	System	bunsyou6.bin		189	0xbc9f	286	0x2fc	novel	１０枚ぐらいサイン<R1>色紙<R2>しきし<R3>を持ち歩{lf}いていて良かった……！　帰る前{lf}に学校中を回って、目に付いた子{lf}達にサインを<R1>貰<R2>もら<R3>ってきたっす！」{lf}「サインてお前」{lf}　<R1>門田<R2>かどた<R3>が<R1>覗<R2>のぞ<R3>き込むと、そこには{lf}様々な<R1>筆跡<R2>ひっせき<R3>で文字が描かれてい	autograph boards, just in case something like this happens...! Before I came home, I went all around the school and got every girl I spotted to sign one!"\n"Autographs? Come on, man."\nKadota peered at the boards, which were covered in writing in all sorts of hands.	text
+M07439	System	bunsyou6.bin		189	0xbc9f	286	0x2fc	novel	１０枚ぐらいサイン<R1>色紙<R2>しきし<R3>を持ち歩{lf}いていて良かった……！　帰る前{lf}に学校中を回って、目に付いた子{lf}達にサインを<R1>貰<R2>もら<R3>ってきたっす！」{lf}「サインてお前」{lf}　<R1>門田<R2>かどた<R3>が<R1>覗<R2>のぞ<R3>き込むと、そこには{lf}様々な<R1>筆跡<R2>ひっせき<R3>で文字が描かれてい	autograph boards, just in case something like this happens...! Before I came home, I went all around the school collecting autographs from the girls I spotted!"\n"Autographs? Come on, man."\nKadota peered at the boards, which were covered in writing in all sorts of hands.	text
 M07440	System	bunsyou6.bin		190	0xbdbe	222	0x300	novel	る。{lf}　『乃木坂春香』『水無神操緒』{lf}『伊里野加奈』といった通常の{lf}日本語名から『シャナ』『ＩＮＤ{lf}ＥＸ』『みつかいドクロ』といっ{lf}たサインなのかなんなのか良く<R1>解<R2>わか<R3>{lf}らないもの。どこかの国の<R1>言語<R2>げんご<R3>と	They ran from ordinary Japanese names, like "Haruka Nogizaka", "Misao Minakami" and "Kana Iriya", to things that might or might not have been autographs, like "Shana", "INDEX" and "Dokuro Mitsukai". Some looked to be in the language of some other country,	text
 M07441	System	bunsyou6.bin		191	0xbe9d	270	0x304	novel	思しきものや、何故か<R1>足跡<R2>あしあと<R3>がつい{lf}ている<R1>色紙<R2>しきし<R3>まで様々だった。{lf}「こんなものまでどっからか<R1>調達<R2>ちょうたつ<R3>{lf}しやがって……。まさかお前、一{lf}枚につき一万円とかで<R1>露天商<R2>ろてんしょう<R3>から{lf}買ったりしたんじゃないだろう{lf}な？」	and one, for some reason, had a footprint on it.\n"Where do you even get hold of this stuff...? Don't tell me you bought them off some street vendor for ten thousand yen apiece or something."	text
 M07442	System	bunsyou6.bin		192	0xbfac	256	0x308	novel	　本気で<R1>遊馬崎<R2>ゆまさき<R3>の事が心配にな{lf}り、本気で病院を探した方が良い{lf}のだろうかと迷う<R1>門田<R2>かどた<R3>。{lf}　しかし、その色紙は後ろから{lf}ひょいと取り上げられる。{lf}　背後で話を聞いていた<R1>狩沢<R2>かりさわ<R3>だ。{lf}「おい、狩沢からもなにか言って	Kadota was genuinely worried about Yumasaki now, and genuinely wondering if he should start looking for a hospital.\nBut then someone plucked the boards out of his hands from behind.\nIt was Karisawa, who had been listening in the back.\n"Hey, Karisawa, you tell him too...	text
@@ -7497,7 +7497,7 @@ M07495	System	bunsyou7.bin		40	0x2b9c	262	0xa8	novel	たいでんわとやらの
 M07496	System	bunsyou7.bin		41	0x2ca3	254	0xac	novel	座りなおしてきちんとこちらを{lf}向く。{lf}　<R1>普段<R2>ふだん<R3>は背中を丸めて<R1>椅子<R2>いす<R3>に座っ{lf}ているか、ねっころがっているか{lf}なので、<R1>背筋<R2>せすじ<R3>を伸ばして椅子に{lf}座っている<R1>姿<R2>すがた<R3>をあんまり見る<R1>機会<R2>きかい<R3>{lf}がない。	shifted in her chair and sat up properly to face him.\nShe was usually either sitting hunched over in her chair or lying around, so he didn't get many chances to see her sitting with her back straight.	text
 M07497	System	bunsyou7.bin		42	0x2da2	402	0xb0	novel	　細い<R1>肩<R2>かた<R3>の<R1>華奢<R2>きゃしゃ<R3>な体がすっくと{lf}<R1>背筋<R2>せすじ<R3>を<R1>伸<R2>の<R3>ばして<R1>椅子<R2>いす<R3>に座っている{lf}と、実に<R1>楚々<R2>そそ<R3>とした<R1>魅力<R2>みりょく<R3>に<R1>溢<R2>あふ<R3>れて{lf}いる。それでうっすらと<R1>微笑<R2>びしょう<R3>を<R1>湛<R2>たた<R3>{lf}えたまま<R1>膝<R2>ひざ<R3>の上で手を重ねていれ{lf}ば、何時間見つめていても<R1>飽<R2>あ<R3>きな{lf}いかもしれない。	With that slender, narrow-shouldered body seated perfectly upright in the chair, she brimmed with a truly graceful charm. If she laid her hands one over the other on her lap like that, with a faint smile on her lips, he might gaze at her for hours and never tire of it.	text
 M07498	System	bunsyou7.bin		43	0x2f35	320	0xb4	novel	　ロレンスは自分の<R1>過<R2>あやま<R3>ちを<R1>認<R2>みと<R3>めざ{lf}るを得ない。{lf}　ホロは<R1>立派<R2>りっぱ<R3>に<R1>店番<R2>みせばん<R3>を<R1>務<R2>つと<R3>めてい{lf}た。{lf}　それこそ、<R1>看板娘<R2>かんばんむすめ<R3>という<R1>大役<R2>たいやく<R3>を{lf}立派にこなしていたのだろう。{lf}　こんな娘が<R1>軒先<R2>のきさき<R3>に立っていれ	Lawrence had no choice but to admit his mistake.\nHolo had been minding the shop admirably.\nShe must have been playing, to perfection, the great role of poster girl.\nWith a girl like this standing at the storefront,	text
-M07499	System	bunsyou7.bin		44	0x3076	292	0xb8	novel	ば、それだけで<R1>集客効果<R2>しゅうきゃくこうか<R3>は<R1>抜群<R2>ばつぐん<R3>の{lf}はず。{lf}　ロレンスは、<R1>感嘆<R2>かんたん<R3>のため息と<R1>共<R2>とも<R3>{lf}に、「わかって<R1>当然<R2>どうぜん<R3>のことだった{lf}な」と言おうとした。{lf}　ホロが口を開いたのは、そんな{lf}<R1>瞬間<R2>しゅんかん<R3>だった。	that alone had to be a superb way to draw in customers.\nWith a sigh of admiration, Lawrence was about to say, "I should have known."\nThat was the moment Holo opened her mouth.	text
+M07499	System	bunsyou7.bin		44	0x3076	292	0xb8	novel	ば、それだけで<R1>集客効果<R2>しゅうきゃくこうか<R3>は<R1>抜群<R2>ばつぐん<R3>の{lf}はず。{lf}　ロレンスは、<R1>感嘆<R2>かんたん<R3>のため息と<R1>共<R2>とも<R3>{lf}に、「わかって<R1>当然<R2>どうぜん<R3>のことだった{lf}な」と言おうとした。{lf}　ホロが口を開いたのは、そんな{lf}<R1>瞬間<R2>しゅんかん<R3>だった。	customers would surely come flocking in.\nWith a sigh of admiration, Lawrence was about to say, "I should have known."\nThat was the moment Holo opened her mouth.	text
 M07500	System	bunsyou7.bin		45	0x319b	272	0xbc	novel	「こうやってにこにこして、<R1>楚々<R2>そそ<R3>{lf}として客を集めるのも<R1>確かにうま{lf}くいったがの」{lf}「え？」{lf}「わっちゃあ<R1>賢狼<R2>けんろう<R3>じゃからな。<R1>常<R2>つね<R3>{lf}に<R1>更<R2>さら<R3>なるごうりせいを<R1>追求<R2>ついきゅう<R3>する。{lf}そこで、わっちゃあぬしをヒント	"Smiling away like this, all grace, to draw in customers did work well enough, to be sure."\n"Huh?"\n"But I am the Wisewolf. I am forever in pursuit of greater 'ray-shonality'. And so, taking my hint from you,	text
 M07501	System	bunsyou7.bin		46	0x32ac	202	0xc0	novel	にこんな手を思いついた」{lf}「というのは……」{lf}　<R1>椅子<R2>いす<R3>から立ち上がるホロを、{lf}ロレンスはぽかんとしながら目で{lf}追いかける。{lf}　ホロは、おもむろに店の<R1>棚<R2>たな<R3>から{lf}商品を手に取ってきた。	I hit upon this trick."\n"Which is...?"\nLawrence followed her blankly with his eyes as Holo rose from her chair.\nShe went without hurry to a shelf and came back with a piece of merchandise.	text
 M07502	System	bunsyou7.bin		47	0x3377	332	0xc4	novel	　なんの<R1>変哲<R2>へんてつ<R3>もない<R1>傷薬<R2>きずぐすり<R3>。{lf}　ホロは、先ほどまでの<R1>営業用<R2>えいぎょうよう<R3>の{lf}<R1>笑顔<R2>えがお<R3>や<R1>振<R2>ふ<R3>る<R1>舞<R2>ま<R3>いなどとっくに消し{lf}て、いつもどおりのざっくばらん{lf}さで商品を差し出してきた。{lf}「<R1>注文<R2>ちゅうもん<R3>の<R1>品<R2>しな<R3>はこれじゃったな。{lf}ほれ」	It was a perfectly ordinary salve.\nThe business smile and manner of a moment ago were long gone, and Holo held out the goods to him as casually as ever.\n"This is what you ordered, is it not? Here."	text
@@ -7513,7 +7513,7 @@ M07511	System	bunsyou7.bin		56	0x3d18	310	0xe8	novel	かったがの」{lf}「�
 M07512	System	bunsyou7.bin		57	0x3e4f	264	0xec	novel	い」{lf}「ふむ。それは<R1>由々<R2>ゆゆ<R3>しき<R1>事態<R2>じたい<R3>じゃ{lf}な……」{lf}　それがどういう意味の<R1>発言<R2>はつげん<R3>なの{lf}かはわからなかったが、ロレンス{lf}はホロから受け取った<R1>傷薬<R2>きずぐすり<R3>を軽く{lf}手の中で<R1>弄<R2>もてあそ<R3>んで、ホロのほうに向	"Hmm. That is a grave state of affairs..."\nHe didn't know in what sense she meant that, but Lawrence toyed lightly with the salve he had taken from Holo, then pointed it at her.	text
 M07513	System	bunsyou7.bin		58	0x3f58	298	0xf0	novel	けた。{lf}「だって、お前が<R1>空<R2>うつ<R3>ろな目をして{lf}<R1>空<R2>から<R3>の<R1>鍋<R2>なべ<R3>をかき回していたら……俺{lf}は多分いそいそと食事の<R1>準備<R2>じゅんび<R3>に取{lf}り<R1>掛<R2>か<R3>かるだろうからな」{lf}「むう？」{lf}　ホロは<R1>眉根<R2>まゆね<R3>に<R1>皺<R2>しわ<R3>を寄せて<R1>怪訝<R2>けげん<R3>な	"After all, if you were stirring an empty pot with vacant eyes... I'd probably hurry off to start getting dinner ready."\n"Hmm?"\nHolo knitted her brows and asked with a dubious look,	text
 M07514	System	bunsyou7.bin		59	0x4083	296	0xf4	novel	顔で聞き返してくるが、<R1>賢狼<R2>けんろう<R3>の名{lf}は<R1>伊達<R2>だて<R3>ではない。{lf}　ロレンスの言うところの意味を{lf}<R1>把握<R2>はあく<R3>したらしく、むっと<R1>頬<R2>ほお<R3>を<R1>膨<R2>ふく<R3>ら{lf}ませて<R1>睨<R2>にら<R3>んでくる。{lf}「わっちゃあそんなに<R1>腹<R2>はら<R3>ぺこ{lf}きゃらではありんせん」	but she was not called the Wisewolf for nothing.\nShe seemed to have grasped what Lawrence was getting at, for she puffed out her cheeks and glared at him.\n"I am hardly the 'always hungry' type!"	text
-M07515	System	bunsyou7.bin		60	0x41ac	352	0xf8	novel	「<R1>無自覚<R2>むじかく<R3>の<R1>嘘<R2>うそ<R3>つきも、いつだって{lf}自分のことを嘘つきではない、と{lf}言うものだ」{lf}　ロレンスが菓子やら<R1>惣菜<R2>そうざい<R3>やらの{lf}<R1>空箱<R2>からばこ<R3><R1>空<R2>あ<R3>き<R1>袋<R2>ぶくろ<R3>で<R1>満杯<R2>まんぱい<R3>になったゴミ箱{lf}を<R1>無言<R2>むごん<R3>で<R1>指差<R2>ゆびさ<R3>すと、ホロは子供の{lf}ようにそっぽを向く。	"An unwitting liar, too, always says he's no liar."\nLawrence silently pointed at the trash can, filled to bursting with empty boxes and bags from snacks and deli food, and Holo turned her face away like a child.	text
+M07515	System	bunsyou7.bin		60	0x41ac	352	0xf8	novel	「<R1>無自覚<R2>むじかく<R3>の<R1>嘘<R2>うそ<R3>つきも、いつだって{lf}自分のことを嘘つきではない、と{lf}言うものだ」{lf}　ロレンスが菓子やら<R1>惣菜<R2>そうざい<R3>やらの{lf}<R1>空箱<R2>からばこ<R3><R1>空<R2>あ<R3>き<R1>袋<R2>ぶくろ<R3>で<R1>満杯<R2>まんぱい<R3>になったゴミ箱{lf}を<R1>無言<R2>むごん<R3>で<R1>指差<R2>ゆびさ<R3>すと、ホロは子供の{lf}ようにそっぽを向く。	"A man who doesn't know he's a liar will always swear he isn't one."\nLawrence silently pointed at the trash can, filled to bursting with empty boxes and bags from snacks and deli food, and Holo turned her face away like a child.	text
 M07516	System	bunsyou7.bin		61	0x430d	278	0xfc	novel	　ただ、ホロの耳も<R1>尻尾<R2>しっぽ<R3>も大して{lf}怒っていないことを示している。{lf}　ロレンスは声なく笑い、今日の{lf}<R1>晩御飯<R2>ばんごはん<R3>は<R1>鍋<R2>なべ<R3>にしようかと考えてい{lf}た。{lf}　そっぽを向いたままの<R1>姿勢<R2>しせい<R3>で、{lf}ホロが口を開いたのはそんな<R1>折<R2>おり<R3>	Still, both Holo's ears and her tail showed that she wasn't really angry.\nLawrence laughed without a sound, and was thinking of making hot pot for dinner tonight.\nIt was just then that Holo spoke, her face still turned away.	text
 M07517	System	bunsyou7.bin		62	0x4424	212	0x100	novel	だ。{lf}「ふん。自分だって同じのくせ{lf}に、たわけた奴じゃ」{lf}「え？」{lf}「なんでもありんせん。ほれ、{lf}ぬしはそろそろ<R1>晩飯<R2>ばんめし<R3>の<R1>準備<R2>じゅんび<R3>じゃろ{lf}う？　きりきり<R1>働<R2>はたら<R3>いてくりゃれ。	"Hmph. You are just the same yourself, you fool."\n"Huh?"\n"'Tis nothing. Now, is it not about time you started on supper? Get to work, and be brisk about it.	text
 M07518	System	bunsyou7.bin		63	0x44f9	278	0x104	novel	わっちゃあ<R1>店番<R2>みせばん<R3>で<R1>忙<R2>いそが<R3>しいからの。{lf}こうばいぶとはいえ、ついにぬし{lf}が<R1>構<R2>かま<R3>えた店なんじゃ。<R1>繁盛<R2>はんじょう<R3>させな{lf}ければならぬ」{lf}「あ、ああ」{lf}　まくし立てるホロを前に、ロレ{lf}ンスはただただ<R1>圧倒<R2>あっとう<R3>されてのろの	I am busy minding the shop, you know. It may be a 'school-store', but 'tis the shop you have set up at last. We must make it thrive."\n"R-right."\nFaced with Holo rattling all this off, Lawrence was simply overwhelmed, and sluggishly	text
@@ -7682,7 +7682,7 @@ M07680	System	card.bin		156	0x3a06	1	0x278		0		data
 M07681	System	card.bin		157	0x3a08	1	0x27c		0		data
 M07682	System	card.bin		158	0x3a0a	1	0x280		0		data
 M07683	System	card.bin		159	0x3a0c	1	0x284		1		data
-M07684	System	card.bin		160	0x3a0e	20	0x288	card-name	私立！三十三間堂学院	Sanjusangendo Academy	text
+M07684	System	card.bin		160	0x3a0e	20	0x288	card-name	私立！三十三間堂学院	Private! Sanjusangendo Academy	text
 M07685	System	card.bin		161	0x3a23	28	0x28c	card-description	恋属性の力が込められたカード	A card filled with Love-attribute power.	text
 M07686	System	card.bin		162	0x3a40	8	0x290		c_11.iba		data
 M07687	System	card.bin		163	0x3a49	2	0x294		恋		data
@@ -7714,7 +7714,7 @@ M07712	System	card.bin		188	0x3adc	2	0x2f8		52		data
 M07713	System	card.bin		189	0x3adf	2	0x2fc		56		data
 M07714	System	card.bin		190	0x3ae2	2	0x300		15		data
 M07715	System	card.bin		191	0x3ae5	1	0x304		1		data
-M07716	System	card.bin		192	0x3ae7	32	0x308	card-name	俺の妹がこんなに可愛いわけがない	My Little Sister	text
+M07716	System	card.bin		192	0x3ae7	32	0x308	card-name	俺の妹がこんなに可愛いわけがない	My Little Sister Can't Be This Cute	text
 M07717	System	card.bin		193	0x3b08	28	0x30c	card-description	恋属性の力が込められたカード	A card filled with Love-attribute power.	text
 M07718	System	card.bin		194	0x3b25	8	0x310		c_13.iba		data
 M07719	System	card.bin		195	0x3b2e	2	0x314		恋		data
@@ -7730,7 +7730,7 @@ M07728	System	card.bin		204	0x3b4f	2	0x338		42		data
 M07729	System	card.bin		205	0x3b52	2	0x33c		62		data
 M07730	System	card.bin		206	0x3b55	1	0x340		0		data
 M07731	System	card.bin		207	0x3b57	1	0x344		1		data
-M07732	System	card.bin		208	0x3b59	22	0x348	card-name	護くんに女神の祝福を！	Mamoru-kun's Blessing	text
+M07732	System	card.bin		208	0x3b59	22	0x348	card-name	護くんに女神の祝福を！	Goddess's Blessing on Mamoru-kun	text
 M07733	System	card.bin		209	0x3b70	28	0x34c	card-description	恋属性の力が込められたカード	A card filled with Love-attribute power.	text
 M07734	System	card.bin		210	0x3b8d	8	0x350		c_14.iba		data
 M07735	System	card.bin		211	0x3b96	2	0x354		恋		data
@@ -7794,7 +7794,7 @@ M07792	System	card.bin		268	0x3d0c	2	0x438		52		data
 M07793	System	card.bin		269	0x3d0f	2	0x43c		56		data
 M07794	System	card.bin		270	0x3d12	1	0x440		0		data
 M07795	System	card.bin		271	0x3d14	1	0x444		1		data
-M07796	System	card.bin		272	0x3d16	20	0x448	card-name	撲殺天使ドクロちゃん	Dokuro-chan	text
+M07796	System	card.bin		272	0x3d16	20	0x448	card-name	撲殺天使ドクロちゃん	Bludgeoning Angel Dokuro-chan	text
 M07797	System	card.bin		273	0x3d2b	54	0x44c	card-description	恋属性の力が込められたカード<BR>お笑いの力を宿している	A card filled with Love-attribute power. It holds the power of "Comedy".	text
 M07798	System	card.bin		274	0x3d62	8	0x450		c_18.iba		data
 M07799	System	card.bin		275	0x3d6b	2	0x454		恋		data
@@ -7810,7 +7810,7 @@ M07808	System	card.bin		284	0x3d8c	2	0x478		49		data
 M07809	System	card.bin		285	0x3d8f	2	0x47c		57		data
 M07810	System	card.bin		286	0x3d92	2	0x480		14		data
 M07811	System	card.bin		287	0x3d95	1	0x484		1		data
-M07812	System	card.bin		288	0x3d97	20	0x488	card-name	住めば都のコスモス荘	Cosmos House	text
+M07812	System	card.bin		288	0x3d97	20	0x488	card-name	住めば都のコスモス荘	Cosmos House, Home Sweet Home	text
 M07813	System	card.bin		289	0x3dac	28	0x48c	card-description	恋属性の力が込められたカード	A card filled with Love-attribute power.	text
 M07814	System	card.bin		290	0x3dc9	8	0x490		c_19.iba		data
 M07815	System	card.bin		291	0x3dd2	2	0x494		恋		data
@@ -7826,7 +7826,7 @@ M07824	System	card.bin		300	0x3df3	1	0x4b8		0		data
 M07825	System	card.bin		301	0x3df5	2	0x4bc		58		data
 M07826	System	card.bin		302	0x3df8	1	0x4c0		0		data
 M07827	System	card.bin		303	0x3dfa	1	0x4c4		1		data
-M07828	System	card.bin		304	0x3dfc	28	0x4c8	card-name	オオカミさんと七人の仲間たち	Ookami-san	text
+M07828	System	card.bin		304	0x3dfc	28	0x4c8	card-name	オオカミさんと七人の仲間たち	Ookami-san & Her Seven Companions	text
 M07829	System	card.bin		305	0x3e19	28	0x4cc	card-description	恋属性の力が込められたカード	A card filled with Love-attribute power.	text
 M07830	System	card.bin		306	0x3e36	8	0x4d0		c_20.iba		data
 M07831	System	card.bin		307	0x3e3f	2	0x4d4		恋		data
@@ -7906,7 +7906,7 @@ M07904	System	card.bin		380	0x400b	2	0x5f8		42		data
 M07905	System	card.bin		381	0x400e	1	0x5fc		0		data
 M07906	System	card.bin		382	0x4010	1	0x600		1		data
 M07907	System	card.bin		383	0x4012	1	0x604		1		data
-M07908	System	card.bin		384	0x4014	22	0x608	card-name	イリヤの空、ＵＦＯの夏	Iriya no Sora	text
+M07908	System	card.bin		384	0x4014	22	0x608	card-name	イリヤの空、ＵＦＯの夏	Iriya no Sora, UFO no Natsu	text
 M07909	System	card.bin		385	0x402b	52	0x60c	card-description	知属性の力が込められたカード<BR>争いの力を宿している	A card filled with Mind-attribute power. It holds the power of "Conflict".	text
 M07910	System	card.bin		386	0x4060	8	0x610		c_25.iba		data
 M07911	System	card.bin		387	0x4069	2	0x614		知		data
@@ -7938,7 +7938,7 @@ M07936	System	card.bin		412	0x4116	2	0x678		50		data
 M07937	System	card.bin		413	0x4119	2	0x67c		57		data
 M07938	System	card.bin		414	0x411c	2	0x680		10		data
 M07939	System	card.bin		415	0x411f	1	0x684		1		data
-M07940	System	card.bin		416	0x4121	32	0x688	card-name	嘘つきみーくんと壊れたまーちゃん	Mii-kun & Maa-chan	text
+M07940	System	card.bin		416	0x4121	32	0x688	card-name	嘘つきみーくんと壊れたまーちゃん	Lying Mii-kun and Broken Maa-chan	text
 M07941	System	card.bin		417	0x4142	28	0x68c	card-description	知属性の力が込められたカード	A card filled with Mind-attribute power.	text
 M07942	System	card.bin		418	0x415f	8	0x690		c_27.iba		data
 M07943	System	card.bin		419	0x4168	2	0x694		知		data
@@ -8050,7 +8050,7 @@ M08048	System	card.bin		524	0x4435	1	0x838		0		data
 M08049	System	card.bin		525	0x4437	1	0x83c		0		data
 M08050	System	card.bin		526	0x4439	1	0x840		0		data
 M08051	System	card.bin		527	0x443b	1	0x844		1		data
-M08052	System	card.bin		528	0x443d	14	0x848	card-name	桜田家のヒミツ	Sakurada Family Secret	text
+M08052	System	card.bin		528	0x443d	14	0x848	card-name	桜田家のヒミツ	The Sakurada Family Secret	text
 M08053	System	card.bin		529	0x444c	28	0x84c	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08054	System	card.bin		530	0x4469	8	0x850		u_88.iba		data
 M08055	System	card.bin		531	0x4472	2	0x854		闘		data
@@ -8066,7 +8066,7 @@ M08064	System	card.bin		540	0x4493	1	0x878		0		data
 M08065	System	card.bin		541	0x4495	1	0x87c		0		data
 M08066	System	card.bin		542	0x4497	1	0x880		0		data
 M08067	System	card.bin		543	0x4499	1	0x884		1		data
-M08068	System	card.bin		544	0x449b	18	0x888	card-name	静野さんとこの蒼緋	Shizuno's Aohi	text
+M08068	System	card.bin		544	0x449b	18	0x888	card-name	静野さんとこの蒼緋	Aohi of the Shizuno House	text
 M08069	System	card.bin		545	0x44ae	28	0x88c	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08070	System	card.bin		546	0x44cb	8	0x890		u_28.iba		data
 M08071	System	card.bin		547	0x44d4	2	0x894		闘		data
@@ -8146,7 +8146,7 @@ M08144	System	card.bin		620	0x4676	1	0x9b8		0		data
 M08145	System	card.bin		621	0x4678	1	0x9bc		0		data
 M08146	System	card.bin		622	0x467a	1	0x9c0		0		data
 M08147	System	card.bin		623	0x467c	1	0x9c4		1		data
-M08148	System	card.bin		624	0x467e	22	0x9c8	card-name	泣空ヒツギの死者蘇生学	Hitsugi's Necromancy	text
+M08148	System	card.bin		624	0x467e	22	0x9c8	card-name	泣空ヒツギの死者蘇生学	Hitsugi Nakizora's Necromancy	text
 M08149	System	card.bin		625	0x4695	28	0x9cc	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08150	System	card.bin		626	0x46b2	8	0x9d0		u_61.iba		data
 M08151	System	card.bin		627	0x46bb	2	0x9d4		闘		data
@@ -8258,7 +8258,7 @@ M08256	System	card.bin		732	0x4937	1	0xb78		0		data
 M08257	System	card.bin		733	0x4939	1	0xb7c		0		data
 M08258	System	card.bin		734	0x493b	1	0xb80		0		data
 M08259	System	card.bin		735	0x493d	1	0xb84		2		data
-M08260	System	card.bin		736	0x493f	26	0xb88	card-name	機械じかけの竜と偽りの王子	Clockwork Dragon	text
+M08260	System	card.bin		736	0x493f	26	0xb88	card-name	機械じかけの竜と偽りの王子	Clockwork Dragon & False Prince	text
 M08261	System	card.bin		737	0x495a	28	0xb8c	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08262	System	card.bin		738	0x4977	8	0xb90		u_23.iba		data
 M08263	System	card.bin		739	0x4980	2	0xb94		闘		data
@@ -8274,7 +8274,7 @@ M08272	System	card.bin		748	0x49a4	1	0xbb8		0		data
 M08273	System	card.bin		749	0x49a6	1	0xbbc		0		data
 M08274	System	card.bin		750	0x49a8	1	0xbc0		0		data
 M08275	System	card.bin		751	0x49aa	1	0xbc4		2		data
-M08276	System	card.bin		752	0x49ac	20	0xbc8	card-name	きみと歩くひだまりを	Walks in the Sun	text
+M08276	System	card.bin		752	0x49ac	20	0xbc8	card-name	きみと歩くひだまりを	Walking the Sunlight with You	text
 M08277	System	card.bin		753	0x49c1	28	0xbcc	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08278	System	card.bin		754	0x49de	8	0xbd0		u_24.iba		data
 M08279	System	card.bin		755	0x49e7	2	0xbd4		闘		data
@@ -8306,7 +8306,7 @@ M08304	System	card.bin		780	0x4a68	1	0xc38		0		data
 M08305	System	card.bin		781	0x4a6a	1	0xc3c		0		data
 M08306	System	card.bin		782	0x4a6c	1	0xc40		0		data
 M08307	System	card.bin		783	0x4a6e	1	0xc44		2		data
-M08308	System	card.bin		784	0x4a70	20	0xc48	card-name	境界線上のホライゾン	Horizon: Nowhere	text
+M08308	System	card.bin		784	0x4a70	20	0xc48	card-name	境界線上のホライゾン	Horizon in the Middle of Nowhere	text
 M08309	System	card.bin		785	0x4a85	28	0xc4c	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08310	System	card.bin		786	0x4aa2	8	0xc50		u_04.iba		data
 M08311	System	card.bin		787	0x4aab	2	0xc54		闘		data
@@ -8322,7 +8322,7 @@ M08320	System	card.bin		796	0x4acc	1	0xc78		0		data
 M08321	System	card.bin		797	0x4ace	1	0xc7c		0		data
 M08322	System	card.bin		798	0x4ad0	1	0xc80		0		data
 M08323	System	card.bin		799	0x4ad2	1	0xc84		2		data
-M08324	System	card.bin		800	0x4ad4	20	0xc88	card-name	銀槌のアレキサンドラ	Silver Hammer Alexandra	text
+M08324	System	card.bin		800	0x4ad4	20	0xc88	card-name	銀槌のアレキサンドラ	Alexandra of the Silver Hammer	text
 M08325	System	card.bin		801	0x4ae9	28	0xc8c	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08326	System	card.bin		802	0x4b06	8	0xc90		u_30.iba		data
 M08327	System	card.bin		803	0x4b0f	2	0xc94		闘		data
@@ -8354,7 +8354,7 @@ M08352	System	card.bin		828	0x4b86	1	0xcf8		0		data
 M08353	System	card.bin		829	0x4b88	1	0xcfc		0		data
 M08354	System	card.bin		830	0x4b8a	1	0xd00		0		data
 M08355	System	card.bin		831	0x4b8c	1	0xd04		2		data
-M08356	System	card.bin		832	0x4b8e	26	0xd08	card-name	世界平和は一家団欒のあとに	World Peace	text
+M08356	System	card.bin		832	0x4b8e	26	0xd08	card-name	世界平和は一家団欒のあとに	World Peace After Family Time	text
 M08357	System	card.bin		833	0x4ba9	28	0xd0c	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08358	System	card.bin		834	0x4bc6	8	0xd10		u_47.iba		data
 M08359	System	card.bin		835	0x4bcf	2	0xd14		闘		data
@@ -8370,7 +8370,7 @@ M08368	System	card.bin		844	0x4bf0	1	0xd38		0		data
 M08369	System	card.bin		845	0x4bf2	1	0xd3c		0		data
 M08370	System	card.bin		846	0x4bf4	1	0xd40		0		data
 M08371	System	card.bin		847	0x4bf6	1	0xd44		2		data
-M08372	System	card.bin		848	0x4bf8	18	0xd48	card-name	空ノ鐘の響く惑星で	Where Sky Bells Ring	text
+M08372	System	card.bin		848	0x4bf8	18	0xd48	card-name	空ノ鐘の響く惑星で	On a Planet Where Sky Bells Ring	text
 M08373	System	card.bin		849	0x4c0b	28	0xd4c	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08374	System	card.bin		850	0x4c28	8	0xd50		u_27.iba		data
 M08375	System	card.bin		851	0x4c31	2	0xd54		闘		data
@@ -8386,7 +8386,7 @@ M08384	System	card.bin		860	0x4c52	1	0xd78		0		data
 M08385	System	card.bin		861	0x4c54	1	0xd7c		0		data
 M08386	System	card.bin		862	0x4c56	1	0xd80		0		data
 M08387	System	card.bin		863	0x4c58	1	0xd84		2		data
-M08388	System	card.bin		864	0x4c5a	18	0xd88	card-name	藤堂家はカミガカリ	The Possessed Todos	text
+M08388	System	card.bin		864	0x4c5a	18	0xd88	card-name	藤堂家はカミガカリ	The Todo Family Is Possessed	text
 M08389	System	card.bin		865	0x4c6d	28	0xd8c	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08390	System	card.bin		866	0x4c8a	8	0xd90		u_67.iba		data
 M08391	System	card.bin		867	0x4c93	2	0xd94		闘		data
@@ -8402,7 +8402,7 @@ M08400	System	card.bin		876	0x4cb4	1	0xdb8		0		data
 M08401	System	card.bin		877	0x4cb6	1	0xdbc		0		data
 M08402	System	card.bin		878	0x4cb8	1	0xdc0		0		data
 M08403	System	card.bin		879	0x4cba	1	0xdc4		2		data
-M08404	System	card.bin		880	0x4cbc	24	0xdc8	card-name	ゆらゆらと揺れる海の彼方	Beyond the Swaying Sea	text
+M08404	System	card.bin		880	0x4cbc	24	0xdc8	card-name	ゆらゆらと揺れる海の彼方	Beyond the Gently Swaying Sea	text
 M08405	System	card.bin		881	0x4cd5	28	0xdcc	card-description	闘属性の力が込められたカード	A card filled with Fight-attribute power.	text
 M08406	System	card.bin		882	0x4cf2	8	0xdd0		u_80.iba		data
 M08407	System	card.bin		883	0x4cfb	2	0xdd4		闘		data
@@ -8450,7 +8450,7 @@ M08448	System	card.bin		924	0x4e03	1	0xe78		0		data
 M08449	System	card.bin		925	0x4e05	1	0xe7c		0		data
 M08450	System	card.bin		926	0x4e07	1	0xe80		0		data
 M08451	System	card.bin		927	0x4e09	1	0xe84		3		data
-M08452	System	card.bin		928	0x4e0b	20	0xe88	card-name	麒麟は一途に恋をする	The Lovestruck Kirin	text
+M08452	System	card.bin		928	0x4e0b	20	0xe88	card-name	麒麟は一途に恋をする	The Kirin Loves Single-Mindedly	text
 M08453	System	card.bin		929	0x4e20	64	0xe8c	card-description	闘属性の力が込められたカード<BR>恋愛の力と合成すると変化を起こす	A card filled with Fight-attribute power. It changes when fused with the power of "Romance".	text
 M08454	System	card.bin		930	0x4e61	8	0xe90		u_62.iba		data
 M08455	System	card.bin		931	0x4e6a	2	0xe94		闘		data
@@ -8466,7 +8466,7 @@ M08464	System	card.bin		940	0x4e8c	1	0xeb8		0		data
 M08465	System	card.bin		941	0x4e8e	1	0xebc		0		data
 M08466	System	card.bin		942	0x4e90	1	0xec0		0		data
 M08467	System	card.bin		943	0x4e92	1	0xec4		3		data
-M08468	System	card.bin		944	0x4e94	22	0xec8	card-name	司書とハサミと短い鉛筆	Librarian & Short Pencil	text
+M08468	System	card.bin		944	0x4e94	22	0xec8	card-name	司書とハサミと短い鉛筆	Librarian, Scissors, Short Pencil	text
 M08469	System	card.bin		945	0x4eab	66	0xecc	card-description	闘属性の力が込められたカード<BR>お笑いの力と合成すると変化を起こす	A card filled with Fight-attribute power. It changes when fused with the power of "Comedy".	text
 M08470	System	card.bin		946	0x4eee	8	0xed0		u_40.iba		data
 M08471	System	card.bin		947	0x4ef7	2	0xed4		闘		data
@@ -8514,7 +8514,7 @@ M08512	System	card.bin		988	0x502b	1	0xf78		0		data
 M08513	System	card.bin		989	0x502d	1	0xf7c		0		data
 M08514	System	card.bin		990	0x502f	1	0xf80		0		data
 M08515	System	card.bin		991	0x5031	1	0xf84		3		data
-M08516	System	card.bin		992	0x5033	16	0xf88	card-name	月と貴女に花束を	Flowers for Moon & You	text
+M08516	System	card.bin		992	0x5033	16	0xf88	card-name	月と貴女に花束を	Flowers for the Moon and You	text
 M08517	System	card.bin		993	0x5044	64	0xf8c	card-description	闘属性の力が込められたカード<BR>変化の力と合成すると変化を起こす	A card filled with Fight-attribute power. It changes when fused with the power of "Change".	text
 M08518	System	card.bin		994	0x5085	8	0xf90		u_44.iba		data
 M08519	System	card.bin		995	0x508e	2	0xf94		闘		data
@@ -8530,7 +8530,7 @@ M08528	System	card.bin		1004	0x50b0	1	0xfb8		0		data
 M08529	System	card.bin		1005	0x50b2	1	0xfbc		0		data
 M08530	System	card.bin		1006	0x50b4	1	0xfc0		0		data
 M08531	System	card.bin		1007	0x50b6	1	0xfc4		3		data
-M08532	System	card.bin		1008	0x50b8	18	0xfc8	card-name	天国に涙はいらない	No Tears in Heaven	text
+M08532	System	card.bin		1008	0x50b8	18	0xfc8	card-name	天国に涙はいらない	No Tears Needed in Heaven	text
 M08533	System	card.bin		1009	0x50cb	64	0xfcc	card-description	闘属性の力が込められたカード<BR>守護の力と合成すると変化を起こす	A card filled with Fight-attribute power. It changes when fused with the power of "Protection".	text
 M08534	System	card.bin		1010	0x510c	8	0xfd0		u_63.iba		data
 M08535	System	card.bin		1011	0x5115	2	0xfd4		闘		data
@@ -8738,7 +8738,7 @@ M08736	System	card.bin		1212	0x5612	1	0x12f8		0		data
 M08737	System	card.bin		1213	0x5614	1	0x12fc		0		data
 M08738	System	card.bin		1214	0x5616	1	0x1300		0		data
 M08739	System	card.bin		1215	0x5618	1	0x1304		1		data
-M08740	System	card.bin		1216	0x561a	28	0x1308	card-name	鳥籠荘の今日も眠たい住人たち	Birdcage Manor	text
+M08740	System	card.bin		1216	0x561a	28	0x1308	card-name	鳥籠荘の今日も眠たい住人たち	Sleepy Residents of Birdcage Manor	text
 M08741	System	card.bin		1217	0x5637	28	0x130c	card-description	恋属性の力が込められたカード	A card filled with Love-attribute power.	text
 M08742	System	card.bin		1218	0x5654	8	0x1310		u_60.iba		data
 M08743	System	card.bin		1219	0x565d	2	0x1314		恋		data
@@ -8818,7 +8818,7 @@ M08816	System	card.bin		1292	0x5802	1	0x1438		0		data
 M08817	System	card.bin		1293	0x5804	1	0x143c		0		data
 M08818	System	card.bin		1294	0x5806	1	0x1440		0		data
 M08819	System	card.bin		1295	0x5808	1	0x1444		2		data
-M08820	System	card.bin		1296	0x580a	14	0x1448	card-name	ほうかご百物語	100 Afterschool Tales	text
+M08820	System	card.bin		1296	0x580a	14	0x1448	card-name	ほうかご百物語	Afterschool Hundred Tales	text
 M08821	System	card.bin		1297	0x5819	28	0x144c	card-description	恋属性の力が込められたカード	A card filled with Love-attribute power.	text
 M08822	System	card.bin		1298	0x5836	8	0x1450		u_69.iba		data
 M08823	System	card.bin		1299	0x583f	2	0x1454		恋		data
@@ -8850,7 +8850,7 @@ M08848	System	card.bin		1324	0x58c3	1	0x14b8		0		data
 M08849	System	card.bin		1325	0x58c5	1	0x14bc		0		data
 M08850	System	card.bin		1326	0x58c7	1	0x14c0		0		data
 M08851	System	card.bin		1327	0x58c9	1	0x14c4		2		data
-M08852	System	card.bin		1328	0x58cb	16	0x14c8	card-name	森口織人の陰陽道	Moriguchi's Onmyodo	text
+M08852	System	card.bin		1328	0x58cb	16	0x14c8	card-name	森口織人の陰陽道	Orito Moriguchi's Onmyodo	text
 M08853	System	card.bin		1329	0x58dc	28	0x14cc	card-description	恋属性の力が込められたカード	A card filled with Love-attribute power.	text
 M08854	System	card.bin		1330	0x58f9	8	0x14d0		u_76.iba		data
 M08855	System	card.bin		1331	0x5902	2	0x14d4		恋		data
@@ -8962,7 +8962,7 @@ M08960	System	card.bin		1436	0x5ca2	1	0x1678		0		data
 M08961	System	card.bin		1437	0x5ca4	1	0x167c		0		data
 M08962	System	card.bin		1438	0x5ca6	1	0x1680		0		data
 M08963	System	card.bin		1439	0x5ca8	1	0x1684		3		data
-M08964	System	card.bin		1440	0x5caa	20	0x1688	card-name	空ろの箱と雫のマリア	Empty Box, Zeroth Maria	text
+M08964	System	card.bin		1440	0x5caa	20	0x1688	card-name	空ろの箱と雫のマリア	The Empty Box and Zeroth Maria	text
 M08965	System	card.bin		1441	0x5cbf	28	0x168c	card-description	知属性の力が込められたカード	A card filled with Mind-attribute power.	text
 M08966	System	card.bin		1442	0x5cdc	8	0x1690		u_32.iba		data
 M08967	System	card.bin		1443	0x5ce5	2	0x1694		知		data
@@ -9074,7 +9074,7 @@ M09072	System	card.bin		1548	0x5f47	1	0x1838		0		data
 M09073	System	card.bin		1549	0x5f49	1	0x183c		0		data
 M09074	System	card.bin		1550	0x5f4b	1	0x1840		0		data
 M09075	System	card.bin		1551	0x5f4d	1	0x1844		1		data
-M09076	System	card.bin		1552	0x5f4f	20	0x1848	card-name	騎條エリと緋色の迷宮	Eri & Scarlet Labyrinth	text
+M09076	System	card.bin		1552	0x5f4f	20	0x1848	card-name	騎條エリと緋色の迷宮	Eri Kijo & the Scarlet Labyrinth	text
 M09077	System	card.bin		1553	0x5f64	28	0x184c	card-description	知属性の力が込められたカード	A card filled with Mind-attribute power.	text
 M09078	System	card.bin		1554	0x5f81	8	0x1850		u_87.iba		data
 M09079	System	card.bin		1555	0x5f8a	2	0x1854		知		data
@@ -9154,7 +9154,7 @@ M09152	System	card.bin		1628	0x6135	1	0x1978		0		data
 M09153	System	card.bin		1629	0x6137	1	0x197c		0		data
 M09154	System	card.bin		1630	0x6139	1	0x1980		0		data
 M09155	System	card.bin		1631	0x613b	1	0x1984		2		data
-M09156	System	card.bin		1632	0x613d	12	0x1988	card-name	葉桜が来た夏	Summer Hazakura Came	text
+M09156	System	card.bin		1632	0x613d	12	0x1988	card-name	葉桜が来た夏	Summer the Leafy Cherry Came	text
 M09157	System	card.bin		1633	0x614a	28	0x198c	card-description	知属性の力が込められたカード	A card filled with Mind-attribute power.	text
 M09158	System	card.bin		1634	0x6167	8	0x1990		u_64.iba		data
 M09159	System	card.bin		1635	0x6170	2	0x1994		知		data
@@ -9170,7 +9170,7 @@ M09168	System	card.bin		1644	0x6191	1	0x19b8		0		data
 M09169	System	card.bin		1645	0x6193	1	0x19bc		0		data
 M09170	System	card.bin		1646	0x6195	1	0x19c0		0		data
 M09171	System	card.bin		1647	0x6197	1	0x19c4		2		data
-M09172	System	card.bin		1648	0x6199	28	0x19c8	card-name	ふしあわせなら手をつなごう！	If You're Unhappy	text
+M09172	System	card.bin		1648	0x6199	28	0x19c8	card-name	ふしあわせなら手をつなごう！	If You're Unhappy, Hold Hands!	text
 M09173	System	card.bin		1649	0x61b6	28	0x19cc	card-description	知属性の力が込められたカード	A card filled with Mind-attribute power.	text
 M09174	System	card.bin		1650	0x61d3	8	0x19d0		u_66.iba		data
 M09175	System	card.bin		1651	0x61dc	2	0x19d4		知		data
@@ -9218,7 +9218,7 @@ M09216	System	card.bin		1692	0x62e1	1	0x1a78		0		data
 M09217	System	card.bin		1693	0x62e3	1	0x1a7c		0		data
 M09218	System	card.bin		1694	0x62e5	1	0x1a80		0		data
 M09219	System	card.bin		1695	0x62e7	1	0x1a84		3		data
-M09220	System	card.bin		1696	0x62e9	36	0x1a88	card-name	旅に出よう、滅びゆく世界の果てまで。	Let's Go on a Journey	text
+M09220	System	card.bin		1696	0x62e9	36	0x1a88	card-name	旅に出よう、滅びゆく世界の果てまで。	Let's Go, to the Dying World's End	text
 M09221	System	card.bin		1697	0x630e	62	0x1a8c	card-description	知属性の力が込められたカード<BR>旅の力と合成すると変化を起こす	A card filled with Mind-attribute power. It changes when fused with the power of "Journey".	text
 M09222	System	card.bin		1698	0x634d	8	0x1a90		u_52.iba		data
 M09223	System	card.bin		1699	0x6356	2	0x1a94		知		data
@@ -9234,7 +9234,7 @@ M09232	System	card.bin		1708	0x6376	1	0x1ab8		0		data
 M09233	System	card.bin		1709	0x6378	1	0x1abc		0		data
 M09234	System	card.bin		1710	0x637a	1	0x1ac0		0		data
 M09235	System	card.bin		1711	0x637c	1	0x1ac4		3		data
-M09236	System	card.bin		1712	0x637e	18	0x1ac8	card-name	繭の少女と街の防人	The Cocoon Girl	text
+M09236	System	card.bin		1712	0x637e	18	0x1ac8	card-name	繭の少女と街の防人	Cocoon Girl & City Guardian	text
 M09237	System	card.bin		1713	0x6391	28	0x1acc	card-description	知属性の力が込められたカード	A card filled with Mind-attribute power.	text
 M09238	System	card.bin		1714	0x63ae	8	0x1ad0		u_90.iba		data
 M09239	System	card.bin		1715	0x63b7	2	0x1ad4		知		data
@@ -9522,7 +9522,7 @@ M09520	System	card.bin		1996	0x6b88	1	0x1f38		0		data
 M09521	System	card.bin		1997	0x6b8a	1	0x1f3c		0		data
 M09522	System	card.bin		1998	0x6b8c	1	0x1f40		0		data
 M09523	System	card.bin		1999	0x6b8e	1	0x1f44		1		data
-M09524	System	card.bin		2000	0x6b90	24	0x1f48	card-name	科学では説明できないもの	Beyond Science	text
+M09524	System	card.bin		2000	0x6b90	24	0x1f48	card-name	科学では説明できないもの	What Science Can't Explain	text
 M09525	System	card.bin		2001	0x6ba9	44	0x1f4c	card-description	アレイスターが召喚した天使で<BR>敵を攻撃する	Attacks enemies with an angel summoned by Aleister.	text
 M09526	System	card.bin		2002	0x6bd6	12	0x1f50		syo_ef12.iba		data
 M09527	System	card.bin		2003	0x6be3	2	0x1f54		空		data
@@ -9586,7 +9586,7 @@ M09584	System	card.bin		2060	0x6da0	1	0x2038		0		data
 M09585	System	card.bin		2061	0x6da2	1	0x203c		0		data
 M09586	System	card.bin		2062	0x6da4	1	0x2040		0		data
 M09587	System	card.bin		2063	0x6da6	1	0x2044		1		data
-M09588	System	card.bin		2064	0x6da8	20	0x2048	card-name	科学の音に凍てつく影	Science-Frozen Shadow	text
+M09588	System	card.bin		2064	0x6da8	20	0x2048	card-name	科学の音に凍てつく影	Shadow Frozen by Science's Sound	text
 M09589	System	card.bin		2065	0x6dbd	64	0x204c	card-description	翡翠が高周波を発して絶対零度近い<BR>極低温を作り出し敵を攻撃する	Hisui emits high frequencies, attacking enemies with cold close to absolute zero.	text
 M09590	System	card.bin		2066	0x6dfe	12	0x2050		syo_ef16.iba		data
 M09591	System	card.bin		2067	0x6e0b	2	0x2054		空		data
@@ -10739,7 +10739,7 @@ M10737	System	card.bin		3213	0x98af	1	0x323c		0		data
 M10738	System	card.bin		3214	0x98b1	1	0x3240		0		data
 M10739	System	card.bin		3215	0x98b3	1	0x3244		1		data
 M10740	System	card.bin		3216	0x98b5	10	0x3248	card-name	生命の輝石	Radiant Stone of Life	text
-M10741	System	card.bin		3217	0x98c0	104	0x324c	card-description	特別な力を持った物質を精錬した石<BR>カードのゲージのたまる時間を短縮して<BR>回復系カードの効果を上昇する	A stone refined from a potent substance. Fills card gauges faster and boosts recovery cards.	text
+M10741	System	card.bin		3217	0x98c0	104	0x324c	card-description	特別な力を持った物質を精錬した石<BR>カードのゲージのたまる時間を短縮して<BR>回復系カードの効果を上昇する	A stone refined from a potent substance. Fills card gauges faster and boosts Healing cards.	text
 M10742	System	card.bin		3218	0x9929	12	0x3250		sou_ef21.iba		data
 M10743	System	card.bin		3219	0x9936	2	0x3254		無		data
 M10744	System	card.bin		3220	0x9939	10	0x3258		アビリティ		data
@@ -10946,7 +10946,7 @@ M10944	System	card.bin		3420	0xa098	1	0x3578		0		data
 M10945	System	card.bin		3421	0xa09a	1	0x357c		0		data
 M10946	System	card.bin		3422	0xa09c	1	0x3580		0		data
 M10947	System	card.bin		3423	0xa09e	1	0x3584		1		data
-M10948	System	CardList.bin		0	0x6b8	20	0x8	CardList	とある魔術の禁書目録	Certain Magical Index	text
+M10948	System	CardList.bin		0	0x6b8	20	0x8	CardList	とある魔術の禁書目録	A Certain Magical Index	text
 M10949	System	CardList.bin		1	0x6cd	13	0xc		CD_10_001.bin		data
 M10950	System	CardList.bin		2	0x6db	12	0x10	CardList	断章のグリム	Fragmentary Grimm	text
 M10951	System	CardList.bin		3	0x6e8	13	0x14		CD_10_002.bin		data
@@ -10966,25 +10966,25 @@ M10964	System	CardList.bin		16	0x79c	20	0x48	CardList	我が家のお稲荷さ�
 M10965	System	CardList.bin		17	0x7b1	13	0x4c		CD_10_009.bin		data
 M10966	System	CardList.bin		18	0x7bf	4	0x50	CardList	９Ｓ	9S	text
 M10967	System	CardList.bin		19	0x7c4	13	0x54		CD_10_010.bin		data
-M10968	System	CardList.bin		20	0x7d2	20	0x58	CardList	私立！三十三間堂学院	Sanjusangendo Academy	text
+M10968	System	CardList.bin		20	0x7d2	20	0x58	CardList	私立！三十三間堂学院	Private! Sanjusangendo Academy	text
 M10969	System	CardList.bin		21	0x7e7	13	0x5c		CD_20_001.bin		data
 M10970	System	CardList.bin		22	0x7f5	10	0x60	CardList	とらドラ！	Toradora!	text
 M10971	System	CardList.bin		23	0x800	13	0x64		CD_20_002.bin		data
-M10972	System	CardList.bin		24	0x80e	6	0x68	CardList	俺の妹	My Little Sister	text
+M10972	System	CardList.bin		24	0x80e	6	0x68	CardList	俺の妹	My Little Sister Can't Be This Cute	text
 M10973	System	CardList.bin		25	0x815	13	0x6c		CD_20_003.bin		data
-M10974	System	CardList.bin		26	0x823	22	0x70	CardList	護くんに女神の祝福を！	Mamoru-kun's Blessing	text
+M10974	System	CardList.bin		26	0x823	22	0x70	CardList	護くんに女神の祝福を！	Goddess's Blessing on Mamoru-kun	text
 M10975	System	CardList.bin		27	0x83a	13	0x74		CD_20_004.bin		data
-M10976	System	CardList.bin		28	0x848	16	0x78	CardList	乃木坂春香の秘密	Nogizaka's Secret	text
+M10976	System	CardList.bin		28	0x848	16	0x78	CardList	乃木坂春香の秘密	Haruka Nogizaka's Secret	text
 M10977	System	CardList.bin		29	0x859	13	0x7c		CD_20_005.bin		data
 M10978	System	CardList.bin		30	0x867	18	0x80	CardList	でぃ・えっち・えぃ	D.H.A.	text
 M10979	System	CardList.bin		31	0x87a	13	0x84		CD_20_006.bin		data
 M10980	System	CardList.bin		32	0x888	14	0x88	CardList	れでぃ×ばと！	Lady×Batt!	text
 M10981	System	CardList.bin		33	0x897	13	0x8c		CD_20_007.bin		data
-M10982	System	CardList.bin		34	0x8a5	20	0x90	CardList	撲殺天使ドクロちゃん	Dokuro-chan	text
+M10982	System	CardList.bin		34	0x8a5	20	0x90	CardList	撲殺天使ドクロちゃん	Bludgeoning Angel Dokuro-chan	text
 M10983	System	CardList.bin		35	0x8ba	13	0x94		CD_20_008.bin		data
-M10984	System	CardList.bin		36	0x8c8	20	0x98	CardList	住めば都のコスモス荘	Cosmos House	text
+M10984	System	CardList.bin		36	0x8c8	20	0x98	CardList	住めば都のコスモス荘	Cosmos House, Home Sweet Home	text
 M10985	System	CardList.bin		37	0x8dd	13	0x9c		CD_20_009.bin		data
-M10986	System	CardList.bin		38	0x8eb	12	0xa0	CardList	オオカミさん	Ookami-san	text
+M10986	System	CardList.bin		38	0x8eb	12	0xa0	CardList	オオカミさん	Ookami-san & Her Seven Companions	text
 M10987	System	CardList.bin		39	0x8f8	13	0xa4		CD_20_010.bin		data
 M10988	System	CardList.bin		40	0x906	12	0xa8	CardList	シーキューブ	C3 (C-Cube)	text
 M10989	System	CardList.bin		41	0x913	13	0xac		CD_50_001.bin		data
@@ -10994,11 +10994,11 @@ M10992	System	CardList.bin		44	0x93e	18	0xb8	CardList	終わりのクロニク�
 M10993	System	CardList.bin		45	0x951	13	0xbc		CD_50_003.bin		data
 M10994	System	CardList.bin		46	0x95f	12	0xc0	CardList	悪魔のミカタ	The Devil's Ally	text
 M10995	System	CardList.bin		47	0x96c	13	0xc4		CD_50_004.bin		data
-M10996	System	CardList.bin		48	0x97a	10	0xc8	CardList	イリヤの空	Iriya no Sora	text
+M10996	System	CardList.bin		48	0x97a	10	0xc8	CardList	イリヤの空	Iriya no Sora, UFO no Natsu	text
 M10997	System	CardList.bin		49	0x985	13	0xcc		CD_50_005.bin		data
 M10998	System	CardList.bin		50	0x993	12	0xd0	CardList	バッカーノ！	Baccano!	text
 M10999	System	CardList.bin		51	0x9a0	13	0xd4		CD_50_006.bin		data
-M11000	System	CardList.bin		52	0x9ae	20	0xd8	CardList	みーくんとまーちゃん	Mii-kun & Maa-chan	text
+M11000	System	CardList.bin		52	0x9ae	20	0xd8	CardList	みーくんとまーちゃん	Lying Mii-kun and Broken Maa-chan	text
 M11001	System	CardList.bin		53	0x9c3	13	0xdc		CD_50_007.bin		data
 M11002	System	CardList.bin		54	0x9d1	8	0xe0	CardList	キノの旅	Kino's Journey	text
 M11003	System	CardList.bin		55	0x9da	13	0xe4		CD_50_008.bin		data
@@ -11012,9 +11012,9 @@ M11010	System	CardList.bin		62	0xa49	5	0x100	CardList	under	under	ascii
 M11011	System	CardList.bin		63	0xa4f	13	0x104		CD_11_001.bin		data
 M11012	System	CardList.bin		64	0xa5d	12	0x108	CardList	イスカリオテ	Iscariot	text
 M11013	System	CardList.bin		65	0xa6a	13	0x10c		CD_11_002.bin		data
-M11014	System	CardList.bin		66	0xa78	14	0x110	CardList	桜田家のヒミツ	Sakurada Family Secret	text
+M11014	System	CardList.bin		66	0xa78	14	0x110	CardList	桜田家のヒミツ	The Sakurada Family Secret	text
 M11015	System	CardList.bin		67	0xa87	13	0x114		CD_11_003.bin		data
-M11016	System	CardList.bin		68	0xa95	18	0x118	CardList	静野さんとこの蒼緋	Shizuno's Aohi	text
+M11016	System	CardList.bin		68	0xa95	18	0x118	CardList	静野さんとこの蒼緋	Aohi of the Shizuno House	text
 M11017	System	CardList.bin		69	0xaa8	13	0x11c		CD_11_004.bin		data
 M11018	System	CardList.bin		70	0xab6	12	0x120	CardList	ぜふぁがるど	Zephyrgard	text
 M11019	System	CardList.bin		71	0xac3	13	0x124		CD_11_005.bin		data
@@ -11024,9 +11024,9 @@ M11022	System	CardList.bin		74	0xaf0	12	0x130	CardList	DRAGONBUSTER	DRAGONBUSTER
 M11023	System	CardList.bin		75	0xafd	13	0x134		CD_11_007.bin		data
 M11024	System	CardList.bin		76	0xb0b	22	0x138	CardList	なつき☆フルスイング！	Natsuki☆Full Swing!	text
 M11025	System	CardList.bin		77	0xb22	13	0x13c		CD_11_008.bin		data
-M11026	System	CardList.bin		78	0xb30	22	0x140	CardList	泣空ヒツギの死者蘇生学	Hitsugi's Necromancy	text
+M11026	System	CardList.bin		78	0xb30	22	0x140	CardList	泣空ヒツギの死者蘇生学	Hitsugi Nakizora's Necromancy	text
 M11027	System	CardList.bin		79	0xb47	13	0x144		CD_11_009.bin		data
-M11028	System	CardList.bin		80	0xb55	16	0x148	CardList	マギ・ストラット	Magi Strut	text
+M11028	System	CardList.bin		80	0xb55	16	0x148	CardList	マギ・ストラット	Magi Strut Engage	text
 M11029	System	CardList.bin		81	0xb66	13	0x14c		CD_11_010.bin		data
 M11030	System	CardList.bin		82	0xb74	18	0x150	CardList	モーフィアスの教室	Morpheus's Classroom	text
 M11031	System	CardList.bin		83	0xb87	13	0x154		CD_11_011.bin		data
@@ -11038,41 +11038,41 @@ M11036	System	CardList.bin		88	0xbcf	20	0x168	CardList	ウィザーズ・ブレ�
 M11037	System	CardList.bin		89	0xbe4	13	0x16c		CD_11_014.bin		data
 M11038	System	CardList.bin		90	0xbf2	20	0x170	CardList	ウェスタディアの双星	Twin Stars of Westadia	text
 M11039	System	CardList.bin		91	0xc07	13	0x174		CD_11_015.bin		data
-M11040	System	CardList.bin		92	0xc15	14	0x178	CardList	機械じかけの竜	Clockwork Dragon	text
+M11040	System	CardList.bin		92	0xc15	14	0x178	CardList	機械じかけの竜	Clockwork Dragon & False Prince	text
 M11041	System	CardList.bin		93	0xc24	13	0x17c		CD_11_016.bin		data
-M11042	System	CardList.bin		94	0xc32	20	0x180	CardList	きみと歩くひだまりを	Walks in the Sun	text
+M11042	System	CardList.bin		94	0xc32	20	0x180	CardList	きみと歩くひだまりを	Walking the Sunlight with You	text
 M11043	System	CardList.bin		95	0xc47	13	0x184		CD_11_017.bin		data
 M11044	System	CardList.bin		96	0xc55	16	0x188	CardList	吸血鬼のひめごと	A Vampire's Secret	text
 M11045	System	CardList.bin		97	0xc66	13	0x18c		CD_11_018.bin		data
-M11046	System	CardList.bin		98	0xc74	20	0x190	CardList	境界線上のホライゾン	Horizon: Nowhere	text
+M11046	System	CardList.bin		98	0xc74	20	0x190	CardList	境界線上のホライゾン	Horizon in the Middle of Nowhere	text
 M11047	System	CardList.bin		99	0xc89	13	0x194		CD_11_019.bin		data
-M11048	System	CardList.bin		100	0xc97	20	0x198	CardList	銀槌のアレキサンドラ	Hammer of Alexandra	text
+M11048	System	CardList.bin		100	0xc97	20	0x198	CardList	銀槌のアレキサンドラ	Alexandra of the Silver Hammer	text
 M11049	System	CardList.bin		101	0xcac	13	0x19c		CD_11_020.bin		data
 M11050	System	CardList.bin		102	0xcba	6	0x1a0	CardList	シフト	Shift	text
 M11051	System	CardList.bin		103	0xcc1	13	0x1a4		CD_11_021.bin		data
-M11052	System	CardList.bin		104	0xccf	8	0x1a8	CardList	世界平和	World Peace	text
+M11052	System	CardList.bin		104	0xccf	8	0x1a8	CardList	世界平和	World Peace After Family Time	text
 M11053	System	CardList.bin		105	0xcd8	13	0x1ac		CD_11_022.bin		data
-M11054	System	CardList.bin		106	0xce6	18	0x1b0	CardList	空ノ鐘の響く惑星で	Where Sky Bells Ring	text
+M11054	System	CardList.bin		106	0xce6	18	0x1b0	CardList	空ノ鐘の響く惑星で	On a Planet Where Sky Bells Ring	text
 M11055	System	CardList.bin		107	0xcf9	13	0x1b4		CD_11_023.bin		data
-M11056	System	CardList.bin		108	0xd07	18	0x1b8	CardList	藤堂家はカミガカリ	The Possessed Todos	text
+M11056	System	CardList.bin		108	0xd07	18	0x1b8	CardList	藤堂家はカミガカリ	The Todo Family Is Possessed	text
 M11057	System	CardList.bin		109	0xd1a	13	0x1bc		CD_11_024.bin		data
-M11058	System	CardList.bin		110	0xd28	18	0x1c0	CardList	ゆらゆらと揺れる海	The Gently Swaying Sea	text
+M11058	System	CardList.bin		110	0xd28	18	0x1c0	CardList	ゆらゆらと揺れる海	Beyond the Gently Swaying Sea	text
 M11059	System	CardList.bin		111	0xd3b	13	0x1c4		CD_11_025.bin		data
 M11060	System	CardList.bin		112	0xd49	12	0x1c8	CardList	輪環の魔導師	Mage of the Ring	text
 M11061	System	CardList.bin		113	0xd56	13	0x1cc		CD_11_026.bin		data
 M11062	System	CardList.bin		114	0xd64	22	0x1d0	CardList	アガルタ・フィエスタ！	Agartha Fiesta!	text
 M11063	System	CardList.bin		115	0xd7b	13	0x1d4		CD_11_027.bin		data
-M11064	System	CardList.bin		116	0xd89	20	0x1d8	CardList	麒麟は一途に恋をする	The Lovestruck Kirin	text
+M11064	System	CardList.bin		116	0xd89	20	0x1d8	CardList	麒麟は一途に恋をする	The Kirin Loves Single-Mindedly	text
 M11065	System	CardList.bin		117	0xd9e	13	0x1dc		CD_11_028.bin		data
-M11066	System	CardList.bin		118	0xdac	22	0x1e0	CardList	司書とハサミと短い鉛筆	Librarian and Scissors	text
+M11066	System	CardList.bin		118	0xdac	22	0x1e0	CardList	司書とハサミと短い鉛筆	Librarian, Scissors, Short Pencil	text
 M11067	System	CardList.bin		119	0xdc3	13	0x1e4		CD_11_029.bin		data
 M11068	System	CardList.bin		120	0xdd1	20	0x1e8	CardList	タロットの御主人様。	Master of the Tarot.	text
 M11069	System	CardList.bin		121	0xde6	13	0x1ec		CD_11_030.bin		data
 M11070	System	CardList.bin		122	0xdf4	18	0x1f0	CardList	ＤＡＤＤＹＦＡＣＥ	DADDYFACE	text
 M11071	System	CardList.bin		123	0xe07	13	0x1f4		CD_11_031.bin		data
-M11072	System	CardList.bin		124	0xe15	16	0x1f8	CardList	月と貴女に花束を	Flowers for Moon & You	text
+M11072	System	CardList.bin		124	0xe15	16	0x1f8	CardList	月と貴女に花束を	Flowers for the Moon and You	text
 M11073	System	CardList.bin		125	0xe26	13	0x1fc		CD_11_032.bin		data
-M11074	System	CardList.bin		126	0xe34	18	0x200	CardList	天国に涙はいらない	No Tears in Heaven	text
+M11074	System	CardList.bin		126	0xe34	18	0x200	CardList	天国に涙はいらない	No Tears Needed in Heaven	text
 M11075	System	CardList.bin		127	0xe47	13	0x204		CD_11_033.bin		data
 M11076	System	CardList.bin		128	0xe55	18	0x208	CardList	デュアン・サークι	Duan Surk II	text
 M11077	System	CardList.bin		129	0xe68	13	0x20c		CD_11_034.bin		data
@@ -11098,7 +11098,7 @@ M11096	System	CardList.bin		148	0xf91	22	0x258	CardList	らでぃかるぷりん
 M11097	System	CardList.bin		149	0xfa8	13	0x25c		CD_21_007.bin		data
 M11098	System	CardList.bin		150	0xfb6	12	0x260	CardList	ロミオの災難	Romeo's Misfortune	text
 M11099	System	CardList.bin		151	0xfc3	13	0x264		CD_21_008.bin		data
-M11100	System	CardList.bin		152	0xfd1	6	0x268	CardList	鳥籠荘	Birdcage Manor	text
+M11100	System	CardList.bin		152	0xfd1	6	0x268	CardList	鳥籠荘	Sleepy Residents of Birdcage Manor	text
 M11101	System	CardList.bin		153	0xfd8	13	0x26c		CD_21_009.bin		data
 M11102	System	CardList.bin		154	0xfe6	10	0x270	CardList	銀色ふわり	Softly Silver	text
 M11103	System	CardList.bin		155	0xff1	13	0x274		CD_21_010.bin		data
@@ -11108,11 +11108,11 @@ M11106	System	CardList.bin		158	0x1022	22	0x280	CardList	じーちゃん・ぢ�
 M11107	System	CardList.bin		159	0x1039	13	0x284		CD_21_012.bin		data
 M11108	System	CardList.bin		160	0x1047	10	0x288	CardList	トラジマ！	Torajima!	text
 M11109	System	CardList.bin		161	0x1052	13	0x28c		CD_21_013.bin		data
-M11110	System	CardList.bin		162	0x1060	14	0x290	CardList	ほうかご百物語	100 Afterschool Tales	text
+M11110	System	CardList.bin		162	0x1060	14	0x290	CardList	ほうかご百物語	Afterschool Hundred Tales	text
 M11111	System	CardList.bin		163	0x106f	13	0x294		CD_21_014.bin		data
 M11112	System	CardList.bin		164	0x107d	16	0x298	CardList	僕は彼女の９番目	I'm Her Number Nine	text
 M11113	System	CardList.bin		165	0x108e	13	0x29c		CD_21_015.bin		data
-M11114	System	CardList.bin		166	0x109c	16	0x2a0	CardList	森口織人の陰陽道	Moriguchi's Onmyodo	text
+M11114	System	CardList.bin		166	0x109c	16	0x2a0	CardList	森口織人の陰陽道	Orito Moriguchi's Onmyodo	text
 M11115	System	CardList.bin		167	0x10ad	13	0x2a4		CD_21_016.bin		data
 M11116	System	CardList.bin		168	0x10bb	16	0x2a8	CardList	ゼペットの娘たち	Geppetto's Daughters	text
 M11117	System	CardList.bin		169	0x10cc	13	0x2ac		CD_21_018.bin		data
@@ -11126,7 +11126,7 @@ M11124	System	CardList.bin		176	0x1133	12	0x2c8	CardList	メグとセロン	Meg 
 M11125	System	CardList.bin		177	0x1140	13	0x2cc		CD_21_022.bin		data
 M11126	System	CardList.bin		178	0x114e	18	0x2d0	CardList	ラッキーチャンス！	Lucky Chance!	text
 M11127	System	CardList.bin		179	0x1161	13	0x2d4		CD_21_023.bin		data
-M11128	System	CardList.bin		180	0x116f	20	0x2d8	CardList	空ろの箱と雫のマリア	Zeroth Maria	text
+M11128	System	CardList.bin		180	0x116f	20	0x2d8	CardList	空ろの箱と雫のマリア	The Empty Box and Zeroth Maria	text
 M11129	System	CardList.bin		181	0x1184	13	0x2dc		CD_51_001.bin		data
 M11130	System	CardList.bin		182	0x1192	10	0x2e0	CardList	カクレヒメ	Hidden Princess	text
 M11131	System	CardList.bin		183	0x119d	13	0x2e4		CD_51_002.bin		data
@@ -11140,27 +11140,27 @@ M11138	System	CardList.bin		190	0x1204	22	0x300	CardList	５６５６（ゴロ�
 M11139	System	CardList.bin		191	0x121b	13	0x304		CD_51_006.bin		data
 M11140	System	CardList.bin		192	0x1229	12	0x308	CardList	付喪堂骨董店	Tsukumodo Antique Shop	text
 M11141	System	CardList.bin		193	0x1236	13	0x30c		CD_51_007.bin		data
-M11142	System	CardList.bin		194	0x1244	20	0x310	CardList	騎條エリと緋色の迷宮	The Scarlet Labyrinth	text
+M11142	System	CardList.bin		194	0x1244	20	0x310	CardList	騎條エリと緋色の迷宮	Eri Kijo & the Scarlet Labyrinth	text
 M11143	System	CardList.bin		195	0x1259	13	0x314		CD_51_008.bin		data
 M11144	System	CardList.bin		196	0x1267	22	0x318	CardList	獅子の玉座＜レギウス＞	Lion's Throne <Regius>	text
 M11145	System	CardList.bin		197	0x127e	13	0x31c		CD_51_009.bin		data
 M11146	System	CardList.bin		198	0x128c	14	0x320	CardList	電波女と青春男	Psychoelectric Girl	text
 M11147	System	CardList.bin		199	0x129b	13	0x324		CD_51_010.bin		data
-M11148	System	CardList.bin		200	0x12a9	16	0x328	CardList	ツァラトゥストラ	Zarathustra	text
+M11148	System	CardList.bin		200	0x12a9	16	0x328	CardList	ツァラトゥストラ	Stairway to Zarathustra	text
 M11149	System	CardList.bin		201	0x12ba	13	0x32c		CD_51_011.bin		data
-M11150	System	CardList.bin		202	0x12c8	8	0x330	CardList	七姫物語	Seven Princesses' Tale	text
+M11150	System	CardList.bin		202	0x12c8	8	0x330	CardList	七姫物語	Tale of Seven Princesses	text
 M11151	System	CardList.bin		203	0x12d1	13	0x334		CD_51_012.bin		data
-M11152	System	CardList.bin		204	0x12df	12	0x338	CardList	葉桜が来た夏	Summer Hazakura Came	text
+M11152	System	CardList.bin		204	0x12df	12	0x338	CardList	葉桜が来た夏	Summer the Leafy Cherry Came	text
 M11153	System	CardList.bin		205	0x12ec	13	0x33c		CD_51_013.bin		data
-M11154	System	CardList.bin		206	0x12fa	14	0x340	CardList	ふしあわせなら	If You're Unhappy	text
+M11154	System	CardList.bin		206	0x12fa	14	0x340	CardList	ふしあわせなら	If You're Unhappy, Hold Hands!	text
 M11155	System	CardList.bin		207	0x1309	13	0x344		CD_51_014.bin		data
 M11156	System	CardList.bin		208	0x1317	16	0x348	CardList	ラドウィンの冒険	Radwin's Adventure	text
 M11157	System	CardList.bin		209	0x1328	13	0x34c		CD_51_015.bin		data
 M11158	System	CardList.bin		210	0x1336	8	0x350	CardList	シゴフミ	Shigofumi	text
 M11159	System	CardList.bin		211	0x133f	13	0x354		CD_51_016.bin		data
-M11160	System	CardList.bin		212	0x134d	10	0x358	CardList	旅に出よう	Let's Go on a Journey	text
+M11160	System	CardList.bin		212	0x134d	10	0x358	CardList	旅に出よう	Let's Go, to the Dying World's End	text
 M11161	System	CardList.bin		213	0x1358	13	0x35c		CD_51_017.bin		data
-M11162	System	CardList.bin		214	0x1366	18	0x360	CardList	繭の少女と街の防人	The Cocoon Girl	text
+M11162	System	CardList.bin		214	0x1366	18	0x360	CardList	繭の少女と街の防人	Cocoon Girl & City Guardian	text
 M11163	System	CardList.bin		215	0x1379	13	0x364		CD_51_018.bin		data
 M11164	System	CardList.bin		216	0x1387	14	0x368	CardList	ミステリクロノ	Mystery Chrono	text
 M11165	System	CardList.bin		217	0x1396	13	0x36c		CD_51_019.bin		data
@@ -11170,7 +11170,7 @@ M11168	System	CardList.bin		220	0x13c3	18	0x378	CardList	リリスにおまか�
 M11169	System	CardList.bin		221	0x13d6	13	0x37c		CD_51_021.bin		data
 M11170	System	CardList.bin		222	0x13e4	10	0x380	CardList	烙印の紋章	Crest of the Brand	text
 M11171	System	CardList.bin		223	0x13ef	13	0x384		CD_51_022.bin		data
-M11172	System	CardList.bin		224	0x13fd	13	0x388	CardList	学校を出よう!	Let's Escape School!	text
+M11172	System	CardList.bin		224	0x13fd	13	0x388	CardList	学校を出よう!	Let's Get Out of School!	text
 M11173	System	CardList.bin		225	0x140b	13	0x38c		CD_51_023.bin		data
 M11174	System	CardList.bin		226	0x1419	21	0x390	CardList	ヴァルプルギスの後悔 	Walpurgis's Regret	text
 M11175	System	CardList.bin		227	0x142f	13	0x394		CD_11_038.bin		data
@@ -11196,7 +11196,7 @@ M11194	System	CardList.bin		246	0x151a	14	0x3e0	CardList	アルス＝マグナ	A
 M11195	System	CardList.bin		247	0x1529	13	0x3e4		CD_02_010.bin		data
 M11196	System	CardList.bin		248	0x1537	8	0x3e8	CardList	黒の双翼	Black Wings	text
 M11197	System	CardList.bin		249	0x1540	13	0x3ec		CD_02_011.bin		data
-M11198	System	CardList.bin		250	0x154e	24	0x3f0	CardList	科学では説明できないもの	Beyond Science	text
+M11198	System	CardList.bin		250	0x154e	24	0x3f0	CardList	科学では説明できないもの	What Science Can't Explain	text
 M11199	System	CardList.bin		251	0x1567	13	0x3f4		CD_02_012.bin		data
 M11200	System	CardList.bin		252	0x1575	8	0x3f8	CardList	死角斬り	Blind Spot Slash	text
 M11201	System	CardList.bin		253	0x157e	13	0x3fc		CD_02_013.bin		data
@@ -11204,7 +11204,7 @@ M11202	System	CardList.bin		254	0x158c	16	0x400	CardList	ダンボールハウ�
 M11203	System	CardList.bin		255	0x159d	13	0x404		CD_02_014.bin		data
 M11204	System	CardList.bin		256	0x15ab	12	0x408	CardList	実乃梨の審判	Minori's Judgment	text
 M11205	System	CardList.bin		257	0x15b8	13	0x40c		CD_02_015.bin		data
-M11206	System	CardList.bin		258	0x15c6	20	0x410	CardList	科学の音に凍てつく影	Science-Frozen Shadow	text
+M11206	System	CardList.bin		258	0x15c6	20	0x410	CardList	科学の音に凍てつく影	Shadow Frozen by Science's Sound	text
 M11207	System	CardList.bin		259	0x15db	13	0x414		CD_02_016.bin		data
 M11208	System	CardList.bin		260	0x15e9	6	0x418	CardList	遠吠え	Howl	text
 M11209	System	CardList.bin		261	0x15f0	13	0x41c		CD_02_017.bin		data
@@ -11236,7 +11236,7 @@ M11234	System	CardList.bin		286	0x1731	14	0x480	CardList	フォルテッシモ	F
 M11235	System	CardList.bin		287	0x1740	13	0x484		CD_02_030.bin		data
 M11236	System	CardList.bin		288	0x174e	8	0x488	CardList	かみつき	Bite	text
 M11237	System	CardList.bin		289	0x1757	13	0x48c		CD_02_031.bin		data
-M11238	System	CardList.bin		290	0x1765	20	0x490	CardList	フランク王国の車輪刑	Frankish Wheel	text
+M11238	System	CardList.bin		290	0x1765	20	0x490	CardList	フランク王国の車輪刑	Frankish Breaking Wheel	text
 M11239	System	CardList.bin		291	0x177a	13	0x494		CD_02_032.bin		data
 M11240	System	CardList.bin		292	0x1788	16	0x498	CardList	カーテンフォール	Curtain Fall	text
 M11241	System	CardList.bin		293	0x1799	13	0x49c		CD_02_033.bin		data
@@ -11310,11 +11310,11 @@ M11308	System	CardList.bin		360	0x1ae8	6	0x5a8	CardList	鳴神尊	Narukami-no-Mi
 M11309	System	CardList.bin		361	0x1aef	13	0x5ac		CD_02_080.bin		data
 M11310	System	CardList.bin		362	0x1afd	14	0x5b0	CardList	ジャバウォック	Jabberwock	text
 M11311	System	CardList.bin		363	0x1b0c	13	0x5b4		CD_02_081.bin		data
-M11312	System	CardList.bin		364	0x1b1a	22	0x5b8	CardList	金焔イグニス・アウルム	Ignis Aurum	text
+M11312	System	CardList.bin		364	0x1b1a	22	0x5b8	CardList	金焔イグニス・アウルム	Golden Flame Ignis Aurum	text
 M11313	System	CardList.bin		365	0x1b31	13	0x5bc		CD_02_082.bin		data
 M11314	System	CardList.bin		366	0x1b3f	8	0x5c0	CardList	幸運招来	Beckoning Fortune	text
 M11315	System	CardList.bin		367	0x1b48	13	0x5c4		CD_02_093.bin		data
-M11316	System	CardList.bin		368	0x1b56	18	0x5c8	CardList	ロクシェ空軍の腕章	Roxche Armband	text
+M11316	System	CardList.bin		368	0x1b56	18	0x5c8	CardList	ロクシェ空軍の腕章	Roxche Air Force Armband	text
 M11317	System	CardList.bin		369	0x1b69	13	0x5cc		CD_02_096.bin		data
 M11318	System	CardList.bin		370	0x1b77	6	0x5d0	CardList	鬼斬り	Oni Slayer	text
 M11319	System	CardList.bin		371	0x1b7e	13	0x5d4		CD_02_068.bin		data

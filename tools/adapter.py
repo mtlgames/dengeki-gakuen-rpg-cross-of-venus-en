@@ -119,7 +119,7 @@ def width_problems(entry, en):
     out = layout_problems(entry["box"], en, entry["_row"]["jp"]) if entry.get("box") else []
     if entry.get("box") == entext.NOVEL and (bad := sorted({c for c in en if c in entext.SYMBOLS})):
         out.append(f"the novel font has no {bad}")
-    if entry.get("box") == "battle-Item" and len(en) > 31:
+    if entry.get("box") == "battle-Item" and len(en) > 31 and not entext.narrowed("battle-Item", en):
         out.append("over the 31-byte record")
     return out
 

@@ -9,6 +9,7 @@ import unicodedata
 from functools import lru_cache
 
 import marker
+import narrow
 from marker import windows
 
 CODE = re.compile(r"<(?:BR|br|C[0-9A-F]|SE[01]|R[123])>|%NAME%|%s|\{(?:lf|tab)\}")
@@ -83,8 +84,16 @@ def max_lines(box, jp=""):
     return height
 
 
+def narrowed(box, text):
+    """A name too wide for its list in the normal letters, but not in the narrow ones of tools/narrow.py."""
+    return (box in narrow.NAMES and HARD not in text and cells(text) > cap(box, 0)
+            and narrow.fitted(text, 6*cap(box, 0)) is not None)
+
+
 def wrap(box, text):
     """Lines as drawn. A word longer than the line stays whole, so the width check reports it."""
+    if narrowed(box, text):
+        return [text]
     lines = []
     for part in text.split(HARD):
         cur, first = "", len(lines)
@@ -107,6 +116,8 @@ def wrap(box, text):
 
 
 def layout_problems(box, text, jp=""):
+    if narrowed(box, text):
+        return []
     lines, out = wrap(box, text), []
     most = max_lines(box, jp)
     if len(lines) > most:
@@ -127,6 +138,8 @@ def encode(row, text, box=None):
     if box == NOVEL:
         return "\n".join(lines).encode("ascii")
     out = re.match(r"(?:<SE[01]>)?", row["jp"])[0].encode()
+    if narrowed(box, text):
+        return out + narrow.encode(text, 6*cap(box, 0))
     body = "<BR>".join(lines)
     at = 0
     for m in CODE.finditer(body):

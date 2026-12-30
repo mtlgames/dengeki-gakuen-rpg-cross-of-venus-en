@@ -7,12 +7,15 @@ A recipe line is tab-separated:   picture  frames  rect  erase  style  text  [bo
   erase    how to remove it: rows (blend the pixels left and right of the rect), cols (above and below), flat (commonest
            colour just outside), #rrggbb, clear (transparent), tile:x,y,w,h (continue the pattern found there),
            ink:#rrggbb[+#rrggbb..][:grow[:tolerance]] (only pixels of these colours, filled from their neighbours), keep,
-           blank:[pack/]file[:x1:x2] (the same rect of a sister picture, blending its columns x1..x2 where it has letters)
+           blank:[pack/]file[:x1:x2] (the same rect of a sister picture, blending its columns x1..x2 where it has letters),
+           cover:pack/file:x,y,scale (card art: what the recipes changed on that book cover, words included, smaller)
   style    a line of gfx/styles.tsv; empty with an empty text: only erase
   text     English, \\n for a line break
   box      x,y,w,h to letter in, when it isn't the rect
 
-A text may colour some words: `Press the {#ff3131 A Button}.` Font `cart` in a style is the game's own 6x12 dialogue font.
+A text may colour some words: `Press the {#ff3131 A Button}.` Fonts in a style: a file in fonts/, `cart` (the game's own
+6x12 dialogue font), `pixel4`, `pixel3` (10 high, letters 4 or 3 wide), `tiny` (capitals 5 high). The last four are pixel
+letters, never smoothed: their size and x-scale mean nothing, and an outline is a whole pixel (`#101010:1`).
 
     python -X utf8 tools/redraw.py check                       every recipe applies and fits; every survey row is settled
     python -X utf8 tools/redraw.py sheet REGEX --out FILE [--zoom N] [--first]     original beside English
@@ -44,20 +47,40 @@ def tsv(path):
             yield n, line.split("\t")
 
 
-@lru_cache(None)
 def styles():
     """name -> (font, size, fill, outline, align, least x-scale, leading, rotation)."""
+    return styles_of(GROUP)
+
+
+@lru_cache(None)
+def styles_of(group):
     return {c[0]: (c[1], float(c[2]), c[3], c[4].strip("-"), c[5], float(c[6]), float(c[7]), int(c[8]))
-            for path in sorted(GFX.glob("styles*.tsv")) if GROUP in (None, path.stem.partition("_")[2] or GROUP)
+            for path in sorted(GFX.glob("styles*.tsv")) if group in (None, path.stem.partition("_")[2] or group)
             for _, c in tsv(path)}
 
 
-@lru_cache(None)
+def look(style, group="here"):
+    """The line of a style, with the size, fill, outline and align that may follow its name in a recipe."""
+    name, *own = style.split()
+    line = list(styles_of(GROUP if group == "here" else group)[name])
+    if own:
+        line[1] = float(own[0])
+        line[6] = float(round(line[1]*0.92)) if line[0] not in PIXELS else line[6]
+    for i, value in zip((2, 3, 4), own[1:]):
+        line[i] = value.strip("-") if i == 3 else value
+    return tuple(line)
+
+
 def recipes():
     """(pack, file) -> [(where, frames, rect, erase, style, text, box)] in file order."""
+    return recipes_of(GROUP)
+
+
+@lru_cache(None)
+def recipes_of(group):
     out = defaultdict(list)
     for path in sorted(GFX.glob("*.tsv")):
-        if path.name.startswith("styles") or path.stem == "survey" or GROUP not in (None, path.stem):
+        if path.name.startswith("styles") or path.stem == "survey" or group not in (None, path.stem):
             continue
         for n, cols in tsv(path):
             where = f"{path.name}:{n}"
@@ -67,7 +90,7 @@ def recipes():
             packs, file = picture.split("/")
             rect = tuple(map(int, rect.split(",")))
             box = tuple(map(int, box.split(","))) if box else rect
-            if text and style not in styles():
+            if text and style not in styles_of(group):
                 raise ValueError(f"{where}: no style {style!r}")
             for pack in packs.split("|"):
                 if erase.startswith("blank:") and "/" not in erase:
@@ -82,8 +105,8 @@ def rgb(text):
 
 
 def lettering(style, text, w, h):
-    """An RGBA layer w x h with the text, and the x-scale it needed."""
-    name, size, fill, outline, align, least, leading, turn = styles()[style]
+    """An RGBA layer w x h with the text, and the x-scale it needed. style: a name or a line of styles()."""
+    name, size, fill, outline, align, least, leading, turn = styles()[style] if isinstance(style, str) else style
     if turn % 90:  # a slant: drawn at 4x, turned about the middle of the box; as long as the box is wide along the slope
         if outline:
             raise ValueError(f"style {style}: a slant of {turn} degrees can't have outlines")
@@ -146,9 +169,36 @@ class Cart:
         return Image.fromarray(out[:h])
 
 
+class Pixels:
+    """Hand-set pixel letters, never smoothed or condensed: `tiny` capitals 5 high, `pixel4` and `pixel3` 10 high with
+    letters 4 or 3 wide. An outline of 1 is a whole pixel."""
+    def __init__(self, name):
+        import narrow
+        import tinyfont
+        self.cap = 5 if name == "tiny" else 10
+        self.draw = tinyfont.draw if name == "tiny" else lambda line: narrow.draw(line, int(name[-1]))
+
+    def length(self, line):
+        return len(self.draw(line))
+
+    def strip(self, line, scale, margin, stroke, h, base):
+        columns, edge = self.draw(line), 1 + round(margin)
+        out = np.zeros((h + 4, len(columns) + 2*edge), bool)
+        for x, bits in enumerate(columns):
+            for y in range(12):
+                if bits >> y & 1 and 0 <= base - self.cap + y < h:
+                    out[base - self.cap + y, edge + x] = True
+        for _ in range(round(stroke)):
+            out = out | sum(np.roll(np.roll(out, dy, 0), dx, 1) for dy in (-1, 0, 1) for dx in (-1, 0, 1)) > 0
+        return Image.fromarray(out[:h].astype(np.uint8)*255)
+
+
+PIXELS = ("tiny", "pixel3", "pixel4")
+
+
 @lru_cache(None)
 def typeface(name, size):
-    return Cart() if name == "cart" else Drawn(name, size)
+    return Cart() if name == "cart" else Pixels(name) if name in PIXELS else Drawn(name, size)
 
 
 MARK = re.compile(r"\{(#[0-9a-fA-F]{6}) ([^}]*)\}")  # {#ff3030 words in another colour}
@@ -257,6 +307,8 @@ def erase(image, rect, how):
             t = np.linspace(0, 1, b - a + 1)[None, :, None]
             sister[:, a:b+1] = sister[:, a-1:a]*(1 - t) + sister[:, b+1:b+2]*t
         part[:] = sister[y:y+h, x:x+w]
+    elif how.startswith("cover:"):
+        cover(image, rect, how)
     elif how.startswith("ink:"):
         inks, grow, near = (how[4:].split(":") + ["1", "40"][len(how.split(":")) - 2:])[:3]
         mask = np.zeros((h, w), bool)
@@ -267,6 +319,38 @@ def erase(image, rect, how):
         fill_in(image, mask, rect)
     else:
         raise ValueError(f"unknown erase {how!r}")
+
+
+def cover(image, rect, how):
+    """Card art: a smaller copy of a book cover. Take over what the recipes changed on `cover:pack/file:x,y,scale`, where
+    x,y is the cover's corner on the card, and letter its words again at the card's size (pixel letters are left out)."""
+    name, place = how[6:].rsplit(":", 1)
+    ox, oy, scale = map(float, place.split(","))
+    old = original(name)
+    bare, ops = old.copy(), recipes_of(None)[tuple(name.split("/"))]
+    for _, _, area, erasing, *_ in ops:
+        erase(bare, area, erasing)
+    x, y, w, h = rect
+    pad = 8
+    at = tuple(v / scale + pad for v in (x - ox, y - oy, x + w - ox, y + h - oy))
+    small = lambda a: np.asarray(Image.fromarray(np.pad(a.astype(np.float32), pad, "edge")).resize((w, h), Image.BOX, box=at))
+    changed = np.clip(small((np.abs(bare - old).max(-1) > 0)*1.0)*2, 0, 1)[..., None]
+    part = image[y:y+h, x:x+w]
+    part[..., :3] = part[..., :3]*(1 - changed) + np.dstack([small(bare[..., i]) for i in range(3)])*changed
+    layers = Image.new("RGBA", (image.shape[1], image.shape[0]))
+    for _, _, _, _, style, text, box in ops:
+        if not text:
+            continue
+        font, size, fill, outline, align, least, leading, turn = styles_of(None)[style]
+        if font in PIXELS or font == "cart" or size*scale < 6:
+            continue
+        rings = re.sub(r":([\d.]+)", lambda m: f":{float(m[1])*scale:.2f}", outline)
+        rings = re.sub(r"@(-?\d+)/(-?\d+)", lambda m: "@" + "/".join(str(round(int(v)*scale)) for v in m.groups()), rings)
+        a, b, c, d = (round(v) for v in (box[0]*scale + ox, box[1]*scale + oy, box[2]*scale, box[3]*scale))
+        layer, _ = lettering((font, size*scale, fill, rings, align, least, leading*scale, turn), text, c, d)
+        layers.alpha_composite(layer, (max(a, 0), max(b, 0)), (max(-a, 0), max(-b, 0)))
+    layer = np.asarray(layers).astype(float)[y:y+h, x:x+w]
+    part[..., :3] += (layer[..., :3] - part[..., :3])*layer[..., 3:]/255
 
 
 def fill_in(image, mask, rect):

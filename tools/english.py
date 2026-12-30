@@ -9,6 +9,7 @@ from ndspy import _common, rom as nds
 from build import ROOT, SOURCE, check_rom, compare, ndsrom
 from pack import pack_archive, unpack_archive
 import keyboard
+import narrow
 import text_formats as fmt
 
 
@@ -27,7 +28,7 @@ def branch(pc, target, link):
     return (0xEB000000 if link else 0xEA000000) | ((delta >> 2) & 0xffffff)
 
 
-def font(rom):
+def font(rom, narrow_names):
     # CP932's yen sign at 5C is not an English backslash. DEL is unused
     # in the script and gives literal '<' an escape past the tag scanner.
     data = bytearray(rom.getFileByName("data/newfont.bin"))
@@ -36,6 +37,8 @@ def font(rom):
     data[backslash:backslash+18] = bits.to_bytes(18, "little")
     src, dest = (0x213 + 60) * 18, (0x213 + 127) * 18
     data[dest:dest+18] = data[src:src+18]
+    if narrow_names:
+        narrow.patch(data)
     rom.setFileByName("data/newfont.bin", data)
 
 
@@ -176,7 +179,7 @@ def insert(values, horizontal=False, pictures=False):
     if values:
         raise ValueError(f"unknown ids {list(values)[:3]}")
     arm = bytearray(rom.arm9)
-    font(rom)
+    font(rom, pictures)
     keyboard.patch_arm(arm)
     if horizontal:
         novel(arm, rom)
@@ -194,6 +197,10 @@ def insert(values, horizontal=False, pictures=False):
     art = defaultdict(dict)
     if pictures:
         from redraw import recipes, redraw
+        import warp
+        videos = {v: rom.filenames.idOf(f"data/warp{v}.mods") for v in warp.table()}
+        for v, data in warp.english({v: bytes(rom.files[i]) for v, i in videos.items()}).items():
+            rom.files[videos[v]] = data
         for (stem, name), ops in recipes().items():
             if stem == "data":
                 i = rom.filenames.idOf("data/" + name)
