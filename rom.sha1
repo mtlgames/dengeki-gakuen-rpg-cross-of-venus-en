@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+fd947cdb785bd793379babed47a8196d8a6c4d5c  rom/dengeki.nds
