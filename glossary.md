@@ -109,7 +109,7 @@ Tables below are enforced by `tools/batches.py check`. Separate alternate forms 
 | 白城学園高校 | Hakujo High School / Hakujo High | | | |
 | 聖ゲルニカ学園 | Saint Guernica Academy | | | |
 | ルルネルグ | Lulunerg | | | |
-| 鳴桜邸 | Meiou Manor | | password メイオウテイ = Meiou Manor | |
+| 鳴桜邸 | Meiou Manor | | the password メイオウテイ is Meioutei | |
 | 御崎市 | Misaki City | | | |
 | 依田デパート | Yoda Department Store / Yoda Dept. Store | | | |
 | 大人の国 | Land of Adults | | | |
@@ -174,5 +174,43 @@ Tables below are enforced by `tools/batches.py check`. Separate alternate forms 
 | ブラックマンタ | Black Manta | | Iriya's fighter | |
 | 旭日祭 | Kyokujitsu Festival | | Sonohara's school festival | |
 | 防空壕 | air-raid shelter / shelter | | | |
+| 屍拾い | Corpse Collector | | Lamies | |
+| 仮装舞踏会 | Bal Masque | | read バル・マスケ | |
+| 三柱臣 | Trinity | | read トリニティ | |
+| ベルペオル | Bel Peol | |  | |
+| 蹂躙の爪牙 | Claw of Havoc | | Marcosias | |
+| フレイムヘイズ殺し | Flame Haze Killer | |  | |
+| チビジャリ | little runt / runt | | Margery to Shana | |
+| 師匠 | Master | | Kino's teacher | |
+| 結界 | barrier | |  | |
+| 呪符 | charm | |  | |
+| 親衛隊 | Fan Club | | 星屑守護親衛隊 = Stardust Guardian Fan Club | |
+| 風紀委員 | Judgment | | Academy City, read ジャッジメント | |
+| 白城学園 | Hakujo High | |  | |
+| 洛高 | Rakurowa High | | short for 洛芦和高校 | |
+| 遊技場 | Arcade / arcade | |  | |
+| 木工ボンド部 | Wood Glue Club | |  | |
+| 木工ボンド部さん | Wood Glue Club | | | |
+| 園原電波新聞部 | Sonohara Airwave News Club | |  | |
+| びんかん一郎 | Sensitive Ichiro | |  | |
+| ルルティエ | Lulutie | |  | |
+| 中二病 | Eighth-Grade Syndrome | |  | |
+| 自衛軍 | Self-Defense Army | |  | |
+| 賢狼 | Wisewolf | | Holo | |
+| 音楽室 | Music Room / music room | |  | |
+| 電撃小説大賞 | Dengeki Novel Prize | | 大賞 Grand, 金賞 Gold, 銀賞 Silver Prize, 選考委員奨励賞 Judges' Encouragement Award | |
+| 電撃ゲーム小説大賞 | Dengeki Game Novel Prize | | the prize's name until its 10th year | |
+| イギリス清教 | English Puritan Church | |  | |
+| 図鑑 | Encyclopedia | |  | |
+
+## Words not checked by the tool
+- Mika calls Yuuto "mister" (おに～さん); 裕人おに～さん is "Yuuto-oniisan"; she calls Haruka "Sis" (お姉ちゃん).
+- ビリビリ (Touma for Mikoto): "Zappy" as a name, "zappy girl" in a sentence.
+- Labels drawn in pictures: 個数 Owned, 得意 Forte, 消費ＥＰ EP Cost, 獲得 Earned (Points, EXP, Money), 決定 Done or OK,
+  初期設定に戻す Restore Defaults, 戦闘結果 Battle Results, 会心 Critical Hit, ガードブレイク Guard Break, 吹き飛ばし Knockback,
+  装備 Equipment, 上画面 / 下画面 Top / Bottom Screen, 右利き / 左利き Right- / Left-handed, 環境設定 System Settings,
+  しおり Bookmark, 景品交換 Prize Exchange, ヴィーナスルーレット Venus Roulette, 操作 Controls.
+- Attribute icons: 無 N(eutral), 闘 F(ight), 恋 L(ove), 知 M(ind).
+- Puzzle answers and passwords: docs/decisions.md.
 
 ## Decisions from earlier batches

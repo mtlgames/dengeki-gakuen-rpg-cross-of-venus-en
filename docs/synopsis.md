@@ -229,7 +229,7 @@ Leftover test text: a game programmer talks about their job.
 ## Short story 1: Kino's Journey
 scripts: novel1
 
-Kino and Hermes come to a country built around a school. Written in Sigsawa's plain, dry です/ます narration with short exchanges. In this story Kino's sex is not stated.
+Kino and Hermes come to a country whose people, when life goes badly, kill themselves to start again from a "save point". Written in Sigsawa's plain, dry です/ます narration with short exchanges. In this story Kino's sex is not stated: no pronoun.
 
 ## Short story 2: Bludgeoning Angel Dokuro-chan
 scripts: novel2
@@ -254,7 +254,7 @@ Misao and Kanade host a radio-style show at the unfamiliar school; script format
 ## Short story 6: Baccano!
 scripts: novel6
 
-A chatty informer-writer introduces himself as an Entertainer; big ensemble farce in long theatrical speeches.
+A Durarara!! x Baccano! crossover. It opens with a chatty monologue by the author, who calls himself an Entertainer. Then Walker Yumasaki, a novel fanatic from Ikebukuro, and Celty Sturluson, a Dullahan who "speaks" by typing on a PDA (her lines are in [ ]), land at the school and meet other series' heroines, while Firo and Ronny run the casino. Big ensemble farce in long theatrical speeches.
 
 ## Short story 7: Spice and Wolf
 scripts: novel7
