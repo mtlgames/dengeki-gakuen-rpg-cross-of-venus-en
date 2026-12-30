@@ -23,7 +23,7 @@ B00021	btl_uni_ini	Item.str		20	0x2ac	16	20	battle-Item	クロスヴィーナス
 B00022	btl_uni_ini	Item.str		21	0x2ce	8	21	battle-Item	雪の女王	Snow Queen	text
 B00023	btl_uni_ini	Item.str		22	0x2f0	8	22	battle-Item	じゃえん	Jaen	text
 B00024	btl_uni_ini	Item.str		23	0x312	5	23	battle-Item	節制 	Temperance	text
-B00025	btl_uni_ini	Item.str		24	0x334	14	24	battle-Item	エメメンツィア	Ememenzia	text
+B00025	btl_uni_ini	Item.str		24	0x334	14	24	battle-Item	エメメンツィア	Emerenzia	text
 B00026	btl_uni_ini	Item.str		25	0x356	12	25	battle-Item	マクスウェル	Maxwell	text
 B00027	btl_uni_ini	Item.str		26	0x378	10	26	battle-Item	コウとクー	Ko and Ku	text
 B00028	btl_uni_ini	Item.str		27	0x39a	14	27	battle-Item	雷華夢想・翔破	Raika Muso: Shoha	text

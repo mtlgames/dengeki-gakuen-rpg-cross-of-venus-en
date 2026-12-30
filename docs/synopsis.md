@@ -239,7 +239,7 @@ Sakura and Zansu-kun-style slapstick: Zebel-chan and friends discuss how to adve
 ## Short story 3: Sekai Heiwa wa Ikka Danran no Ato ni
 scripts: novel3
 
-(World Peace After Family Time.) The narrator, scared of ghosts, is on a night-time ghost hunt in an unknown school with Yuzushima. Wry, self-deceiving first person: a boy, Kishito Hoshiyumi (星弓軋人); 柚島香奈子 is Kanako Yuzushima, 美智乃 Michino.
+(World Peace After Family Time.) Kanako Yuzushima, a girl terrified of ghosts, narrates: she is lost at night in the unknown school with the ghost Misao, and Kishito Hoshiyumi, her classmate, is only the voice on her phone. The rescuer in the brown coat is Kino, never named; the text says boy until the narrator finds out she is a girl (M06941). Wry, self-deceiving first person.
 
 ## Short story 4: Haruka Nogizaka's Secret
 scripts: novel4

@@ -21,7 +21,12 @@ def pictures(regex, rom=SOURCE):
     cart = ndspy.rom.NintendoDSRom(Path(rom).read_bytes())
     rx = re.compile(regex)
     # "Main_Menu/..." only needs the packs whose name ends in the part before the slash.
-    packs = re.compile(regex.split("/")[0].lstrip("(^") + "$") if re.fullmatch(r"\^?[\w.|()*]+/.*", regex) else rx
+    packs = rx
+    if re.fullmatch(r"\^?[\w.|()*]+/.*", regex):
+        try:
+            packs = re.compile(f"({regex.split('/')[0].lstrip('^')})$")
+        except re.error:  # the first slash is inside a group
+            pass
     for i, raw in enumerate(cart.files):
         path = cart.filenames.filenameOf(i)
         name = path.removeprefix("data/")

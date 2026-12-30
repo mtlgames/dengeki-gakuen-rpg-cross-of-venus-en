@@ -122,7 +122,7 @@
 雪の女王 = Snow Queen
 節制 = Temperance
 凍れる魔女 = Frozen Witch
-エメメンツィア = Ememenzia
+エメメンツィア = Emerenzia
 マクスウェル = Maxwell
 コウとクー = Ko and Ku
 雷華夢想・翔破 = Raika Muso: Shoha

@@ -135,8 +135,15 @@ def member(data, edits):
 
 
 def archive(job):
-    i, data, changes = job
+    i, data, changes, recipes = job
     entries = unpack_archive(data)
+    if recipes:
+        from redraw import redraw
+        for j, (name, block) in enumerate(entries):
+            if name in recipes:
+                entries[j] = name, redraw(name, block, recipes.pop(name))
+        if recipes:
+            raise ValueError(f"missing pictures {list(recipes)}")
     for j, (name, block) in enumerate(entries):
         if name in changes:
             entries[j] = name, member(block, changes.pop(name))
@@ -147,7 +154,7 @@ def archive(job):
     return i, out
 
 
-def insert(values, horizontal=False):
+def insert(values, horizontal=False, pictures=False):
     check_rom.check()
     original = SOURCE.read_bytes()
     rom = nds.NintendoDSRom(original)
@@ -177,7 +184,16 @@ def insert(values, horizontal=False):
         else:
             raise ValueError(name)
     rom.arm9 = arm
-    tasks = sorted(((i, rom.files[i], edits) for i, edits in jobs.items()),
+    art = defaultdict(dict)
+    if pictures:
+        from redraw import recipes, redraw
+        for (stem, name), ops in recipes().items():
+            if stem == "data":
+                i = rom.filenames.idOf("data/" + name)
+                rom.files[i] = redraw(name, bytes(rom.files[i]), ops)
+            else:
+                art[rom.filenames.idOf(f"data/{stem}.pack")][name] = ops
+    tasks = sorted(((i, bytes(rom.files[i]), jobs.get(i, {}), art.get(i, {})) for i in {*jobs, *art}),
                    key=lambda x: -len(x[1]))
     with ProcessPoolExecutor(4) as pool:
         for i, data in pool.map(archive, tasks):

@@ -89,7 +89,7 @@ def english():
             values[row["id"]] = b"(not translated yet)"
         left += not row["en"] and box != "debug"
     print(f"{len(values)} English rows, {left} still Japanese")
-    return insert(values, horizontal=True)
+    return insert(values, horizontal=True, pictures=True)
 
 
 def main():

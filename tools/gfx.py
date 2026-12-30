@@ -79,6 +79,8 @@ class Picture:
 
 
 class Iba(Picture):
+    old = None  # the original frames' tiles; None: any tile may be stored mirrored
+
     def __init__(self, data):
         self.fmt, count, colours, pals, w, h, meta, tex, labels, _ = struct.unpack_from("<BBBBHHIIHH", data)
         self.bpp, self.colours, self.old_size = BPP[self.fmt], colours + 1, tex
@@ -116,6 +118,8 @@ class Iba(Picture):
             self.frames.append(frame)
         if p != end:
             raise ValueError(f"pattern data ends at {p:#x}, not {end:#x}")
+        self.old = {f[y:y+8, x:x+8].tobytes() for f in self.frames
+                    for y in range(0, f.shape[0], 8) for x in range(0, f.shape[1], 8)}
 
     def palette(self, i):
         return rgb555(self.pals[min(self.heads[i][4], len(self.pals) - 1)])
@@ -178,10 +182,10 @@ class Iba(Picture):
                     groups.append((gx//64, gy//64, quads))
         return groups
 
-    @staticmethod
-    def cell(tile, tiles, at):
+    def cell(self, tile, tiles, at):
         a = np.frombuffer(tile, np.uint8).reshape(8, 8)
-        for flip, b in ((0x80, a[:, ::-1]), (0x40, a[::-1]), (0xc0, a[::-1, ::-1])):
+        # The hardware draws a mirrored tile a pixel off (the originals show it too), so no new lettering is mirrored.
+        for flip, b in ((0x80, a[:, ::-1]), (0x40, a[::-1]), (0xc0, a[::-1, ::-1])) if self.old is None or tile in self.old else ():
             if b.tobytes() in at:
                 return at[b.tobytes()][0], flip
         tiles.append(tile)
