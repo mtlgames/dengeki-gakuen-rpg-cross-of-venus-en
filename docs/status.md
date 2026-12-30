@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started (phase 2 Debug tool done 2026-12-31). No build yet.
+- **Phase:** 4. Extract, not started (phase 3 Identity build done 2026-12-31). The current build is Japanese.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), guard canary blocked, smoke boot route `tools/routes/boot.txt` reaches first dialogue (~2,100 frames).
   - Phase 1 (research and recon): full RE notes recorded in `docs/re/README.md`, `docs/re/rom_map.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -16,7 +16,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/save.py` + `tools/debug/save_layout.md` + `work/saves/{base_school,edited_rich,edited_low}.dsv`: NitroSDK `SVC_GetCRC16(0xA5C3)` dual-mirrored BackupRom save inspector/editor; all 3 `.dsv` fixtures boot cleanly from title -> Continue -> Slot 1 into `Walk`.
     - `tools/debug/msgview.lua`: hooks `NSC_Message::changeMessage` (`0x02052264`, `--debugger`), injects arbitrary hex-encoded strings via a reusable `StringPool` slot, logs `TEXT <id>`, captures PNGs, and auto-rewinds savestate for unlimited strings per cold boot.
     - FMV playback (`VoiceDebugTest`): `opening.mods`, `ending.mods`, and `warp01.mods` inspected and documented in `docs/re/graphics.md` (no spoken dialogue lines; `warp*.mods` have baked-in zooming JP title/keyword tunnels).
-- **Next:** phase 3 (Identity build). Build unpack/repack tools for `.pack` (with LZSS), `.ifb`, `MOJI` `.bin`, `.str`, and NitroFS (`ndsrom.py`), and prove a clean identity rebuild is byte-for-byte identical to `rom/dengeki.nds` (or verify any intentional differences) and boots cleanly.
+  - Phase 3 (identity build): `python -X utf8 tools/build.py --identity` rebuilt 579 packs and recompressed all 12,820 entries, including 234 IFB scripts, 597 MOJI tables and both battle text tables. NitroFS rebuild matched all 134,217,728 bytes (SHA-1 `fd947cdb785bd793379babed47a8196d8a6c4d5c`, 22.8 s). Cold-boot smoke passed through name entry to Kizuna's first dialogue (`work/qa/smoke/final.png`). Keep this target independent of translation edits.
+- **Next:** phase 4 (Extract). Use `tools/pack.py` and `tools/text_formats.py` for the packed text, plus the ARM9 strings in `docs/re/text.md`. Build the table codec and script files, distinguish identifiers from visible text, and prove byte roundtrips and full range coverage. Phase 3 treats string values as bytes and leaves ARM9 intact.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`) is not checked, since this ran unattended; scripted input works.

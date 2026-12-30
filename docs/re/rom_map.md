@@ -67,7 +67,7 @@ Directory entries (`file_count` entries starting at `0x0C`, **little-endian**):
 - `u32 LE`: `stored_size` (32-byte aligned compressed payload size; data slices are sequential from `data_start`)
 - `u32 LE`: `uncomp_size` (exact decompressed size)
 
-Padding between end of directory and `data_start` is filled with `0xFF` bytes (verified on all 579 files).
+Padding between end of directory and `data_start` is filled with `0xFF` bytes (verified on all 579 files). Advance by `32 - (end % 32)` bytes. All 27 already-aligned directories have a full extra block.
 
 Inner file breakdown across all 579 `.pack` files:
 - `.iba`: 9,499 (NDS 3D-textured sprite/UI/BG/CG animations)
@@ -90,7 +90,8 @@ Disassembled from ITCM `0x01ffb024..0x01ffb13c` (called by `ScriptEngine_File.cp
     - `length = (token >> 12) + 2` (range `2..17`)
     - `disp = 0x1000 - (token & 0x0FFF)` (range `1..4096`; `0x0FFF` = 1 byte back)
     - Copy `length` bytes byte-by-byte from `dst - disp` (supports RLE overlap; reads past start of buffer are not used in valid streams).
-- Stored payload is padded with `0xFF` bytes to a 32-byte (`0x20`) boundary.
+- Stored payload uses the same strict next-boundary rule as the directory. Even the empty `effect02.ef` has a 32-byte stream beginning with `80 FF FF`.
+- **Encoder verified by phase 3.** `tools/pack.py` greedily takes the longest match in the preceding 4,096 bytes, preferring the nearest on ties and allowing overlap. Shorten a 17-byte match at distance 1 to 16 after choosing it, since `0xFFFF` signals EOF. This reproduces all 12,820 stored streams byte-for-byte.
 
 ## 6. Leftover Developer Debug Menu (**verified** — parsed `Main_Debug.pack` & `System.pack`)
 - `data/Main_Debug.pack::script.ifb` contains a complete developer debug suite (11 classes, 2,353 JP strings):
