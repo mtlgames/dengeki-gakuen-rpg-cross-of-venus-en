@@ -11,8 +11,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import entext
-from entext import cells, layout_problems, plain
-from marker import group
+from entext import cells, group, layout_problems, plain
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = ("ifb", "moji", "battle", "arm9", "banner")

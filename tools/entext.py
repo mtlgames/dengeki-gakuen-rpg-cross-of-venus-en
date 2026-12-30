@@ -8,12 +8,13 @@ import re
 import unicodedata
 from functools import lru_cache
 
-from marker import group, windows
+import marker
+from marker import windows
 
 CODE = re.compile(r"<(?:BR|br|C[0-9A-F]|SE[01]|R[123])>|%NAME%|%s|\{(?:lf|tab)\}")
 SYMBOLS = "♪☆★×→←○△■◎●□◇◆"  # full-width glyphs the message font draws in 12 px
 NOVEL = "novel"
-NAME_CELLS = 10  # five full-width letters
+NAME_CELLS = 10  # five full-width letters; the English keyboard takes eight half-width ones
 LIMITS = windows()
 LIMITS["banner"] = (42, 3)
 HARD = "\\n"
@@ -21,6 +22,11 @@ HARD = "\\n"
 FIRST = {"purchase": 1, "card-join": 8}
 # Boxes that keep the Japanese line count when it is lower than the window's: buttons sit below the text.
 NOTICE = {"notice", "casino", "award", "purchase", "skill-description", "item-description"}
+
+
+def group(row):
+    """The row's text box, or None. I11362 is the name the encyclopedia looks for to put the player's there."""
+    return "default" if row["id"] == "I11362" else marker.group(row)
 
 
 @lru_cache(None)

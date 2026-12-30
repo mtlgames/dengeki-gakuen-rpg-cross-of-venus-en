@@ -8,6 +8,7 @@ from ndspy import _common, rom as nds
 
 from build import ROOT, SOURCE, check_rom, compare, ndsrom
 from pack import pack_archive, unpack_archive
+import keyboard
 import text_formats as fmt
 
 
@@ -119,6 +120,8 @@ def member(data, edits):
             if cls.name.decode() != name:
                 raise ValueError(row["id"])
             cls.strings[int(row["slot"])] = value
+        for cls in items:
+            keyboard.patch_class(cls)
         return fmt.write_ifb(items)
     if kind == "M":
         items = fmt.read_moji(data)
@@ -147,6 +150,8 @@ def archive(job):
     for j, (name, block) in enumerate(entries):
         if name in changes:
             entries[j] = name, member(block, changes.pop(name))
+        elif name == "mojitrans.bin":
+            entries[j] = name, fmt.write_moji([keyboard.table()])
     if changes:
         raise ValueError(f"missing members {list(changes)}")
     out = pack_archive(entries)
@@ -171,6 +176,7 @@ def insert(values, horizontal=False, pictures=False):
         raise ValueError(f"unknown ids {list(values)[:3]}")
     arm = bytearray(rom.arm9)
     font(rom)
+    keyboard.patch_arm(arm)
     if horizontal:
         novel(arm, rom)
     jobs = defaultdict(dict)

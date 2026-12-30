@@ -15,4 +15,5 @@ Addresses are for the clean Japanese dump (`DENGEKI-RPG` / `CX9J`, SHA-1 in `rom
 | [extraction.md](extraction.md) | Script columns, byte coverage, DS banner, data exclusions and marker handoff | verified roundtrip, display groups provisional |
 | [marker.md](marker.md) | Marker build, window measurements, display exclusions, ASCII and horizontal reader | cold-boot spike and limitations |
 | [text.md](text.md) | Text containers (`.ifb`, `MOJI` `.bin`, `.str`, ARM9 `.rodata`), encoding, control codes, `newfont.bin` & `NSC_Message`, novel vertical reader (`font15`/`font8`), name entry | verified |
+| [keyboard.md](keyboard.md) | Name and password keyboards, name plate, name in saves, script bytecode patching | verified in the emulator |
 | [graphics.md](graphics.md) | `.ebp`, `.bpg` (`BPG1`), `.iba` formats, complete graphics-text survey, duplicate assets, `.mods` FMVs | verified |

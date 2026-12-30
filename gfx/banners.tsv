@@ -1,0 +1,243 @@
+System/mapname01_00.iba	0	4,8,248,16	rows	banners_title	Chapter 1   Third-Kind Encounter	4,8,248,16
+System/mapname02_00.iba	0	4,8,248,16	rows	banners_title	Chapter 2   Colosseum	4,8,248,16
+System/mapname03_00.iba	0	4,8,248,16	rows	banners_title	Chapter 3   Sorcerer on the Tower	4,8,248,16
+System/mapname04_00.iba	0	4,8,248,16	rows	banners_title	Chapter 4   Silver Stardust	4,8,248,16
+System/mapname05_00.iba	0	222,8,9,16	tile:213,8,9,16			222,8,9,16
+System/mapname05_00.iba	0	4,8,217,16	rows	banners_titleright	Chapter 5   Pipiru Piru Pipirupi~	4,8,217,16
+System/mapname06_00.iba	0	4,8,248,16	rows	banners_title	Chapter 6   Palmtop Tiger	4,8,248,16
+System/mapname07_00.iba	0	4,8,248,16	rows	banners_title	Chapter 7   Asura Machina	4,8,248,16
+System/mapname08_00.iba	0	4,8,248,16	rows	banners_title	Chapter 8   Dusk, Rainy Night, Dawn	4,8,248,16
+System/mapname09_00.iba	0	4,8,248,16	rows	banners_title	Chapter 9   18:47:32, Part One	4,8,248,16
+System/mapname10_00.iba	0	4,8,248,16	rows	banners_title	Chapter 10   Sorcerer on the Tower 2	4,8,248,16
+System/mapname11_00.iba	0	4,8,248,16	rows	banners_title	Chapter 11   Land of Adults	4,8,248,16
+System/mapname12_00.iba	0	4,8,248,16	rows	banners_title	Chapter 12   Yuji's Room, Once More	4,8,248,16
+System/mapname13_00.iba	0	4,8,248,16	rows	banners_title	Chapter 13   VS Kaori Kanzaki	4,8,248,16
+System/mapname14_00.iba	0	4,8,248,16	rows	banners_title	Chapter 14   Innocent Smile	4,8,248,16
+System/mapname15_00.iba	0	4,8,248,16	rows	banners_title	Chapter 15   Trigger Happy	4,8,248,16
+System/mapname16_00.iba	0	4,8,248,16	rows	banners_title	Chapter 16   What Moves the World	4,8,248,16
+System/mapname17_00a.iba	0	4,8,248,16	rows	banners_title	Chapter S   Spice and Wolf	4,8,248,16
+System/mapname17_00b.iba	0	4,8,248,16	rows	banners_title	Chapter S   Baccano!	4,8,248,16
+System/mapname17_00c.iba	0	4,8,248,16	rows	banners_title	Chapter S   Inukami!	4,8,248,16
+System|Rpg_Map_MapName/mapname00_01.iba	0	4,8,248,16	rows	banners_title	Dengeki Gakuen	4,8,248,16
+Rpg_Map_MapName/mapname01_01.iba	0	4,8,248,16	rows	banners_title	Sonohara Middle School	4,8,248,16
+Rpg_Map_MapName/mapname02_01.iba	0	4,8,248,16	rows	banners_title	Colosseum	4,8,248,16
+Rpg_Map_MapName/mapname03_01.iba	0	4,8,248,16	rows	banners_title	Academy City: District 7	4,8,248,16
+Rpg_Map_MapName/mapname04_01.iba	0	4,8,248,16	rows	banners_title	Hakujo High School	4,8,248,16
+Rpg_Map_MapName/mapname04_02.iba	0	4,8,248,16	rows	banners_title	Nogizaka Manor	4,8,248,16
+Rpg_Map_MapName/mapname05_01.iba	0	4,8,248,16	rows	banners_title	Saint Guernica Academy	4,8,248,16
+Rpg_Map_MapName/mapname05_02.iba	0	4,8,248,16	rows	banners_title	Lulunerg, the Sealed Cathedral	4,8,248,16
+Rpg_Map_MapName/mapname06_01.iba	0	4,8,248,16	rows	banners_title	Taiga's Room	4,8,248,16
+Rpg_Map_MapName/mapname07_01.iba	0	4,8,248,16	rows	banners_title	Meiou Manor	4,8,248,16
+Rpg_Map_MapName/mapname08_01.iba	0	4,8,248,16	rows	banners_title	Misaki City	4,8,248,16
+Rpg_Map_MapName/mapname11_01.iba	0	4,8,248,16	rows	banners_title	Land of Adults	4,8,248,16
+Rpg_Map_MapName/mapname12_01.iba	0	4,8,248,16	rows	banners_title	Misaki City: Sewers	4,8,248,16
+Rpg_Map_MapName/mapname13_01.iba	0	4,8,248,16	rows	banners_title	Academy City: District 6	4,8,248,16
+Rpg_Map_MapName/mapname14_01.iba	0	4,8,248,16	rows	banners_title	A Place of Memories	4,8,248,16
+Rpg_Map_MapName/mapname15_01.iba	0	4,8,248,16	rows	banners_title	Yoda Department Store	4,8,248,16
+Rpg_Map_MapName/mapname16_01.iba	0	4,8,248,16	rows	banners_title	Zetsumu's Castle	4,8,248,16
+Main_Menu/title_logo.iba	0	88,19,44,1	#080808			88,19,44,1
+Main_Menu/title_logo.iba	0	132,19,2,1	#292121			132,19,2,1
+Main_Menu/title_logo.iba	0	134,19,1,1	#636352			134,19,1,1
+Main_Menu/title_logo.iba	0	135,19,1,1	#847b63			135,19,1,1
+Main_Menu/title_logo.iba	0	136,19,2,1	#a59c84			136,19,2,1
+Main_Menu/title_logo.iba	0	138,19,3,1	#d6bd84			138,19,3,1
+Main_Menu/title_logo.iba	0	141,19,1,1	#a59c84			141,19,1,1
+Main_Menu/title_logo.iba	0	142,19,1,1	#847b63			142,19,1,1
+Main_Menu/title_logo.iba	0	143,19,1,1	#636352			143,19,1,1
+Main_Menu/title_logo.iba	0	144,19,1,1	#424239			144,19,1,1
+Main_Menu/title_logo.iba	0	145,19,1,1	#292121			145,19,1,1
+Main_Menu/title_logo.iba	0	146,19,26,1	#080808			146,19,26,1
+Main_Menu/title_logo.iba	0	88,20,41,1	#080808			88,20,41,1
+Main_Menu/title_logo.iba	0	129,20,2,1	#292121			129,20,2,1
+Main_Menu/title_logo.iba	0	131,20,1,1	#636352			131,20,1,1
+Main_Menu/title_logo.iba	0	132,20,1,1	#847b63			132,20,1,1
+Main_Menu/title_logo.iba	0	133,20,2,1	#a59c84			133,20,2,1
+Main_Menu/title_logo.iba	0	135,20,3,1	#d6bd84			135,20,3,1
+Main_Menu/title_logo.iba	0	138,20,1,1	#a59c84			138,20,1,1
+Main_Menu/title_logo.iba	0	139,20,1,1	#847b63			139,20,1,1
+Main_Menu/title_logo.iba	0	140,20,1,1	#636352			140,20,1,1
+Main_Menu/title_logo.iba	0	141,20,1,1	#424239			141,20,1,1
+Main_Menu/title_logo.iba	0	142,20,1,1	#292121			142,20,1,1
+Main_Menu/title_logo.iba	0	143,20,29,1	#080808			143,20,29,1
+Main_Menu/title_logo.iba	0	88,21,41,1	#636352			88,21,41,1
+Main_Menu/title_logo.iba	0	129,21,1,1	#847b63			129,21,1,1
+Main_Menu/title_logo.iba	0	130,21,2,1	#a59c84			130,21,2,1
+Main_Menu/title_logo.iba	0	132,21,3,1	#d6bd84			132,21,3,1
+Main_Menu/title_logo.iba	0	135,21,1,1	#a59c84			135,21,1,1
+Main_Menu/title_logo.iba	0	136,21,1,1	#847b63			136,21,1,1
+Main_Menu/title_logo.iba	0	137,21,35,1	#636352			137,21,35,1
+Main_Menu/title_logo.iba	0	88,22,84,1	#d6bd84			88,22,84,1
+Main_Menu/title_logo.iba	0	88,23,84,1	#d6bd84			88,23,84,1
+Main_Menu/title_logo.iba	0	88,24,33,1	#847b63			88,24,33,1
+Main_Menu/title_logo.iba	0	121,24,2,1	#a59c84			121,24,2,1
+Main_Menu/title_logo.iba	0	123,24,3,1	#d6bd84			123,24,3,1
+Main_Menu/title_logo.iba	0	126,24,1,1	#a59c84			126,24,1,1
+Main_Menu/title_logo.iba	0	127,24,45,1	#847b63			127,24,45,1
+Main_Menu/title_logo.iba	0	88,25,28,1	#292121			88,25,28,1
+Main_Menu/title_logo.iba	0	116,25,1,1	#636352			116,25,1,1
+Main_Menu/title_logo.iba	0	117,25,1,1	#847b63			117,25,1,1
+Main_Menu/title_logo.iba	0	118,25,2,1	#a59c84			118,25,2,1
+Main_Menu/title_logo.iba	0	120,25,3,1	#d6bd84			120,25,3,1
+Main_Menu/title_logo.iba	0	123,25,1,1	#a59c84			123,25,1,1
+Main_Menu/title_logo.iba	0	124,25,1,1	#847b63			124,25,1,1
+Main_Menu/title_logo.iba	0	125,25,1,1	#636352			125,25,1,1
+Main_Menu/title_logo.iba	0	126,25,1,1	#424239			126,25,1,1
+Main_Menu/title_logo.iba	0	127,25,45,1	#292121			127,25,45,1
+Main_Menu/title_logo.iba	0	88,26,23,1	#080808			88,26,23,1
+Main_Menu/title_logo.iba	0	111,26,2,1	#292121			111,26,2,1
+Main_Menu/title_logo.iba	0	113,26,1,1	#636352			113,26,1,1
+Main_Menu/title_logo.iba	0	114,26,1,1	#847b63			114,26,1,1
+Main_Menu/title_logo.iba	0	115,26,2,1	#a59c84			115,26,2,1
+Main_Menu/title_logo.iba	0	117,26,3,1	#d6bd84			117,26,3,1
+Main_Menu/title_logo.iba	0	120,26,1,1	#a59c84			120,26,1,1
+Main_Menu/title_logo.iba	0	121,26,1,1	#847b63			121,26,1,1
+Main_Menu/title_logo.iba	0	122,26,1,1	#636352			122,26,1,1
+Main_Menu/title_logo.iba	0	123,26,1,1	#424239			123,26,1,1
+Main_Menu/title_logo.iba	0	124,26,1,1	#292121			124,26,1,1
+Main_Menu/title_logo.iba	0	125,26,47,1	#080808			125,26,47,1
+Main_Menu/title_logo.iba	0	84,19,92,8	keep	banners_logo	DENGEKI GAKUEN RPG	84,18,92,10
+Main_Menu/title.iba	0	88,78,44,1	#000000			88,78,44,1
+Main_Menu/title.iba	0	132,78,1,1	#181810			132,78,1,1
+Main_Menu/title.iba	0	133,78,1,1	#313129			133,78,1,1
+Main_Menu/title.iba	0	134,78,1,1	#52524a			134,78,1,1
+Main_Menu/title.iba	0	135,78,1,1	#7b7363			135,78,1,1
+Main_Menu/title.iba	0	136,78,2,1	#bda573			136,78,2,1
+Main_Menu/title.iba	0	138,78,3,1	#dec694			138,78,3,1
+Main_Menu/title.iba	0	141,78,1,1	#bda573			141,78,1,1
+Main_Menu/title.iba	0	142,78,2,1	#7b7363			142,78,2,1
+Main_Menu/title.iba	0	144,78,1,1	#52524a			144,78,1,1
+Main_Menu/title.iba	0	145,78,1,1	#313129			145,78,1,1
+Main_Menu/title.iba	0	146,78,26,1	#000000			146,78,26,1
+Main_Menu/title.iba	0	88,79,42,1	#181810			88,79,42,1
+Main_Menu/title.iba	0	130,79,1,1	#313129			130,79,1,1
+Main_Menu/title.iba	0	131,79,1,1	#52524a			131,79,1,1
+Main_Menu/title.iba	0	132,79,1,1	#7b7363			132,79,1,1
+Main_Menu/title.iba	0	133,79,2,1	#bda573			133,79,2,1
+Main_Menu/title.iba	0	135,79,3,1	#dec694			135,79,3,1
+Main_Menu/title.iba	0	138,79,1,1	#bda573			138,79,1,1
+Main_Menu/title.iba	0	139,79,2,1	#7b7363			139,79,2,1
+Main_Menu/title.iba	0	141,79,1,1	#52524a			141,79,1,1
+Main_Menu/title.iba	0	142,79,1,1	#313129			142,79,1,1
+Main_Menu/title.iba	0	143,79,29,1	#181810			143,79,29,1
+Main_Menu/title.iba	0	88,80,41,1	#52524a			88,80,41,1
+Main_Menu/title.iba	0	129,80,1,1	#7b7363			129,80,1,1
+Main_Menu/title.iba	0	130,80,2,1	#bda573			130,80,2,1
+Main_Menu/title.iba	0	132,80,3,1	#dec694			132,80,3,1
+Main_Menu/title.iba	0	135,80,1,1	#bda573			135,80,1,1
+Main_Menu/title.iba	0	136,80,2,1	#7b7363			136,80,2,1
+Main_Menu/title.iba	0	138,80,34,1	#52524a			138,80,34,1
+Main_Menu/title.iba	0	88,81,41,1	#bda573			88,81,41,1
+Main_Menu/title.iba	0	129,81,3,1	#dec694			129,81,3,1
+Main_Menu/title.iba	0	132,81,40,1	#bda573			132,81,40,1
+Main_Menu/title.iba	0	88,82,84,1	#dec694			88,82,84,1
+Main_Menu/title.iba	0	88,83,33,1	#7b7363			88,83,33,1
+Main_Menu/title.iba	0	121,83,2,1	#bda573			121,83,2,1
+Main_Menu/title.iba	0	123,83,3,1	#dec694			123,83,3,1
+Main_Menu/title.iba	0	126,83,1,1	#bda573			126,83,1,1
+Main_Menu/title.iba	0	127,83,45,1	#7b7363			127,83,45,1
+Main_Menu/title.iba	0	88,84,28,1	#313129			88,84,28,1
+Main_Menu/title.iba	0	116,84,1,1	#52524a			116,84,1,1
+Main_Menu/title.iba	0	117,84,1,1	#7b7363			117,84,1,1
+Main_Menu/title.iba	0	118,84,2,1	#bda573			118,84,2,1
+Main_Menu/title.iba	0	120,84,3,1	#dec694			120,84,3,1
+Main_Menu/title.iba	0	123,84,1,1	#bda573			123,84,1,1
+Main_Menu/title.iba	0	124,84,2,1	#7b7363			124,84,2,1
+Main_Menu/title.iba	0	126,84,1,1	#52524a			126,84,1,1
+Main_Menu/title.iba	0	127,84,45,1	#313129			127,84,45,1
+Main_Menu/title.iba	0	88,85,24,1	#181810			88,85,24,1
+Main_Menu/title.iba	0	112,85,1,1	#313129			112,85,1,1
+Main_Menu/title.iba	0	113,85,1,1	#52524a			113,85,1,1
+Main_Menu/title.iba	0	114,85,1,1	#7b7363			114,85,1,1
+Main_Menu/title.iba	0	115,85,2,1	#bda573			115,85,2,1
+Main_Menu/title.iba	0	117,85,3,1	#dec694			117,85,3,1
+Main_Menu/title.iba	0	120,85,1,1	#bda573			120,85,1,1
+Main_Menu/title.iba	0	121,85,2,1	#7b7363			121,85,2,1
+Main_Menu/title.iba	0	123,85,1,1	#52524a			123,85,1,1
+Main_Menu/title.iba	0	124,85,1,1	#313129			124,85,1,1
+Main_Menu/title.iba	0	125,85,47,1	#181810			125,85,47,1
+Main_Menu/title.iba	0	84,78,92,8	keep	banners_logo	DENGEKI GAKUEN RPG	84,77,92,10
+Main_Menu/title_bg.iba	0	68,98,122,13	ink:#000000:2:120	banners_black	DENGEKI GAKUEN RPG	65,98,128,13
+Main_Menu/title_bg.iba	0	70,150,5,1	#ffffff			70,150,5,1
+Main_Menu/title_bg.iba	0	82,150,8,1	#ffffff			82,150,8,1
+Main_Menu/title_bg.iba	0	93,150,8,1	#ffffff			93,150,8,1
+Main_Menu/title_bg.iba	0	106,150,19,1	#ffffff			106,150,19,1
+Main_Menu/title_bg.iba	0	126,150,27,1	#ffffff			126,150,27,1
+Main_Menu/title_bg.iba	0	160,150,1,1	#ffffff			160,150,1,1
+Main_Menu/title_bg.iba	0	162,150,9,1	#ffffff			162,150,9,1
+Main_Menu/title_bg.iba	0	175,150,6,1	#ffffff			175,150,6,1
+Main_Menu/title_bg.iba	0	70,151,20,1	#ffffff			70,151,20,1
+Main_Menu/title_bg.iba	0	92,151,9,1	#ffffff			92,151,9,1
+Main_Menu/title_bg.iba	0	107,151,47,1	#ffffff			107,151,47,1
+Main_Menu/title_bg.iba	0	158,151,1,1	#ffffff			158,151,1,1
+Main_Menu/title_bg.iba	0	161,151,9,1	#ffffff			161,151,9,1
+Main_Menu/title_bg.iba	0	175,151,8,1	#ffffff			175,151,8,1
+Main_Menu/title_bg.iba	0	70,152,10,1	#ffffff			70,152,10,1
+Main_Menu/title_bg.iba	0	81,152,9,1	#ffffff			81,152,9,1
+Main_Menu/title_bg.iba	0	92,152,10,1	#ffffff			92,152,10,1
+Main_Menu/title_bg.iba	0	107,152,11,1	#ffffff			107,152,11,1
+Main_Menu/title_bg.iba	0	119,152,13,1	#ffffff			119,152,13,1
+Main_Menu/title_bg.iba	0	133,152,11,1	#ffffff			133,152,11,1
+Main_Menu/title_bg.iba	0	146,152,9,1	#ffffff			146,152,9,1
+Main_Menu/title_bg.iba	0	158,152,16,1	#ffffff			158,152,16,1
+Main_Menu/title_bg.iba	0	175,152,8,1	#ffffff			175,152,8,1
+Main_Menu/title_bg.iba	0	70,153,4,1	#ffffff			70,153,4,1
+Main_Menu/title_bg.iba	0	76,153,3,1	#ffffff			76,153,3,1
+Main_Menu/title_bg.iba	0	80,153,4,1	#ffffff			80,153,4,1
+Main_Menu/title_bg.iba	0	87,153,3,1	#ffffff			87,153,3,1
+Main_Menu/title_bg.iba	0	97,153,4,1	#ffffff			97,153,4,1
+Main_Menu/title_bg.iba	0	106,153,12,1	#ffffff			106,153,12,1
+Main_Menu/title_bg.iba	0	124,153,4,1	#ffffff			124,153,4,1
+Main_Menu/title_bg.iba	0	134,153,3,1	#ffffff			134,153,3,1
+Main_Menu/title_bg.iba	0	141,153,3,1	#ffffff			141,153,3,1
+Main_Menu/title_bg.iba	0	147,153,27,1	#ffffff			147,153,27,1
+Main_Menu/title_bg.iba	0	179,153,3,1	#ffffff			179,153,3,1
+Main_Menu/title_bg.iba	0	70,154,2,1	#ffffff			70,154,2,1
+Main_Menu/title_bg.iba	0	76,154,3,1	#ffffff			76,154,3,1
+Main_Menu/title_bg.iba	0	80,154,4,1	#ffffff			80,154,4,1
+Main_Menu/title_bg.iba	0	87,154,3,1	#ffffff			87,154,3,1
+Main_Menu/title_bg.iba	0	96,154,6,1	#ffffff			96,154,6,1
+Main_Menu/title_bg.iba	0	106,154,3,1	#ffffff			106,154,3,1
+Main_Menu/title_bg.iba	0	110,154,6,1	#ffffff			110,154,6,1
+Main_Menu/title_bg.iba	0	124,154,4,1	#ffffff			124,154,4,1
+Main_Menu/title_bg.iba	0	134,154,3,1	#ffffff			134,154,3,1
+Main_Menu/title_bg.iba	0	141,154,23,1	#ffffff			141,154,23,1
+Main_Menu/title_bg.iba	0	168,154,2,1	#ffffff			168,154,2,1
+Main_Menu/title_bg.iba	0	178,154,4,1	#ffffff			178,154,4,1
+Main_Menu/title_bg.iba	0	70,155,1,1	#ffffff			70,155,1,1
+Main_Menu/title_bg.iba	0	74,155,4,1	#ffffff			74,155,4,1
+Main_Menu/title_bg.iba	0	80,155,4,1	#ffffff			80,155,4,1
+Main_Menu/title_bg.iba	0	87,155,3,1	#ffffff			87,155,3,1
+Main_Menu/title_bg.iba	0	94,155,9,1	#ffffff			94,155,9,1
+Main_Menu/title_bg.iba	0	107,155,5,1	#ffffff			107,155,5,1
+Main_Menu/title_bg.iba	0	113,155,3,1	#ffffff			113,155,3,1
+Main_Menu/title_bg.iba	0	122,155,5,1	#ffffff			122,155,5,1
+Main_Menu/title_bg.iba	0	134,155,3,1	#ffffff			134,155,3,1
+Main_Menu/title_bg.iba	0	140,155,15,1	#ffffff			140,155,15,1
+Main_Menu/title_bg.iba	0	159,155,6,1	#ffffff			159,155,6,1
+Main_Menu/title_bg.iba	0	167,155,8,1	#ffffff			167,155,8,1
+Main_Menu/title_bg.iba	0	176,155,7,1	#ffffff			176,155,7,1
+Main_Menu/title_bg.iba	0	70,156,20,1	#ffffff			70,156,20,1
+Main_Menu/title_bg.iba	0	92,156,11,1	#ffffff			92,156,11,1
+Main_Menu/title_bg.iba	0	107,156,19,1	#ffffff			107,156,19,1
+Main_Menu/title_bg.iba	0	135,156,17,1	#ffffff			135,156,17,1
+Main_Menu/title_bg.iba	0	161,156,1,1	#ffffff			161,156,1,1
+Main_Menu/title_bg.iba	0	163,156,18,1	#ffffff			163,156,18,1
+Main_Menu/title_bg.iba	0	182,156,2,1	#ffffff			182,156,2,1
+Main_Menu/title_bg.iba	0	70,157,10,1	#ffffff			70,157,10,1
+Main_Menu/title_bg.iba	0	81,157,9,1	#ffffff			81,157,9,1
+Main_Menu/title_bg.iba	0	92,157,4,1	#ffffff			92,157,4,1
+Main_Menu/title_bg.iba	0	98,157,4,1	#ffffff			98,157,4,1
+Main_Menu/title_bg.iba	0	107,157,3,1	#ffffff			107,157,3,1
+Main_Menu/title_bg.iba	0	111,157,14,1	#ffffff			111,157,14,1
+Main_Menu/title_bg.iba	0	136,157,7,1	#ffffff			136,157,7,1
+Main_Menu/title_bg.iba	0	146,157,6,1	#ffffff			146,157,6,1
+Main_Menu/title_bg.iba	0	163,157,7,1	#ffffff			163,157,7,1
+Main_Menu/title_bg.iba	0	172,157,1,1	#ffffff			172,157,1,1
+Main_Menu/title_bg.iba	0	174,157,5,1	#ffffff			174,157,5,1
+Main_Menu/title_bg.iba	0	181,159,4,1	#ffffff			181,159,4,1
+Main_Menu/title_bg.iba	0	46,167,162,12	ink:#ffffff+#000000+#909090:1:70	banners_copy	(c)2009 Dengeki Gakuen RPG Project	26,167,204,12
+Main_Menu/title.iba	0	0,166,256,22	#000000	banners_copyplain	(c)2009 Dengeki Gakuen RPG Project\nASCII MEDIA WORKS Inc.	0,166,256,22
+System/no_gamen.iba	0	74,100,110,10	ink:#403820:2:75	banners_sepia	DENGEKI GAKUEN RPG	65,98,128,13
+System/stafroll_logo.iba	0	74,93,110,11	ink:#000000:2:130	banners_black	DENGEKI GAKUEN RPG	65,92,128,13
+Main_Menu/yokoku.iba	0	62,76,130,31	ink:#ffffff+#a56342+#efad29:2:100	banners_yokoku	Now in Production	48,79,160,26
+Main_Menu/taikenban.iba	0	4,4,48,16	flat	banners_trial	TRIAL	4,4,48,16

@@ -1,0 +1,255 @@
+# picture	frames	rect	erase	style	text	box
+Main_Gakuen_Sub/mn28_08_1.iba	0	34,9,150,13	flat	guide2_head	8. Chain Burst	38,8,160,15
+Main_Gakuen_Sub/mn28_08_1.iba	0	186,106,40,12	flat	guide2_captionl	to switch	188,105,44,13
+Main_Gakuen_Sub/mn28_08_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_08_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	After 3 normal attacks in a row,\nuse a Special Move and switch, and\nyour ally uses theirs too.	28,132,216,43
+Main_Gakuen_Sub/mn28_08_2.iba	0	34,9,150,13	flat	guide2_head	8. Chain Burst	38,8,160,15
+Main_Gakuen_Sub/mn28_08_2.iba	0	22,106,90,12	flat	guide2_caption	Chained Special Moves!	16,105,108,13
+Main_Gakuen_Sub/mn28_08_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_08_2.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	This is called a Chain Burst.\nA Chain Burst is a combo that links\nSpecial Moves with your allies.	28,132,216,43
+Main_Gakuen_Sub/mn28_08_3.iba	0	34,9,150,13	flat	guide2_head	8. Chain Burst	38,8,160,15
+Main_Gakuen_Sub/mn28_08_3.iba	0	64,106,92,12	flat	guide2_caption	A cut-in at the end	62,105,96,13
+Main_Gakuen_Sub/mn28_08_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_08_3.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Each does 2 to 3 attacks, and the\nlater one comes in the order,\nthe higher the attack power.	28,132,216,43
+Main_Gakuen_Sub/mn28_08_4.iba	0	34,9,150,13	flat	guide2_head	8. Chain Burst	38,8,160,15
+Main_Gakuen_Sub/mn28_08_4.iba	0	122,26,90,12	flat	guide2_caption	Touch a Summon card	128,25,110,13
+Main_Gakuen_Sub/mn28_08_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_08_4.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	If you use a Summon card after 2\nFighters, a Helper can also join\nthe Chain Burst.	28,132,216,43
+Main_Gakuen_Sub/mn28_09_1.iba	0	34,9,150,13	flat	guide2_head	9. Dengeki Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_09_1.iba	0	41,94,13,11	#423108	guide2_icon	F	41,94,13,11
+Main_Gakuen_Sub/mn28_09_1.iba	0	108,105,13,11	#423108	guide2_icon	M	108,105,13,11
+Main_Gakuen_Sub/mn28_09_1.iba	0	174,94,13,11	#423108	guide2_icon	L	174,94,13,11
+Main_Gakuen_Sub/mn28_09_1.iba	0	189,94,13,11	#423108	guide2_icon	L	189,94,13,11
+Main_Gakuen_Sub/mn28_09_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_09_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Dengeki Cards are cards that hold\nthe power of each world.	28,132,216,28
+Main_Gakuen_Sub/mn28_09_2.iba	0	34,9,150,13	flat	guide2_head	9. Dengeki Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_09_2.iba	0	50,112,22,11	flat	guide2_caption	Core	42,111,40,13
+Main_Gakuen_Sub/mn28_09_2.iba	0	108,112,40,11	flat	guide2_caption	Unit	108,111,40,13
+Main_Gakuen_Sub/mn28_09_2.iba	0	171,112,52,11	flat	guide2_caption	Ability	171,111,52,13
+Main_Gakuen_Sub/mn28_09_2.iba	0	41,93,13,11	#423108	guide2_icon	F	41,93,13,11
+Main_Gakuen_Sub/mn28_09_2.iba	0	108,93,13,11	#423108	guide2_icon	M	108,93,13,11
+Main_Gakuen_Sub/mn28_09_2.iba	0	174,93,13,11	#423108	guide2_icon	L	174,93,13,11
+Main_Gakuen_Sub/mn28_09_2.iba	0	189,93,13,11	#423108	guide2_icon	L	189,93,13,11
+Main_Gakuen_Sub/mn28_09_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_09_2.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Dengeki Cards fall broadly into\nthree types: Core, Unit, and\nAbility Cards.	28,132,216,43
+Main_Gakuen_Sub/mn28_10_1.iba	0	34,9,150,13	flat	guide2_head	10. Core Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_10_1.iba	0	111,36,34,8	rows	guide2_mini	Core Card	108,35,40,10
+Main_Gakuen_Sub/mn28_10_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_10_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Core Cards are cards that strongly\nhold the power of each world.	28,132,216,28
+Main_Gakuen_Sub/mn28_10_2.iba	0	34,9,150,13	flat	guide2_head	10. Core Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_10_2.iba	0	111,36,34,8	rows	guide2_mini	Core Card	108,35,40,10
+Main_Gakuen_Sub/mn28_10_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_10_2.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Using a Core Card as the base, you\ncan create Ability Cards with all\nsorts of powers.	28,132,216,43
+Main_Gakuen_Sub/mn28_11_1.iba	0	34,9,150,13	flat	guide2_head	11. Unit Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_11_1.iba	0	111,36,34,8	rows	guide2_mini	Unit Card	108,35,40,10
+Main_Gakuen_Sub/mn28_11_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_11_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Unit Cards are cards that faintly\nhold the power of each world.	28,132,216,28
+Main_Gakuen_Sub/mn28_11_2.iba	0	34,9,150,13	flat	guide2_head	11. Unit Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_11_2.iba	0	111,36,34,8	rows	guide2_mini	Unit Card	108,35,40,10
+Main_Gakuen_Sub/mn28_11_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_11_2.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	They add power to Core Cards and\nAbility Cards, and are needed for\ncreating and growing cards.	28,132,216,43
+Main_Gakuen_Sub/mn28_12_1.iba	0	34,9,150,13	flat	guide2_head	12. Ability Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_12_1.iba	0	81,35,43,9	rows	guide2_mini	Ability Card	81,35,43,9
+Main_Gakuen_Sub/mn28_12_1.iba	0	153,35,21,7	rows	guide2_mini	Recipe	152,34,24,9
+Main_Gakuen_Sub/mn28_12_1.iba	0	134,55,20,9	rows	guide2_mini	Grow	133,56,22,9
+Main_Gakuen_Sub/mn28_12_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_12_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Ability Cards are cards created so\nyou can use the power of other\nworlds in battle.	28,132,216,43
+Main_Gakuen_Sub/mn28_12_2.iba	0	34,9,150,13	flat	guide2_head	12. Ability Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_12_2.iba	0	169,41,19,12	ink:#736b5a:2:60	guide2_label	Summon	171,34,40,11
+Main_Gakuen_Sub/mn28_12_2.iba	0	219,58,21,12	ink:#736b5a:2:60	guide2_label	Attack	218,59,26,11
+Main_Gakuen_Sub/mn28_12_2.iba	0	170,76,20,12	ink:#736b5a:2:60	guide2_label	Support	170,77,32,11
+Main_Gakuen_Sub/mn28_12_2.iba	0	220,93,21,13	ink:#736b5a:2:60	guide2_label	Healing	218,95,27,11
+Main_Gakuen_Sub/mn28_12_2.iba	0	169,111,21,12	ink:#736b5a:2:60	guide2_label	Equipment	169,112,40,11
+Main_Gakuen_Sub/mn28_12_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_12_2.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	There are 5 types of cards: Summon,\nAttack, Support, Healing, and\nEquipment.	28,132,216,43
+Main_Gakuen_Sub/mn28_12_3.iba	0	34,9,150,13	flat	guide2_head	12. Ability Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_12_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_12_3.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Set them in the decks of Index and\nthe others to activate their\neffects during battle.	28,132,216,43
+Main_Gakuen_Sub/mn28_12_4.iba	0	34,9,150,13	flat	guide2_head	12. Ability Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_12_4.iba	0	46,114,54,11	flat	guide2_caption	Battle: Top Screen	26,113,92,13
+Main_Gakuen_Sub/mn28_12_4.iba	0	163,114,54,11	flat	guide2_caption	Battle: Bottom Screen	136,113,102,13
+Main_Gakuen_Sub/mn28_12_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_12_4.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Use them by touching the deck shown\non the lower screen during battle.	28,132,216,28
+Main_Gakuen_Sub/mn28_12_5.iba	0	34,9,150,13	flat	guide2_head	12. Ability Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_12_5.iba	0	131,113,110,12	flat	guide2_caption	Attack UP equip card	126,113,116,13
+Main_Gakuen_Sub/mn28_12_5.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_12_5.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Unlike other cards, equipment cards\nactivate on their own when shown on\nthe lower screen.	28,132,216,43
+Main_Gakuen_Sub/mn28_13_1.iba	0	34,9,150,13	flat	guide2_head	13. Creating Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_13_1.iba	0	28,33,26,7	rows	guide2_mini	Menu	26,32,30,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	38,48,28,8	rows	guide2_mini	Items	35,47,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	38,58,28,8	rows	guide2_mini	Party	35,57,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	38,69,28,8	rows	guide2_mini	Special Moves	35,68,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	38,79,28,8	rows	guide2_mini	Status	35,78,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	79,48,34,8	rows	guide2_mini	Cards	79,47,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	82,58,28,8	rows	guide2_mini	Save	79,57,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	82,69,28,8	rows	guide2_mini	Load	79,68,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	82,79,28,8	rows	guide2_mini	Settings	79,78,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	82,89,28,8	rows	guide2_mini	Quit Game	79,88,34,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	137,32,32,8	rows	guide2_mini	Dengeki Cards	135,31,39,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	139,48,17,7	rows	guide2_minigold	List	137,46,21,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	162,48,17,7	rows	guide2_minigold	Create	160,46,21,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	186,48,16,7	rows	guide2_minigold	Grow	184,46,20,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	208,48,17,7	rows	guide2_minigold	Deck	206,46,21,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	165,58,20,6	rows	guide2_minidark	Card Name	157,55,36,10
+Main_Gakuen_Sub/mn28_13_1.iba	0	214,35,17,7	rows	guide2_mini	Select	213,34,19,9
+Main_Gakuen_Sub/mn28_13_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_13_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	To create a card, choose Cards in\nthe Menu and move the cursor to\nCreate.	28,132,216,43
+Main_Gakuen_Sub/mn28_13_2.iba	0	34,9,150,13	flat	guide2_head	13. Creating Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_13_2.iba	0	52,112,34,13	flat	guide2_caption	Top Screen	40,112,58,14
+Main_Gakuen_Sub/mn28_13_2.iba	0	164,112,34,13	flat	guide2_caption	Bottom Screen	146,112,72,14
+Main_Gakuen_Sub/mn28_13_2.iba	0	24,32,32,8	rows	guide2_mini	Dengeki Cards	22,31,39,10
+Main_Gakuen_Sub/mn28_13_2.iba	0	26,48,17,7	rows	guide2_minigold	List	24,46,21,10
+Main_Gakuen_Sub/mn28_13_2.iba	0	49,48,17,7	rows	guide2_minigold	Create	47,46,21,10
+Main_Gakuen_Sub/mn28_13_2.iba	0	73,48,16,7	rows	guide2_minigold	Grow	71,46,20,10
+Main_Gakuen_Sub/mn28_13_2.iba	0	95,48,17,7	rows	guide2_minigold	Deck	93,46,21,10
+Main_Gakuen_Sub/mn28_13_2.iba	0	52,58,20,6	rows	guide2_minidark	Card Name	44,55,36,10
+Main_Gakuen_Sub/mn28_13_2.iba	0	101,35,17,7	rows	guide2_mini	Select	100,34,19,9
+Main_Gakuen_Sub/mn28_13_2.iba	0	138,30,21,9	rows	guide2_mini	Create	135,30,27,9
+Main_Gakuen_Sub/mn28_13_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_13_2.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	First, select the Core Card that\nwill be the base.	28,132,216,28
+Main_Gakuen_Sub/mn28_13_3.iba	0	34,9,150,13	flat	guide2_head	13. Creating Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_13_3.iba	0	52,112,34,13	flat	guide2_caption	Top Screen	40,112,58,14
+Main_Gakuen_Sub/mn28_13_3.iba	0	164,112,34,13	flat	guide2_caption	Bottom Screen	146,112,72,14
+Main_Gakuen_Sub/mn28_13_3.iba	0	24,32,32,8	rows	guide2_mini	Dengeki Cards	22,31,39,10
+Main_Gakuen_Sub/mn28_13_3.iba	0	26,48,17,7	rows	guide2_minigold	List	24,46,21,10
+Main_Gakuen_Sub/mn28_13_3.iba	0	49,48,17,7	rows	guide2_minigold	Create	47,46,21,10
+Main_Gakuen_Sub/mn28_13_3.iba	0	73,48,16,7	rows	guide2_minigold	Grow	71,46,20,10
+Main_Gakuen_Sub/mn28_13_3.iba	0	95,48,17,7	rows	guide2_minigold	Deck	93,46,21,10
+Main_Gakuen_Sub/mn28_13_3.iba	0	52,58,20,6	rows	guide2_minidark	Card Name	44,55,36,10
+Main_Gakuen_Sub/mn28_13_3.iba	0	101,35,17,7	rows	guide2_mini	Select	100,34,19,9
+Main_Gakuen_Sub/mn28_13_3.iba	0	138,30,21,9	rows	guide2_mini	Create	135,30,27,9
+Main_Gakuen_Sub/mn28_13_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_13_3.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	After choosing a Core Card, select\nthe Unit Card whose power you want\nto add to it.	28,132,216,43
+Main_Gakuen_Sub/mn28_13_4.iba	0	34,9,150,13	flat	guide2_head	13. Creating Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_13_4.iba	0	187,40,39,8	rows	guide2_mini	Ability Card	186,39,40,10
+Main_Gakuen_Sub/mn28_13_4.iba	0	187,57,20,8	rows	guide2_mini	Grow	185,56,24,10
+Main_Gakuen_Sub/mn28_13_4.iba	0	28,30,19,9	rows	guide2_mini	Create	24,30,27,9
+Main_Gakuen_Sub/mn28_13_4.iba	0	141,30,19,9	rows	guide2_mini	Create	137,30,27,9
+Main_Gakuen_Sub/mn28_13_4.iba	0	33,65,38,8	rows	guide2_dialog	Fuse these cards?	34,64,70,10
+Main_Gakuen_Sub/mn28_13_4.iba	0	45,79,22,6	rows	guide2_mini	Yes	49,79,16,8
+Main_Gakuen_Sub/mn28_13_4.iba	0	80,79,24,6	rows	guide2_mini	No	82,79,18,8
+Main_Gakuen_Sub/mn28_13_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_13_4.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Choose 2 cards and fuse them to\ncreate an Ability Card.	28,132,216,28
+Main_Gakuen_Sub/mn28_14_1.iba	0	34,9,150,13	flat	guide2_head	14. Growing Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_14_1.iba	0	28,33,26,7	rows	guide2_mini	Menu	26,32,30,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	38,48,28,8	rows	guide2_mini	Items	35,47,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	38,58,28,8	rows	guide2_mini	Party	35,57,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	38,69,28,8	rows	guide2_mini	Special Moves	35,68,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	38,79,28,8	rows	guide2_mini	Status	35,78,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	79,48,34,8	rows	guide2_mini	Cards	79,47,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	82,58,28,8	rows	guide2_mini	Save	79,57,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	82,69,28,8	rows	guide2_mini	Load	79,68,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	82,79,28,8	rows	guide2_mini	Settings	79,78,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	82,89,28,8	rows	guide2_mini	Quit Game	79,88,34,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	137,32,32,8	rows	guide2_mini	Dengeki Cards	135,31,39,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	139,48,17,7	rows	guide2_minigold	List	137,46,21,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	162,48,17,7	rows	guide2_minigold	Create	160,46,21,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	186,48,16,7	rows	guide2_minigold	Grow	184,46,20,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	208,48,17,7	rows	guide2_minigold	Deck	206,46,21,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	159,58,20,6	rows	guide2_minidark	Card Name	151,55,36,10
+Main_Gakuen_Sub/mn28_14_1.iba	0	214,35,17,7	rows	guide2_mini	Select	213,34,19,9
+Main_Gakuen_Sub/mn28_14_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_14_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	To grow a card, choose Cards in the\nMenu and move the cursor to Grow.	28,132,216,28
+Main_Gakuen_Sub/mn28_14_2.iba	0	34,9,150,13	flat	guide2_head	14. Growing Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_14_2.iba	0	52,112,34,13	flat	guide2_caption	Top Screen	40,112,58,14
+Main_Gakuen_Sub/mn28_14_2.iba	0	164,112,34,13	flat	guide2_caption	Bottom Screen	146,112,72,14
+Main_Gakuen_Sub/mn28_14_2.iba	0	24,32,32,8	rows	guide2_mini	Dengeki Cards	22,31,39,10
+Main_Gakuen_Sub/mn28_14_2.iba	0	26,48,17,7	rows	guide2_minigold	List	24,46,21,10
+Main_Gakuen_Sub/mn28_14_2.iba	0	49,48,17,7	rows	guide2_minigold	Create	47,46,21,10
+Main_Gakuen_Sub/mn28_14_2.iba	0	73,48,16,7	rows	guide2_minigold	Grow	71,46,20,10
+Main_Gakuen_Sub/mn28_14_2.iba	0	95,48,17,7	rows	guide2_minigold	Deck	93,46,21,10
+Main_Gakuen_Sub/mn28_14_2.iba	0	46,58,20,6	rows	guide2_minidark	Card Name	38,55,36,10
+Main_Gakuen_Sub/mn28_14_2.iba	0	101,35,17,7	rows	guide2_mini	Select	100,34,19,9
+Main_Gakuen_Sub/mn28_14_2.iba	0	144,37,37,7	rows	guide2_mini	Ability Card	142,36,42,9
+Main_Gakuen_Sub/mn28_14_2.iba	0	207,36,17,7	rows	guide2_mini	Recipe	205,35,22,9
+Main_Gakuen_Sub/mn28_14_2.iba	0	188,55,17,7	rows	guide2_mini	Grow	186,54,22,9
+Main_Gakuen_Sub/mn28_14_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_14_2.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	First, select the Ability Card that\nwill be the base.	28,132,216,28
+Main_Gakuen_Sub/mn28_14_3.iba	0	34,9,150,13	flat	guide2_head	14. Growing Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_14_3.iba	0	52,112,34,13	flat	guide2_caption	Top Screen	40,112,58,14
+Main_Gakuen_Sub/mn28_14_3.iba	0	164,112,34,13	flat	guide2_caption	Bottom Screen	146,112,72,14
+Main_Gakuen_Sub/mn28_14_3.iba	0	24,32,32,8	rows	guide2_mini	Dengeki Cards	22,31,39,10
+Main_Gakuen_Sub/mn28_14_3.iba	0	26,48,17,7	rows	guide2_minigold	List	24,46,21,10
+Main_Gakuen_Sub/mn28_14_3.iba	0	49,48,17,7	rows	guide2_minigold	Create	47,46,21,10
+Main_Gakuen_Sub/mn28_14_3.iba	0	73,48,16,7	rows	guide2_minigold	Grow	71,46,20,10
+Main_Gakuen_Sub/mn28_14_3.iba	0	95,48,17,7	rows	guide2_minigold	Deck	93,46,21,10
+Main_Gakuen_Sub/mn28_14_3.iba	0	52,58,20,6	rows	guide2_minidark	Card Name	44,55,36,10
+Main_Gakuen_Sub/mn28_14_3.iba	0	101,35,17,7	rows	guide2_mini	Select	100,34,19,9
+Main_Gakuen_Sub/mn28_14_3.iba	0	164,36,36,9	rows	guide2_mini	Unit Card	164,36,38,9
+Main_Gakuen_Sub/mn28_14_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_14_3.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	After choosing an Ability Card,\nselect the Unit Card whose power\nyou want to add to it.	28,132,216,43
+Main_Gakuen_Sub/mn28_14_4.iba	0	34,9,150,13	flat	guide2_head	14. Growing Cards	38,8,160,15
+Main_Gakuen_Sub/mn28_14_4.iba	0	187,40,39,8	rows	guide2_mini	Ability Card	186,39,40,10
+Main_Gakuen_Sub/mn28_14_4.iba	0	187,57,20,8	rows	guide2_mini	Grow	185,56,24,10
+Main_Gakuen_Sub/mn28_14_4.iba	0	28,30,19,9	rows	guide2_mini	Grow	24,30,27,9
+Main_Gakuen_Sub/mn28_14_4.iba	0	141,30,19,9	rows	guide2_mini	Grow	137,30,27,9
+Main_Gakuen_Sub/mn28_14_4.iba	0	33,63,50,9	rows	guide2_dialog	Grow this card?	34,63,70,10
+Main_Gakuen_Sub/mn28_14_4.iba	0	45,74,22,6	rows	guide2_mini	Yes	49,74,16,8
+Main_Gakuen_Sub/mn28_14_4.iba	0	79,74,24,6	rows	guide2_mini	No	81,74,18,8
+Main_Gakuen_Sub/mn28_14_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_14_4.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Choose 2 cards and fuse them, and\nthe grown Ability Card will be\nshown.	28,132,216,43
+Main_Gakuen_Sub/mn28_15_1.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
+Main_Gakuen_Sub/mn28_15_1.iba	0	52,113,74,12	flat	guide2_caption	Status Screen	46,112,82,14
+Main_Gakuen_Sub/mn28_15_1.iba	0	138,113,54,12	flat	guide2_caption	Card Screen	134,112,62,14
+Main_Gakuen_Sub/mn28_15_1.iba	0	102,37,15,13	#423108	guide2_icon	F	102,37,15,13
+Main_Gakuen_Sub/mn28_15_1.iba	0	209,51,15,13	#423108	guide2_icon	L	209,51,15,13
+Main_Gakuen_Sub/mn28_15_1.iba	0	209,67,15,13	#423108	guide2_icon	M	209,67,15,13
+Main_Gakuen_Sub/mn28_15_1.iba	0	209,83,15,13	#423108	guide2_icon	N	209,83,15,13
+Main_Gakuen_Sub/mn28_15_1.iba	0	55,37,26,13	flat	guide2_attr	Attribute	50,37,36,13
+Main_Gakuen_Sub/mn28_15_1.iba	0	205,34,23,11	flat	guide2_attr	Attribute	202,34,31,11
+Main_Gakuen_Sub/mn28_15_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_15_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	There are 4 attributes in all.\nEvery character and Dengeki Card\nhas one.	28,132,216,43
+Main_Gakuen_Sub/mn28_15_2.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
+Main_Gakuen_Sub/mn28_15_2.iba	0	102,50,11,10	flat	guide2_labelr	Strong	84,49,28,11
+Main_Gakuen_Sub/mn28_15_2.iba	0	144,50,11,10	flat	guide2_label	Weak	146,49,26,11
+Main_Gakuen_Sub/mn28_15_2.iba	0	89,70,11,10	flat	guide2_labelr	Weak	71,69,28,11
+Main_Gakuen_Sub/mn28_15_2.iba	0	155,70,11,10	flat	guide2_label	Strong	157,69,28,11
+Main_Gakuen_Sub/mn28_15_2.iba	0	111,102,11,10	flat	guide2_labelr	Strong	103,103,28,11
+Main_Gakuen_Sub/mn28_15_2.iba	0	134,102,11,10	flat	guide2_label	Weak	137,103,24,11
+Main_Gakuen_Sub/mn28_15_2.iba	0	121,41,15,13	#423108	guide2_icon	F	121,41,15,13
+Main_Gakuen_Sub/mn28_15_2.iba	0	191,41,15,13	#423108	guide2_icon	N	191,41,15,13
+Main_Gakuen_Sub/mn28_15_2.iba	0	88,90,15,13	#423108	guide2_icon	L	88,90,15,13
+Main_Gakuen_Sub/mn28_15_2.iba	0	153,90,15,13	#423108	guide2_icon	M	153,90,15,13
+Main_Gakuen_Sub/mn28_15_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_15_2.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Their strengths work like this:\nFight > Love > Mind > Fight.\nNeutral stands outside of this.	28,132,216,43
+Main_Gakuen_Sub/mn28_15_3.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
+Main_Gakuen_Sub/mn28_15_3.iba	0	19,28,148,12	flat	guide2_captionl	If the player's attribute is Fight...	20,27,200,13
+Main_Gakuen_Sub/mn28_15_3.iba	0	38,113,74,12	flat	guide2_caption	Love-attribute foe	30,112,88,14
+Main_Gakuen_Sub/mn28_15_3.iba	0	149,113,74,12	flat	guide2_caption	Mind-attribute foe	142,112,88,14
+Main_Gakuen_Sub/mn28_15_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_15_3.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Depending on how attributes match,\nthe damage you deal to enemies\ngoes up or down.	28,132,216,43
+Main_Gakuen_Sub/mn28_15_4.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
+Main_Gakuen_Sub/mn28_15_4.iba	0	132,37,27,11	flat	guide2_caption	1/4 less	128,37,36,11
+Main_Gakuen_Sub/mn28_15_4.iba	0	132,106,27,12	flat	guide2_caption	1/2 less	128,106,36,12
+Main_Gakuen_Sub/mn28_15_4.iba	0	87,41,15,13	#423108	guide2_icon	F	87,41,15,13
+Main_Gakuen_Sub/mn28_15_4.iba	0	173,54,15,13	#423108	guide2_icon	F	173,54,15,13
+Main_Gakuen_Sub/mn28_15_4.iba	0	190,54,15,13	#423108	guide2_icon	M	190,54,15,13
+Main_Gakuen_Sub/mn28_15_4.iba	0	173,102,15,13	#423108	guide2_icon	F	173,102,15,13
+Main_Gakuen_Sub/mn28_15_4.iba	0	190,102,15,13	#423108	guide2_icon	F	190,102,15,13
+Main_Gakuen_Sub/mn28_15_4.iba	0	40,42,26,12	flat	guide2_attr	Attribute	36,41,34,14
+Main_Gakuen_Sub/mn28_15_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_15_4.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	If the card user's attribute is one\nof those on the card being used,\nits EP Cost is reduced.	28,132,216,43
+Main_Gakuen_Sub/mn28_15_5.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
+Main_Gakuen_Sub/mn28_15_5.iba	0	125,42,31,11	flat	guide2_caption	attribute	123,41,48,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	106,54,63,11	flat	guide2_caption	Unit Card	106,53,63,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	125,93,31,11	flat	guide2_caption	attribute	123,92,48,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	106,105,63,11	flat	guide2_caption	Unit Card	106,104,63,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	31,99,15,13	#423108	guide2_icon	F	31,99,15,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	106,38,15,13	#423108	guide2_icon	F	106,38,15,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	107,89,15,13	#423108	guide2_icon	M	107,89,15,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_15_5.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	When creating Dengeki Cards, too,\nthe attribute combination changes\nwhat gets created.	28,132,216,43
+Main_Gakuen_Sub/mn28_15_6.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
+Main_Gakuen_Sub/mn28_15_6.iba	0	125,42,31,11	flat	guide2_caption	attribute	123,41,48,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	106,54,63,11	flat	guide2_caption	Unit Card	106,53,63,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	125,93,31,11	flat	guide2_caption	attribute	123,92,48,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	106,105,63,11	flat	guide2_caption	Unit Card	106,104,63,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	31,99,15,13	#423108	guide2_icon	F	31,99,15,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	106,38,15,13	#423108	guide2_icon	F	106,38,15,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	107,89,15,13	#423108	guide2_icon	M	107,89,15,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	199,65,9,8	#423108	guide2_iconsmall	F	199,65,9,8
+Main_Gakuen_Sub/mn28_15_6.iba	0	209,65,9,8	#423108	guide2_iconsmall	F	209,65,9,8
+Main_Gakuen_Sub/mn28_15_6.iba	0	199,115,9,8	#423108	guide2_iconsmall	M	199,115,9,8
+Main_Gakuen_Sub/mn28_15_6.iba	0	209,115,9,8	#423108	guide2_iconsmall	F	209,115,9,8
+Main_Gakuen_Sub/mn28_15_6.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_15_6.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	Try all kinds of combinations and\nfind the hidden Dengeki Cards!	28,132,216,28

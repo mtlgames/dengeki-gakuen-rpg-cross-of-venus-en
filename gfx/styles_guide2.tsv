@@ -1,0 +1,14 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+guide2_body	cart	12	#181000	-	l	1	15	0
+guide2_head	FiraSansCondensed-Bold.ttf	14	#181000	-	l	0.8	14	0
+guide2_caption	FiraSansCondensed-Bold.ttf	12	#736b5a	-	c	0.8	12	0
+guide2_captionl	FiraSansCondensed-Bold.ttf	12	#736b5a	-	l	0.8	12	0
+guide2_label	FiraSansCondensed-Bold.ttf	10	#736b5a	-	l	0.75	10	0
+guide2_labelr	FiraSansCondensed-Bold.ttf	10	#736b5a	-	r	0.75	10	0
+guide2_mini	FiraSansCondensed-Bold.ttf	8	#ffffff	-	c	0.7	8	0
+guide2_minigold	FiraSansCondensed-Bold.ttf	8	#d6a531	-	c	0.7	8	0
+guide2_minidark	FiraSansCondensed-Bold.ttf	8	#181000	-	c	0.7	8	0
+guide2_dialog	FiraSansCondensed-Bold.ttf	9	#ffffff	-	l	0.75	9	0
+guide2_attr	FiraSansCondensed-Bold.ttf	10	#181000	-	c	0.75	10	0
+guide2_iconsmall	FiraSans-ExtraBold.ttf	9	#e7d67b	-	c	0.8	9	0
+guide2_icon	cart	12	#d6c66b	-	c	1	12	0

@@ -1,0 +1,10 @@
+reader_menu	FiraSansCondensed-Bold.ttf	13	#ffffff	-	c	0.75	12	90
+reader_button	FiraSansCondensed-Bold.ttf	13	#ffffff	#303030@1/1	c	0.75	12	90
+reader_pill	cart	12	#ffffff	-	c	1	15	90
+reader_tab	FiraSansCondensed-Bold.ttf	13	#ffffff	#300008@1/1	c	0.75	12	90
+reader_option	cart	12	#ffffff	-	c	1	15	90
+reader_message	cart	12	#ffffff	-	l	1	17	90
+reader_question	cart	12	#ffffff	-	l	1	15	90
+reader_answer	FiraSansCondensed-Bold.ttf	13	#ffffff	-	c	0.8	12	90
+reader_guide	FiraSansCondensed-Bold.ttf	13	#201818	-	l	0.8	12	90
+reader_guidetitle	FiraSans-ExtraBold.ttf	14	#ffd858-#e0a028	#181000:2	l	0.72	14	90

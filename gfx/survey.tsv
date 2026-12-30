@@ -399,7 +399,7 @@ Main_Gakuen_Sub2/mn26_03_04_on.iba	redraw	reader
 Main_Gakuen_Sub2/mn26_back_on.iba	redraw	reader
 Main_Gakuen_Sub2/mn26_ok_on.iba	redraw	reader
 Main_Menu/moji.ebp	redraw	keyboard
-Main_Menu/moji2.ebp	redraw	keyboard
+Main_Menu/moji2.ebp	kept	no script loads it
 Main_Menu/ac01_name.iba	redraw	config
 Main_Menu/battle.iba	redraw	config
 Main_Menu/bd01_name.iba	redraw	config
@@ -452,7 +452,7 @@ Main_Menu/mn16_04on.iba	redraw	menu
 Main_Menu/mn16_base.iba	redraw	menu
 Main_Menu/mn30_01.iba	redraw	mainmenu
 Main_Menu/mn30_base.iba	redraw	mainmenu
-Main_Menu/moji.iba	redraw	keyboard
+Main_Menu/moji.iba	kept	no script loads it
 Main_Menu/nh01_name.iba	redraw	config
 Main_Menu/or01_name.iba	redraw	config
 Main_Menu/ss01_name.iba	redraw	config
