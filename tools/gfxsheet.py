@@ -5,10 +5,12 @@
 REGEX matches `<pack>/<file>` (Main_Menu/mn10_01on.iba). --first shows only each picture's first frame.
 """
 import argparse
+import mmap
 from pathlib import Path
 import re
+import struct
 
-import ndspy.rom
+import ndspy.fnt
 from PIL import Image, ImageDraw
 
 from build import SOURCE
@@ -16,9 +18,20 @@ from gfx import load
 from pack import unpack_archive
 
 
+def cart_files(rom=SOURCE):
+    """(path, function that reads the file) of every named file, in cart order. ndspy would load all 128 MB, several
+    times over in the parallel checks."""
+    with open(rom, "rb") as file, mmap.mmap(file.fileno(), 0, access=mmap.ACCESS_READ) as cart:
+        fnt, fnt_size, fat, fat_size = struct.unpack_from("<4I", cart, 0x40)
+        names = ndspy.fnt.load(cart[fnt:fnt+fnt_size])
+        for i in range(fat_size // 8):
+            start, end = struct.unpack_from("<2I", cart, fat + 8*i)
+            if path := names.filenameOf(i):
+                yield path, lambda: cart[start:end]
+
+
 def pictures(regex, rom=SOURCE):
     """(pack, file, Picture) of every match, in cart order."""
-    cart = ndspy.rom.NintendoDSRom(Path(rom).read_bytes())
     rx = re.compile(regex)
     # "Main_Menu/..." only needs the packs whose name ends in the part before the slash.
     packs = rx
@@ -27,18 +40,17 @@ def pictures(regex, rom=SOURCE):
             packs = re.compile(f"({regex.split('/')[0].lstrip('^')})$")
         except re.error:  # the first slash is inside a group
             pass
-    for i, raw in enumerate(cart.files):
-        path = cart.filenames.filenameOf(i)
+    for path, read in cart_files(rom):
         name = path.removeprefix("data/")
         if path.endswith(".pack"):
             pack = name[:-5]
             if packs is not rx and not packs.search(pack):
                 continue
-            for file, data in unpack_archive(bytes(raw)):
+            for file, data in unpack_archive(read()):
                 if file.endswith((".iba", ".bpg", ".ebp")) and rx.search(f"{pack}/{file}"):
                     yield pack, file, load(file, data)
         elif name.endswith(".ebp") and rx.search(f"data/{name}"):
-            yield "data", name, load(name, bytes(raw))
+            yield "data", name, load(name, read())
 
 
 def sheet(items, width, zoom):

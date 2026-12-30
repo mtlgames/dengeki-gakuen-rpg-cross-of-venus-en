@@ -11,4 +11,8 @@ and say why.
 - M03088, M09989: "Embodies Masato Togami's ability..." is the fixed first sentence of every ability card, as in Japanese.
 - I10115: "Aid/Summon" stays; "Support/Summon" is wider than its cell.
 - M07091 (short story 4): the maid speaks to both of them, so the line stays in the plural.
+- I21150 (ch. 8): "Do boys really want to peek at girls that badly?" stays, the milder of two wordings, because the
+  characters are school age (`docs/decisions.md` T10). It is still Misao's blunt question; the contrast now comes from the
+  hero's mock-artistic lament I21038, "My once-in-a-lifetime chance to appreciate fine art...". This settles both
+  objections of batch review r06 and of the chapter review. Neither line is to spell out nudity.
 - M07096 (short story 4): the fifth floor stays in the line, since it is one of the seven wonders' places.

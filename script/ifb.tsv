@@ -21036,7 +21036,7 @@ I21034	Rpg_Ep08	script.ifb	1:Map000_04	50	0xc42	9			MAPCHANGE		data
 I21035	Rpg_Ep08	script.ifb	1:Map000_04	51	0xc4d	10			CAMERA_ADD		data
 I21036	Rpg_Ep08	script.ifb	1:Map000_04	52	0xc59	7			flag_On		data
 I21037	Rpg_Ep08	script.ifb	1:Map000_04	53	0xc62	13			CAMERA_DELETE		data
-I21038	Rpg_Ep08	script.ifb	1:Map000_04	54	0xc71	61		dialogue	<SE0>ああ～…　ヌードが鑑賞できる<BR>千載一遇の　チャンスが…	Ahh... My once-in-a-lifetime chance to get a peek...	text
+I21038	Rpg_Ep08	script.ifb	1:Map000_04	54	0xc71	61		dialogue	<SE0>ああ～…　ヌードが鑑賞できる<BR>千載一遇の　チャンスが…	Ahh... My once-in-a-lifetime chance to appreciate fine art...	text
 I21039	Rpg_Ep08	script.ifb	1:Map000_04	55	0xcb0	24			func_TALK_TALK_MESSAGE_L		data
 I21040	Rpg_Ep08	script.ifb	1:Map000_04	56	0xcca	22			syujinkou_komari_kaiwa		data
 I21041	Rpg_Ep08	script.ifb	1:Map000_04	57	0xce2	23			show_Charctor_id_L1_Pos		data

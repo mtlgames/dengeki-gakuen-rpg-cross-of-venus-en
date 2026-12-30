@@ -426,7 +426,7 @@ M00424	Main_Zukan	BookList.bin		416	0x1d24	20	0x688	BookList	ルナティック�
 M00425	Main_Zukan	BookList.bin		417	0x1d39	10	0x68c		BK_129.bin		data
 M00426	Main_Zukan	BookList.bin		418	0x1d44	12	0x690	BookList	黎明の戦女神	War Goddess of the Dawn	text
 M00427	Main_Zukan	BookList.bin		419	0x1d51	10	0x694		BK_218.bin		data
-M00428	Main_Zukan	BookList.bin		420	0x1d5c	10	0x698	BookList	レギオンι	Legion I	text
+M00428	Main_Zukan	BookList.bin		420	0x1d5c	10	0x698	BookList	レギオンι	Legion II	text
 M00429	Main_Zukan	BookList.bin		421	0x1d67	10	0x69c		BK_130.bin		data
 M00430	Main_Zukan	BookList.bin		422	0x1d72	20	0x6a0	BookList	レジンキャストミルク	Resin Cast Milk	text
 M00431	Main_Zukan	BookList.bin		423	0x1d87	10	0x6a4		BK_131.bin		data
@@ -2000,7 +2000,7 @@ M01998	Main_Zukan_book2	BK_129.bin		1	0x31	7	0xc	author	藤原 祐	Yu Fujiwara	t
 M01999	Main_Zukan_book2	BK_129.bin		2	0x39	8	0x10	illustrator	椋本夏夜	Kaya Kuramoto	text
 M02000	Main_Zukan_book2	BK_129.bin		3	0x42	166	0x14	synopsis	少年は『月』を探していた。機会都市バ<BR>ベルの下に広がるスラムの中で……。そ<BR>して少年が少女と出会うとき、異形のも<BR>のとの戦いが始まる……。<BR>藤原祐デビュー作！	A boy searches for the 'moon' in the slums beneath Babel, the City of Opportunity... When he meets a girl, a battle with grotesque beings begins... Yu Fujiwara's debut!	text
 M02001	Main_Zukan_book2	BK_129.bin		4	0xe9	15	0x18		lunaticmoon.iba		data
-M02002	Main_Zukan_book2	BK_130.bin		0	0x1c	34	0x8	book-title	レギオンι<BR>きみと僕らのいた世界	Legion I\nThe World We Shared with You	text
+M02002	Main_Zukan_book2	BK_130.bin		0	0x1c	34	0x8	book-title	レギオンι<BR>きみと僕らのいた世界	Legion II\nThe World We Shared with You	text
 M02003	Main_Zukan_book2	BK_130.bin		1	0x3f	8	0xc	author	杉原智則	Tomonori Sugihara	text
 M02004	Main_Zukan_book2	BK_130.bin		2	0x48	10	0x10	illustrator	山都エンヂ	Enji Yamato	text
 M02005	Main_Zukan_book2	BK_130.bin		3	0x53	157	0x14	synopsis	“異海”に侵食され人々は眠り病に倒れ<BR>ていく。重なりゆく二つの世界、交錯す<BR>る「ぼく」と「おれ」。すべてが明かさ<BR>れるツインワールド・ストーリー完結編!	Eaten away by the "Othersea," people fall to the sleeping sickness. Two worlds overlap; "I" and "me" cross paths. The finale of the twin-world story, where all is revealed!	text

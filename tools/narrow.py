@@ -53,9 +53,8 @@ SPACE = {4: 3, 3: 2}
 
 @lru_cache(None)
 def original():
-    import ndspy.rom
-    from build import SOURCE
-    return ndspy.rom.NintendoDSRom(SOURCE.read_bytes()).getFileByName("data/newfont.bin")
+    from gfxsheet import cart_files
+    return next(read() for path, read in cart_files() if path == "data/newfont.bin")
 
 
 def columns(ch, face):

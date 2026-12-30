@@ -1,11 +1,13 @@
-"""The translation is complete and reviewed: exits 0 only when all three hold.
+"""The translation is complete and reviewed: exits 0 only when all four hold.
 
     python -X utf8 tools/translation_check.py
 
 - batches.py lint: every line has English that fits its box and follows the glossary;
 - qa_gate.py: every chapter as it reads today has a story review marked ok or fixed (the reviewed files are compared
   with a fresh export first, so an edit to script/ can't pass on yesterday's chapters);
-- redraw.py check: every picture with Japanese text in gfx/survey.tsv is redrawn, or kept with a reason.
+- redraw.py check: every picture and video of gfx/survey.tsv is lettered in English, shows no Japanese, or is never
+  loaded. One that still shows Japanese passes only with a ruling of the owner that names it;
+- labels.py: names drawn into pictures and videos are spelled as in the script.
 """
 import subprocess
 import sys
@@ -19,6 +21,7 @@ JOBS = {
     "text": [str(ROOT / "tools/batches.py"), "lint"],
     "story": [SCRIPTS + "/qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"],
     "pictures": [str(ROOT / "tools/redraw.py"), "check"],
+    "names in pictures": [str(ROOT / "tools/labels.py")],
 }
 
 

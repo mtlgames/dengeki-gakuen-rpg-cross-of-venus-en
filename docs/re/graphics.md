@@ -106,8 +106,8 @@ Scope ruling (**Decision D5**): Translate all graphics text (titles, menus, bann
 | Pack / File | Count | Description | Proposed Handling |
 |---|---:|---|---|
 | `Main_Zukan_card1.pack` (`.iba`) + `btl_help.pack` (`.bpg`) | 100 pairs (200 files) | Ability cards (`hoj_ef01..15`, `kai_ef01..07`, `kou_ef01..20`, `sou_ef01..37`, `syo_ef01..20`, `tok_ef01`): custom card art with **vertical Japanese skill name down right edge** | In scope (can batch-generate both `.iba` and `.bpg` twins from translated card names in Phase 6) |
-| `Main_Zukan_book{,2,3}.pack` | 220 `.iba` | Published Japanese Dengeki Bunko light novel cover art thumbnails (80×112) | Original Japanese book cover artwork (flag as non-blocking note for owner; default keep original book covers) |
-| `Main_Zukan_card2.pack` (`c_01..31`) & `Main_Zukan_card3.pack` (`u_01..98`) | 129 `.iba` | Core & Unit cards — miniaturized Japanese light novel cover artwork inside card frames | Same as book covers above (original novel cover art; flag non-blocking note for owner) |
+| `Main_Zukan_book{,2,3}.pack` | 220 `.iba` | Published Japanese Dengeki Bunko light novel cover art thumbnails (80×112) | In scope: lettered in English (groups `covers1` to `covers8`) |
+| `Main_Zukan_card2.pack` (`c_01..31`) & `Main_Zukan_card3.pack` (`u_01..98`) | 129 `.iba` | Core & Unit cards — miniaturized Japanese light novel cover artwork inside card frames | In scope: lettered in English (group `covercards`). 4 are blank white. `card.bin` names no card for `u_09, u_20, u_68, u_77..79, u_89, u_91..98` |
 
 ### H. Graphics Already English / No Japanese Text (**verified**)
 - `Main_Menu.pack`: `game_over.iba` ("This World is Over"), `mn_con.iba` ("To be continue"), `start_press.iba` / `start_wait.iba` ("PRESS START"), `amw_logo.iba`, `pj_logo.iba`, `MobiclipBlackForBackground.iba`
@@ -122,7 +122,7 @@ Scope ruling (**Decision D5**): Translate all graphics text (titles, menus, bann
 
 ## 3. Mobiclip FMVs (`.mods`, 20 files — **verified** via `VoiceDebugTest` in-emulator playback)
 All 20 `.mods` files are 256×192 Mobiclip (`MODS`) videos with embedded audio (`acodec = 0x20003`), inspected in Phase 2 by playing them in-game via `DebugMenu` -> `VoiceDebugTest` (`Y` button):
-- `data/opening.mods` (5.87 MB, 2,140 frames @ 20 fps = **107.0s**, 24 kHz audio) — anime/gameplay promotional OP with vocal theme song. **No spoken dialogue lines** and no burned-in lyrics/credits; gameplay montage clips contain brief small Japanese battle UI/skill labels (`ボム`, `連打ち`, etc.) and the game logo (`電撃学園RPG Cross of Venus`).
+- `data/opening.mods` (5.87 MB, 2,140 frames @ 20 fps = **107.0s**, 24 kHz audio) — anime/gameplay promotional OP with vocal theme song. **No spoken dialogue lines** and no burned-in lyrics/credits; gameplay montage clips contain the plates of 11 special moves, attribute badges and the science club's form, and the game logo shows twice (`電撃学園RPG Cross of Venus`). The build letters them in English: `gfx/video/opening.tsv` holds the words, `tools/opening.py` draws them and encodes only the stretches that hold one (836 of 2,140 pictures); the rest and the sound stay as they are on the cart. The file grows from 5.87 to 6.24 MB. `python -X utf8 tools/opening.py sheet --frames 508,560 --out FILE` shows Japanese above English.
 - `data/ending.mods` (996 KB, 780 frames @ 30 fps = **26.0s**, 16.384 kHz audio) — animated open light novel flipping through character portrait illustrations (Shana, Misao, Taiga, Dokuro, Haruka, Index, Kino, Iriya, Kizuna, Protagonist) and closing cover art. **No readable Japanese text and no spoken dialogue.**
 - `data/warp01.mods`..`data/warp15.mods`, `data/warp17_bk/ik/ok.mods` (18 files, 160 frames @ 20 fps = **8.0s** each, 16 kHz audio) — blue light-tunnel world-warp transitions when entering each novel world. **No spoken dialogue**, but zooming **Japanese keyword phrases and novel titles** are baked into the video frames (e.g. `warp01.mods`: `夏休み最後の夜`, `園原市立園原中学校`, `夜のプール`, `第三種接近遭遇`, `イリヤの空 UFOの夏`). The build letters them in English: `gfx/video/warp.tsv` holds the words, `tools/warp.py` rebuilds the tunnel from the player's cart and draws them, `tools/mobiclip.py` encodes the pictures and keeps the sound blocks. `python -X utf8 tools/warp.py sheet 01 --out FILE` shows Japanese above English. Finished videos are cached in `work/cache/warp`.
 
@@ -130,15 +130,19 @@ All 20 `.mods` files are 256×192 Mobiclip (`MODS`) videos with embedded audio (
 
 ## 4. Redraws
 
-`gfx/survey.tsv` is the list the build and the checks use: one row per picture with `redraw` (and its group) or `kept`
-(and the reason). It replaces the tables of section 2 where they differ. Pictures the first survey missed: festival
+`gfx/survey.tsv` is the list the build and the checks use: one row per picture or video with its state, `redraw` (and the
+group), `video` (and the table in `gfx/video/`), `none` (no readable Japanese on it), `unused` (the game never loads it)
+or `japanese` (stays, by a D row of `docs/decisions.md` that names it; there is none today). It replaces the tables of section 2 where they differ. Pictures the first survey missed: festival
 boards and school signs on the maps (`Rpg_Map_Map001`, `Rpg_Map_Map009`), the letter floor of `map06_01_down`, the
 science club form (`evcg07_02`, `evcg07_03`), the small screens inside the tutorial pages, the attribute words of
 `teki_zoku*` and the plates of the bookshelf.
 
 - `gfx/<group>.tsv`: picture, frames, area, how to clear it, style, text, box. `gfx/styles*.tsv`: font, size, colours,
   outline, alignment, narrowest letter width, line pitch, turn.
-- `python -X utf8 tools/redraw.py check [--group G]` fails on a survey row without a recipe, text that doesn't fit, more
-  colours than the picture has, or a picture that grew.
+- `python -X utf8 tools/redraw.py check [--group G]` fails on a survey row without a recipe or ruling, a video without a
+  row, text that doesn't fit, more colours than the picture has, cover art with new holes, or a picture that grew.
+- `python -X utf8 tools/labels.py` fails on a name in a picture or video that is almost, but not quite, a name of the script.
+- Cards (`gfx/covercards.tsv`): `cover:` takes the cleaned art and the title over from the book's cover at the card's place
+  and size, `,bare` only the art. 21 cards show books without a page in the encyclopedia and are lettered on their own.
 - `python -X utf8 tools/redraw.py sheet REGEX --group G --zoom 3 --out FILE` shows the original beside the new picture.
 - `python -X utf8 tools/gfx.py` decodes and re-encodes all 9,613 pictures of the cart and compares them.
