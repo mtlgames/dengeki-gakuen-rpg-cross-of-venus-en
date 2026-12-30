@@ -42,8 +42,8 @@ Main_Zukan_card2/c_19.iba	0	3,6,50,17	ink:#d65a29+#e78c4a+#ce4a18:1:40
 Main_Zukan_card2/c_19.iba	0	3,3,50,19	keep	covercards_slim 9 #e75a18 #ffffff:1	Cosmos House,\nHome Sweet Home
 Main_Zukan_card2/c_20.iba	0	3,3,50,57	cover:Main_Zukan_book2/ookamisann.iba:-1,0,0.667
 Main_Zukan_card2/c_20.iba	0	41,60,12,17	cover:Main_Zukan_book2/ookamisann.iba:-1,0,0.667
-Main_Zukan_card2/c_21.iba	0	3,3,50,57	cover:Main_Zukan_book/c3.iba:-1,0,0.667
-Main_Zukan_card2/c_21.iba	0	41,60,12,17	cover:Main_Zukan_book/c3.iba:-1,0,0.667
+Main_Zukan_card2/c_21.iba	0	8,33,7,25	rows
+Main_Zukan_card2/c_21.iba	0	14,19,25,8	keep	covertiny 5 #b5214a #ffffff:1	C-Cube
 Main_Zukan_card2/c_22.iba	0	3,3,50,57	cover:Main_Zukan_book/asurakurainn.iba:-1,0,0.667
 Main_Zukan_card2/c_22.iba	0	41,60,12,17	cover:Main_Zukan_book/asurakurainn.iba:-1,0,0.667
 Main_Zukan_card2/c_23.iba	0	3,3,50,57	cover:Main_Zukan_book2/kuronikuru.iba:-1,0,0.667
@@ -52,8 +52,7 @@ Main_Zukan_card2/c_24.iba	0	3,3,50,57	cover:Main_Zukan_book/arisonn.iba:-1,0,0.6
 Main_Zukan_card2/c_24.iba	0	41,60,12,17	cover:Main_Zukan_book/arisonn.iba:-1,0,0.667
 Main_Zukan_card2/c_25.iba	0	3,3,50,57	cover:Main_Zukan_book/iriya.iba:-1,0,0.667
 Main_Zukan_card2/c_25.iba	0	41,60,12,17	cover:Main_Zukan_book/iriya.iba:-1,0,0.667
-Main_Zukan_card2/c_26.iba	0	3,3,50,57	cover:Main_Zukan_book/bakkarno.iba:-1,0,0.667
-Main_Zukan_card2/c_26.iba	0	41,60,12,17	cover:Main_Zukan_book/bakkarno.iba:-1,0,0.667
+Main_Zukan_card2/c_26.iba	0	42,70,11,6	cols
 Main_Zukan_card2/c_27.iba	0	3,3,50,57	cover:Main_Zukan_book3/usotuki.iba:-1,0,0.667
 Main_Zukan_card2/c_27.iba	0	41,60,12,17	cover:Main_Zukan_book3/usotuki.iba:-1,0,0.667
 Main_Zukan_card2/c_28.iba	0	3,3,50,57	cover:Main_Zukan_book2/kinonotai.iba:-1,0,0.667
@@ -116,8 +115,10 @@ Main_Zukan_card3/u_20.iba	0	3,3,50,57	cover:Main_Zukan_book/bokunoimoutoga.iba:-
 Main_Zukan_card3/u_20.iba	0	41,60,12,17	cover:Main_Zukan_book/bokunoimoutoga.iba:-1,0,0.667
 Main_Zukan_card3/u_20.iba	0	44,36,9,17	#ffffff
 Main_Zukan_card3/u_20.iba	0	42,70,11,6	#ffffff
-Main_Zukan_card3/u_21.iba	0	3,3,50,57	cover:Main_Zukan_book/kakurehime.iba:-1,0,0.667
-Main_Zukan_card3/u_21.iba	0	41,60,12,17	cover:Main_Zukan_book/kakurehime.iba:-1,0,0.667
+Main_Zukan_card3/u_21.iba	0	3,4,8,17	#ffffff
+Main_Zukan_card3/u_21.iba	0	40,3,13,45	#ffffff
+Main_Zukan_card3/u_21.iba	0	22,27,18,23	ink:#e73921+#f76b31+#ef8c31+#ff9c52:1:50
+Main_Zukan_card3/u_21.iba	0	38,3,15,56	keep	covercards_down 11 #de3921 #ffffff:1	Hidden Princess
 Main_Zukan_card3/u_22.iba	0	3,3,50,57	cover:Main_Zukan_book2/kamisamanomemo.iba:-1,0,0.667
 Main_Zukan_card3/u_22.iba	0	41,60,12,17	cover:Main_Zukan_book2/kamisamanomemo.iba:-1,0,0.667
 Main_Zukan_card3/u_23.iba	0	4,5,17,8	#e72929
@@ -203,8 +204,8 @@ Main_Zukan_card3/u_54.iba	0	3,3,50,57	cover:Main_Zukan_book3/tarotto.iba:-1,0,0.
 Main_Zukan_card3/u_54.iba	0	41,60,12,17	cover:Main_Zukan_book3/tarotto.iba:-1,0,0.667
 Main_Zukan_card3/u_55.iba	0	3,3,50,57	cover:Main_Zukan_book3/zarathustra.iba:-1,0,0.667
 Main_Zukan_card3/u_55.iba	0	41,60,12,17	cover:Main_Zukan_book3/zarathustra.iba:-1,0,0.667
-Main_Zukan_card3/u_56.iba	0	3,3,50,57	cover:Main_Zukan_book/daddyface.iba:0,0,0.667
-Main_Zukan_card3/u_56.iba	0	41,60,12,17	cover:Main_Zukan_book/daddyface.iba:0,0,0.667
+Main_Zukan_card3/u_56.iba	0	38,20,15,6	ink:#393131+#312929+#423939+#524a4a:1:30
+Main_Zukan_card3/u_56.iba	0	42,71,11,6	cols
 Main_Zukan_card3/u_57.iba	0	3,3,50,17	#73b5d6
 Main_Zukan_card3/u_57.iba	0	41,71,12,6	#5a4242
 Main_Zukan_card3/u_57.iba	0	3,3,50,14	keep	cover 10 #de6b21 #4a2910:1	Duan Surk II
@@ -251,6 +252,7 @@ Main_Zukan_card3/u_75.iba	0	4,36,48,8	ink:#bd9421+#a57b10+#d6ad31:1:40
 Main_Zukan_card3/u_75.iba	0	3,34,50,20	keep	coverslim 11 #efc642 #311818:1	Morpheus's\nClassroom
 Main_Zukan_card3/u_76.iba	0	3,3,50,57	cover:Main_Zukan_book2/moriguti.iba:-1,0,0.667
 Main_Zukan_card3/u_76.iba	0	41,60,12,17	cover:Main_Zukan_book2/moriguti.iba:-1,0,0.667
+Main_Zukan_card3/u_76.iba	0	48,27,5,12	cols
 Main_Zukan_card3/u_80.iba	0	3,3,50,57	cover:Main_Zukan_book3/yurayurato.iba:-1,0,0.667
 Main_Zukan_card3/u_80.iba	0	41,60,12,17	cover:Main_Zukan_book3/yurayurato.iba:-1,0,0.667
 Main_Zukan_card3/u_81.iba	0	3,3,50,57	cover:Main_Zukan_book2/rakuinno.iba:-1,0,0.667
@@ -273,8 +275,10 @@ Main_Zukan_card3/u_90.iba	0	34,4,18,30	ink:#943984+#a54a94+#7b2973+#b56bad:1:30
 Main_Zukan_card3/u_90.iba	0	33,3,19,56	keep	covercards_down 10 #ffffff #6b1863:1	Cocoon Girl &\nCity Guardian
 Main_Zukan_card3/u_91.iba	0	3,3,50,57	cover:Main_Zukan_book/dragonbuster.iba:0,0,0.667
 Main_Zukan_card3/u_91.iba	0	41,60,12,17	cover:Main_Zukan_book/dragonbuster.iba:0,0,0.667
+Main_Zukan_card3/u_91.iba	0	3,3,50,14	blank:u_91.iba
 Main_Zukan_card3/u_92.iba	0	3,3,50,57	cover:Main_Zukan_book2/rakuinno.iba:-1,0,0.667
 Main_Zukan_card3/u_92.iba	0	41,60,12,17	cover:Main_Zukan_book2/rakuinno.iba:-1,0,0.667
+Main_Zukan_card3/u_92.iba	0	3,42,26,14	blank:u_92.iba
 Main_Zukan_card3/u_93.iba	0	3,3,50,57	cover:Main_Zukan_book2/riritore.iba:-1,0,0.667
 Main_Zukan_card3/u_93.iba	0	41,60,12,17	cover:Main_Zukan_book2/riritore.iba:-1,0,0.667
 Main_Zukan_card3/u_94.iba	0	3,3,50,57	cover:Main_Zukan_book2/mizutama.iba:-1,0,0.667

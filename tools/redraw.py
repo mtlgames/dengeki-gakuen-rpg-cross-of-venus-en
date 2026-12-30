@@ -330,16 +330,22 @@ def erase(image, rect, how):
 ART = 3, 3, 50, 57  # where a card shows its cover: the words of the cover are moved and narrowed to stay inside
 
 
+def on_card(style, scale):
+    """Whether a cover's text is lettered again on its card: pixel letters and very small ones are left out."""
+    font, size = look(style, None)[:2]
+    return not (font in PIXELS or font == "cart" or size*scale < 6)
+
+
 @lru_cache(None)
-def plain_cover(name):
-    """(the cover, the cover without any words, its recipes). What the new words hide is painted out too: a cover may
-    still have old strokes there."""
+def plain_cover(name, scale):
+    """(the cover, the cover without any words, its recipes). What the words lettered again on a card of this scale hide
+    is painted out too: a cover may still have old strokes there. scale None: the card letters itself."""
     old = original(name)
     bare, ops = old.copy(), recipes_of(None)[tuple(name.split("/"))]
     hidden = np.zeros(old.shape[:2], bool)
     for _, _, area, erasing, style, text, (x, y, w, h) in ops:
         erase(bare, area, erasing)
-        if text:
+        if text and scale and on_card(style, scale):
             hidden[y:y+h, x:x+w] |= np.asarray(lettering(look(style, None), text, w, h)[0])[..., 3] > 0
     wide = int((old[..., 3] > 0).any(0).sum())
     fill_in(bare[:, :wide], hidden[:, :wide], (0, 0, wide, old.shape[0]))
@@ -353,7 +359,7 @@ def cover(image, rect, how):
     name, place = how[6:].rsplit(":", 1)
     *place, last = place.split(",")
     ox, oy, scale = map(float, place if last == "bare" else [*place, last])
-    old, bare, ops = plain_cover(name)
+    old, bare, ops = plain_cover(name, None if last == "bare" else scale)
     x, y, w, h = rect
     pad = 8
     at = tuple(v / scale + pad for v in (x - ox, y - oy, x + w - ox, y + h - oy))
@@ -361,15 +367,18 @@ def cover(image, rect, how):
     changed = np.abs(bare - old).max(-1) > 0
     for _ in range(4):  # the card's own copy may sit a pixel off, and its strokes are blurred
         changed = changed | (sum(shift(changed, dy, dx) for dy, dx in ((0, 1), (1, 0), (0, -1), (-1, 0))) > 0)
-    changed = np.clip(small(changed*1.0)*2, 0, 1)[..., None]
+    changed = np.clip(small(changed*1.0)*2, 0, 1)
     part = image[y:y+h, x:x+w]
-    part[..., :3] = part[..., :3]*(1 - changed) + np.dstack([small(bare[..., i]) for i in range(3)])*changed
+    new = np.dstack([small(bare[..., i]) for i in range(3)])
+    # Where the card already shows the wordless art, keep its own pixels: the card's palette may lack the cover's colours.
+    changed = np.where(np.abs(part[..., :3] - new).max(-1) < 24, 0, changed)[..., None]
+    part[..., :3] = part[..., :3]*(1 - changed) + new*changed
     layers = Image.new("RGBA", (image.shape[1], image.shape[0]))
     for _, _, _, _, style, text, box in ops:
         if not text or last == "bare":
             continue
         font, size, fill, outline, align, least, leading, turn = look(style, None)
-        if font in PIXELS or font == "cart" or size*scale < 6:
+        if not on_card(style, scale):
             continue
         rings = re.sub(r":([\d.]+)", lambda m: f":{float(m[1])*scale:.2f}", outline)
         rings = re.sub(r"@(-?\d+)/(-?\d+)", lambda m: "@" + "/".join(str(round(int(v)*scale)) for v in m.groups()), rings)
