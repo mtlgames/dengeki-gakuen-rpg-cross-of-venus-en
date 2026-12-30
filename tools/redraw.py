@@ -23,6 +23,7 @@ gfx/survey.tsv lists every picture with Japanese in it: `picture<TAB>kept<TAB>re
 from collections import defaultdict
 from functools import lru_cache
 from pathlib import Path
+import math
 import re
 import sys
 
@@ -83,6 +84,14 @@ def rgb(text):
 def lettering(style, text, w, h):
     """An RGBA layer w x h with the text, and the x-scale it needed."""
     name, size, fill, outline, align, least, leading, turn = styles()[style]
+    if turn % 90:  # a slant: drawn at 4x, turned about the middle of the box; as long as the box is wide along the slope
+        if outline:
+            raise ValueError(f"style {style}: a slant of {turn} degrees can't have outlines")
+        long = round(w / abs(math.cos(math.radians(turn))))
+        layer, scale = lettering_flat(name, size*4, fill, outline, align, leading*4, text, long*4, h*4)
+        layer = layer.rotate(turn, Image.BICUBIC, expand=True)
+        x, y = (layer.width - w*4) // 2, (layer.height - h*4) // 2
+        return layer.crop((x, y, x + w*4, y + h*4)).resize((w, h), Image.BOX), scale
     if turn:
         layer, scale = lettering_flat(name, size, fill, outline, align, leading, text, h, w)
         return layer.transpose(Image.ROTATE_270 if turn == 90 else Image.ROTATE_90), scale

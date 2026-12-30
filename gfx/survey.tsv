@@ -1063,7 +1063,7 @@ Rpg_Map_MapName/mapname14_01.iba	redraw	banners
 Rpg_Map_MapName/mapname15_01.iba	redraw	banners
 Rpg_Map_MapName/mapname16_01.iba	redraw	banners
 System/ev_btn.iba	redraw	mainmenu
-System/mapname00_00.iba	redraw	banners
+System/mapname00_00.iba	kept	empty bar, no text
 System/mapname00_01.iba	redraw	banners
 System/mapname01_00.iba	redraw	banners
 System/mapname02_00.iba	redraw	banners
@@ -1094,3 +1094,12 @@ System/zoksei00.iba	redraw	cardmenu
 System/zoksei01.iba	redraw	cardmenu
 System/zoksei02.iba	redraw	cardmenu
 System/zoksei03.iba	redraw	cardmenu
+Rpg_Map_Map009/map09_10_down.iba	redraw	maps
+Rpg_Map_Map009/map09_10_up.iba	redraw	maps
+Rpg_Map_Map009/map09_11_down.iba	redraw	maps
+Rpg_Map_Map009/map09_11_up.iba	redraw	maps
+Rpg_Map_Map009/map09_12_down.iba	redraw	maps
+Rpg_Map_Map009/map09_12_up.iba	redraw	maps
+Rpg_Map_Map009/map09_13_down.iba	redraw	maps
+Rpg_Map_Map009/map09_13_up.iba	redraw	maps
+Rpg_Map_Map009/map09_20_down.iba	redraw	maps

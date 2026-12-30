@@ -13,7 +13,7 @@ Main_Menu/map_menu.iba	0	4,2,166,20	keep	config_maptitle	Map & Menu Controls	4,1
 Main_Menu/battle.iba	0	195,20,51,13	#dead31	header	Y Button
 Main_Menu/battle.iba	0	195,34,51,12	#181000	config_body	Special Moves
 Main_Menu/battle.iba	0	195,60,51,13	#dead31	header	X Button
-Main_Menu/battle.iba	0	195,74,51,12	#181000	config_body	Swap Character
+Main_Menu/battle.iba	0	195,74,51,12	#181000	config_body	Switch
 Main_Menu/battle.iba	0	195,100,51,13	#dead31	header	A Button
 Main_Menu/battle.iba	0	195,114,51,12	#181000	config_body	Attack
 Main_Menu/battle.iba	0	195,140,51,13	#dead31	header	B Button
