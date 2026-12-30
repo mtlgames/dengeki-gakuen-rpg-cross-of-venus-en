@@ -1,15 +1,16 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem (ROM map/archives/compression, text engine/fonts/pointers, graphics/FMVs). Every finding is
+marked with its verification level:
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **verified** — proven by ARM9 disassembly, full-ROM parse/decompression with 0 errors, decoded known in-game strings,
+  or pixel-exact asset rendering.
+- **guess** — inferred from patterns or not yet booted/tested in-game; promote to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the clean Japanese dump (`DENGEKI-RPG` / `CX9J`, SHA-1 in `rom.sha1`).
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [rom_map.md](rom_map.md) | Prior work, NDS header, ARM9/autoload/free space, NitroFS inventory, `.pack` archive & LZSS compression, `Main_Debug.pack` | verified |
+| [text.md](text.md) | Text containers (`.ifb`, `MOJI` `.bin`, `.str`, ARM9 `.rodata`), encoding, control codes, `newfont.bin` & `NSC_Message`, novel vertical reader (`font15`/`font8`), name entry | verified |
+| [graphics.md](graphics.md) | `.ebp`, `.bpg` (`BPG1`), `.iba` formats, complete graphics-text survey, duplicate assets, `.mods` FMVs | verified (FMV speech/text pending Phase 2 warp) |
