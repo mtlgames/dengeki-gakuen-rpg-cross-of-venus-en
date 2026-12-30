@@ -299,10 +299,8 @@ Main_Gakuen_Sub/mn28_15_1.iba	0	29,65,19,6	#520000	guide2_thumb	Status	27,64,23,
 Main_Gakuen_Sub/mn28_15_1.iba	0	37,74,15,5	#100800	guide2_thumb	Dengeki	35,73,19,7
 Main_Gakuen_Sub/mn28_15_1.iba	0	64,74,8,5	flat	guide2_thumbdark	Type	63,73,10,7
 Main_Gakuen_Sub/mn28_15_1.iba	0	27,92,18,17	#ad8429			27,92,18,17
-Main_Gakuen_Sub/mn28_15_1.iba	0	27,92,18,4	keep	guide2_thumbdark	Attack	27,92,18,5
-Main_Gakuen_Sub/mn28_15_1.iba	0	27,96,18,4	keep	guide2_thumbdark	Defense	27,96,18,5
-Main_Gakuen_Sub/mn28_15_1.iba	0	27,101,18,4	keep	guide2_thumbdark	Stamina	27,101,18,5
-Main_Gakuen_Sub/mn28_15_1.iba	0	27,105,18,4	keep	guide2_thumbdark	Spirit	27,105,18,5
+Main_Gakuen_Sub/mn28_15_1.iba	0	27,92,18,4	keep	guide2_thumbdark	Attack	27,92,18,7
+Main_Gakuen_Sub/mn28_15_1.iba	0	27,101,18,4	keep	guide2_thumbdark	Stamina	27,101,18,7
 Main_Gakuen_Sub/mn28_15_1.iba	0	130,65,30,5	#4a0000	guide2_thumb	Dengeki Cards	128,64,34,7
 Main_Gakuen_Sub/mn28_15_1.iba	0	176,66,9,4	flat	guide2_thumb	Select	174,64,13,7
 Main_Gakuen_Sub/mn28_15_1.iba	0	133,75,7,3	flat	guide2_thumb	List	131,73,11,7
@@ -311,12 +309,9 @@ Main_Gakuen_Sub/mn28_15_1.iba	0	160,75,10,3	flat	guide2_thumbgold	Grow	158,73,14
 Main_Gakuen_Sub/mn28_15_1.iba	0	173,75,11,3	flat	guide2_thumbgold	Deck	171,73,15,7
 Main_Gakuen_Sub/mn28_15_1.iba	0	149,81,10,3	flat	guide2_thumbdark	Card Name	141,80,26,5
 Main_Gakuen_Sub/mn28_15_1.iba	0	178,81,6,3	flat	guide2_thumbdark	Type	176,80,10,5
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,85,37,4	#100800	guide2_thumbrow	A Certain Magical Index	137,85,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,89,37,4	#100800	guide2_thumbrow	Fragmentary Grimm	137,89,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,93,37,4	#100800	guide2_thumbrow	The Devil's Ally	137,93,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,98,37,4	#100800	guide2_thumbrow	Inukami!	137,98,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,102,37,4	#100800	guide2_thumbrow	Kieli	137,102,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,106,37,4	#100800	guide2_thumbrow	Shakugan no Shana	137,106,36,4
+Main_Gakuen_Sub/mn28_15_1.iba	0	135,85,37,25	#100800
+Main_Gakuen_Sub/mn28_15_1.iba	0	135,88,37,7	keep	covertiny 5 #e7e7de -	Inukami!	137,88,35,7
+Main_Gakuen_Sub/mn28_15_1.iba	0	135,99,37,7	keep	covertiny 5 #e7e7de -	Kieli	137,99,35,7
 Main_Gakuen_Sub/mn28_15_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
 Main_Gakuen_Sub/mn28_15_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	There are 4 attributes in all.\nEvery character and Dengeki Card\nhas one.	28,132,216,43
 Main_Gakuen_Sub/mn28_15_2.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
@@ -350,20 +345,20 @@ Main_Gakuen_Sub/mn28_15_4.iba	0	40,42,26,12	flat	guide2_attr	Attribute	36,41,34,
 Main_Gakuen_Sub/mn28_15_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
 Main_Gakuen_Sub/mn28_15_4.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	If the card user's attribute is one\nof those on the card being used,\nits EP Cost is reduced.	28,132,216,43
 Main_Gakuen_Sub/mn28_15_5.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
-Main_Gakuen_Sub/mn28_15_5.iba	0	125,42,31,11	flat	guide2_caption	attribute	123,41,48,13
-Main_Gakuen_Sub/mn28_15_5.iba	0	106,54,63,11	flat	guide2_caption	Unit Card	106,53,63,13
-Main_Gakuen_Sub/mn28_15_5.iba	0	125,93,31,11	flat	guide2_caption	attribute	123,92,48,13
-Main_Gakuen_Sub/mn28_15_5.iba	0	106,105,63,11	flat	guide2_caption	Unit Card	106,104,63,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	125,39,31,14	flat	guide2_caption	attribute	123,41,48,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	103,54,66,11	flat	guide2_caption	Unit Card	106,53,63,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	125,90,31,14	flat	guide2_caption	attribute	123,92,48,13
+Main_Gakuen_Sub/mn28_15_5.iba	0	103,105,66,11	flat	guide2_caption	Unit Card	106,104,63,13
 Main_Gakuen_Sub/mn28_15_5.iba	0	31,99,15,13	#423108	guide2_icon	F	31,99,15,13
 Main_Gakuen_Sub/mn28_15_5.iba	0	106,38,15,13	#423108	guide2_icon	F	106,38,15,13
 Main_Gakuen_Sub/mn28_15_5.iba	0	107,89,15,13	#423108	guide2_iconm	M	107,89,15,13
 Main_Gakuen_Sub/mn28_15_5.iba	0	20,147,220,32	blank:mn28_01_1.iba		
 Main_Gakuen_Sub/mn28_15_5.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	When creating Dengeki Cards, too,\nthe attribute combination changes\nwhat gets created.	28,132,216,43
 Main_Gakuen_Sub/mn28_15_6.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15
-Main_Gakuen_Sub/mn28_15_6.iba	0	125,42,31,11	flat	guide2_caption	attribute	123,41,48,13
-Main_Gakuen_Sub/mn28_15_6.iba	0	106,54,63,11	flat	guide2_caption	Unit Card	106,53,63,13
-Main_Gakuen_Sub/mn28_15_6.iba	0	125,93,31,11	flat	guide2_caption	attribute	123,92,48,13
-Main_Gakuen_Sub/mn28_15_6.iba	0	106,105,63,11	flat	guide2_caption	Unit Card	106,104,63,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	125,39,31,14	flat	guide2_caption	attribute	123,41,48,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	103,54,66,11	flat	guide2_caption	Unit Card	106,53,63,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	125,90,31,14	flat	guide2_caption	attribute	123,92,48,13
+Main_Gakuen_Sub/mn28_15_6.iba	0	103,105,66,11	flat	guide2_caption	Unit Card	106,104,63,13
 Main_Gakuen_Sub/mn28_15_6.iba	0	31,99,15,13	#423108	guide2_icon	F	31,99,15,13
 Main_Gakuen_Sub/mn28_15_6.iba	0	106,38,15,13	#423108	guide2_icon	F	106,38,15,13
 Main_Gakuen_Sub/mn28_15_6.iba	0	107,89,15,13	#423108	guide2_iconm	M	107,89,15,13

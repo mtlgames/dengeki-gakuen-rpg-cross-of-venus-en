@@ -392,7 +392,7 @@ I00390	CardMenu	script.ifb	0:CardMenu	236	0xf43	10		CardMenu	コアカード	Cor
 I00391	CardMenu	script.ifb	0:CardMenu	237	0xf4f	14		CardMenu	ユニットカード	Unit Cards	text
 I00392	CardMenu	script.ifb	0:CardMenu	238	0xf5f	16		CardMenu	アビリティカード	Ability Cards	text
 I00393	CardMenu	script.ifb	0:CardMenu	239	0xf71	8			calcSort		data
-I00394	CardMenu	script.ifb	0:CardMenu	240	0xf7b	45		CardMenu	指定されたカードは<BR>1枚も所持しておりません	You don't have a single one of the specified card.	text
+I00394	CardMenu	script.ifb	0:CardMenu	240	0xf7b	45		CardMenu	指定されたカードは<BR>1枚も所持しておりません	You don't have any matching cards.	text
 I00395	CardMenu	script.ifb	0:CardMenu	241	0xfaa	16			prepareEquipIcon		data
 I00396	CardMenu	script.ifb	0:CardMenu	242	0xfbc	14			mn_e_index.iba		data
 I00397	CardMenu	script.ifb	0:CardMenu	243	0xfcc	15			mn_e_haruka.iba		data
@@ -1139,7 +1139,7 @@ I01137	Chapter_Ep04	script.ifb	0:Episode	152	0x1074	56		dialogue	とにかく<BR
 I01138	Chapter_Ep04	script.ifb	0:Episode	153	0x10ae	66		dialogue	あの子　中庭が<BR>ワケありだって　言ってたけど<BR>なんのことかな？	That girl said there's a "situation" in the courtyard. I wonder what she meant?	text
 I01139	Chapter_Ep04	script.ifb	0:Episode	154	0x10f2	26		dialogue	イノシシ<BR>はじめて　見た	Boars... Never seen one.	text
 I01140	Chapter_Ep04	script.ifb	0:Episode	155	0x110e	18			iriya_kintyo_kaiwa		data
-I01141	Chapter_Ep04	script.ifb	0:Episode	156	0x1122	28		dialogue	私もだよ<BR>足　速いんだね～	Me too! They run really fast, huh?	text
+I01141	Chapter_Ep04	script.ifb	0:Episode	156	0x1122	28		dialogue	私もだよ<BR>足　速いんだね～	Me neither! They run really fast, huh?	text
 I01142	Chapter_Ep04	script.ifb	0:Episode	157	0x1140	84		dialogue	育て方がいいのでしょう<BR>毛ヅヤもいいし　よく太ってるから<BR>きっと　おいしいですよ	They must be well raised. Glossy coats, and nice and fat. I'm sure they're delicious.	text
 I01143	Chapter_Ep04	script.ifb	0:Episode	158	0x1196	76		dialogue	キノって　ときどき<BR>さらっと　ヘンなこと言うなぁ<BR>別の世界の人だからか…	Kino, sometimes you just casually say weird stuff. Is it 'cause you're from another world...?	text
 I01144	Chapter_Ep04	script.ifb	0:Episode	159	0x11e4	62		dialogue	野生の動物を<BR>仕留めて　食べるのは<BR>旅人には　日常ですから	For travelers, hunting and eating wild animals is an everyday thing.	text
@@ -1204,7 +1204,7 @@ I01202	Chapter_Ep05	script.ifb	0:Episode	34	0x2ea	6			playSE		data
 I01203	Chapter_Ep05	script.ifb	0:Episode	35	0x2f2	19			data/vo_sak_002.ahx		data
 I01204	Chapter_Ep05	script.ifb	0:Episode	36	0x307	77		dialogue	<SE0>これは……？　あれ？<BR>ねぇ……　これ　女の人が<BR>みんな　小さくない？	What is this...? Huh? Hey... aren't all the women in the video kind of small?	text
 I01205	Chapter_Ep05	script.ifb	0:Episode	37	0x356	19			data/vo_sak_003.ahx		data
-I01206	Chapter_Ep05	script.ifb	0:Episode	38	0x36b	91		dialogue	<SE0>男の人は　年齢バラバラなのに<BR>女の子だけ　子供ばっかり<BR>なんだけど……　なにこれ？	The men are all different ages, but the girls are nothing but kids... What is this?	text
+I01206	Chapter_Ep05	script.ifb	0:Episode	38	0x36b	91		dialogue	<SE0>男の人は　年齢バラバラなのに<BR>女の子だけ　子供ばっかり<BR>なんだけど……　なにこれ？	The men are all different ages, but every woman looks like a kid... What is this?	text
 I01207	Chapter_Ep05	script.ifb	0:Episode	39	0x3c8	19			data/vo_sab_003.ahx		data
 I01208	Chapter_Ep05	script.ifb	0:Episode	40	0x3dd	43		dialogue	<SE0>実は　これは未来の世界の映像なんですぅ	This is actual footage from the fuuuture!	text
 I01209	Chapter_Ep05	script.ifb	0:Episode	41	0x40a	19			data/vo_sak_004.ahx		data
@@ -1966,7 +1966,7 @@ I01964	Chapter_Ep09	script.ifb	0:Episode	118	0xe7f	18		dialogue	なんだか　�
 I01965	Chapter_Ep09	script.ifb	0:Episode	119	0xe93	40		dialogue	たまには　いいじゃん<BR>こういうノリもさ	Aw, why not? It's nice to have a mood like this once in a while.	text
 I01966	Chapter_Ep09	script.ifb	0:Episode	120	0xebd	50		dialogue	学園祭の前の夜って<BR>不思議と　ワクワクしますよね	The night before a school festival is strangely exciting, isn't it?	text
 I01967	Chapter_Ep09	script.ifb	0:Episode	121	0xef1	58		dialogue	あー　わかるわかる！<BR>学校全体が<BR>なんか　浮かれてるし	Ooh, I know, I know! It's like the whole school's walking on air!	text
-I01968	Chapter_Ep09	script.ifb	0:Episode	122	0xf2d	40		dialogue	泊まり込んで<BR>作業する連中も　いたりね	And there's always some bunch who stay overnight to get the work done.	text
+I01968	Chapter_Ep09	script.ifb	0:Episode	122	0xf2d	40		dialogue	泊まり込んで<BR>作業する連中も　いたりね	And some kids always end up working through the night at school.	text
 I01969	Chapter_Ep09	script.ifb	0:Episode	123	0xf57	9			muhyoujou		data
 I01970	Chapter_Ep09	script.ifb	0:Episode	124	0xf62	94		dialogue	こういう　平和な光景を　見ていると<BR>絶夢なんて　いないんじゃないかと<BR>錯覚してしまいますね	Looking at a scene this peaceful, I could almost believe there's no Zetsumu at all.	text
 I01971	Chapter_Ep09	script.ifb	0:Episode	125	0xfc2	42		dialogue	校舎には　しばらく<BR>入れそうにないですね	It doesn't look like we'll be getting into the school building for a while.	text
@@ -2145,7 +2145,7 @@ I02143	Chapter_Ep10	script.ifb	0:Episode	130	0xcf1	58		dialogue	ともかく　�
 I02144	Chapter_Ep10	script.ifb	0:Episode	131	0xd2d	80		dialogue	封絶の間は　静かですね<BR>まるで世界が　ここだけ<BR>切り取られてしまったようです	It's so quiet during a Fuzetsu. As if this one spot had been cut out of the world.	text
 I02145	Chapter_Ep10	script.ifb	0:Episode	132	0xd7f	7			rsinken		data
 I02146	Chapter_Ep10	script.ifb	0:Episode	133	0xd88	74		dialogue	世界の一部を　切り取る…<BR>封絶の説明としては<BR>かなり　わかりやすいわね	Cutting out a piece of the world... As explanations of a Fuzetsu go, that's pretty clear.	text
-I02147	Chapter_Ep10	script.ifb	0:Episode	134	0xdd4	76		dialogue	囲った空間を<BR>世界の流れ…　つまり因果から<BR>一時的に切り離すのが　封絶よ	A Fuzetsu takes an enclosed space and cuts it off for a time from the world's flow, causality.	text
+I02147	Chapter_Ep10	script.ifb	0:Episode	134	0xdd4	76		dialogue	囲った空間を<BR>世界の流れ…　つまり因果から<BR>一時的に切り離すのが　封絶よ	A Fuzetsu temporarily cuts that space off from the flow of the world--from causality.	text
 I02148	Chapter_Ep10	script.ifb	0:Episode	135	0xe22	46		dialogue	時間と空間を　同時に操るなんて<BR>すごい力だね	Controlling time and space at once... That's an amazing power!	text
 I02149	Chapter_Ep10	script.ifb	0:Episode	136	0xe52	70		dialogue	カードを使って　電気を起こすなんて<BR>まるで　魔法使いになるようだね！	Using cards to make electricity? It's like we're turning into wizards!	text
 I02150	Chapter_Ep10	script.ifb	0:Episode	137	0xe9a	6			mekira		data
@@ -2346,7 +2346,7 @@ I02344	Chapter_Ep11	script.ifb	0:Episode	184	0x132d	52		dialogue	敵が　出て
 I02345	Chapter_Ep11	script.ifb	0:Episode	185	0x1363	11			TALK_PT_035		data
 I02346	Chapter_Ep11	script.ifb	0:Episode	186	0x1370	54		dialogue	街の中心に着いたら<BR>封絶を張るわ<BR>みんな　注意して	Once we reach the center of town, I'll put up the Fuzetsu. Everyone, be on guard.	text
 I02347	Chapter_Ep11	script.ifb	0:Episode	187	0x13a8	76		dialogue	やっぱりいたわね<BR>燐…リン…あれ？　なんだっけ？<BR>リンス…じゃないわよね	I knew they'd be here. Those Rin... Rin... Huh? What was it? Not "rinse," right?	text
-I02348	Chapter_Ep11	script.ifb	0:Episode	188	0x13f6	26		dialogue	リング？　リンチ？　臨死？	Ring? Wringing necks? Rigor mortis?	text
+I02348	Chapter_Ep11	script.ifb	0:Episode	188	0x13f6	26		dialogue	リング？　リンチ？　臨死？	Ring? Wringing necks? Dead ringers?	text
 I02349	Chapter_Ep11	script.ifb	0:Episode	189	0x1412	68		dialogue	燐子だよ<BR>わざと　間違えてるだろ！<BR>ヘンな単語ばっか　並べるな！	It's Rinne! You're getting it wrong on purpose! Quit listing nothing but creepy words!	text
 I02350	Chapter_Ep11	script.ifb	0:Episode	190	0x1458	7			rsinken		data
 I02351	Chapter_Ep11	script.ifb	0:Episode	191	0x1461	32		dialogue	ここにも<BR>燐子が　いるなんて…	I can't believe there are Rinne here, too...	text
@@ -2533,7 +2533,7 @@ I02531	Chapter_Ep13	script.ifb	0:Episode	38	0x2a0	57		dialogue	<SE0>私だって
 I02532	Chapter_Ep13	script.ifb	0:Episode	39	0x2db	19			data/vo_kan_003.ahx		data
 I02533	Chapter_Ep13	script.ifb	0:Episode	40	0x2f0	81		dialogue	<SE0>あれは　彼女の修道服<BR>『歩く教会』の結界が<BR>生きていると　思ったから……	I thought the barrier on her habit, the Walking Church, was still intact...	text
 I02534	Chapter_Ep13	script.ifb	0:Episode	41	0x343	19			data/vo_kan_004.ahx		data
-I02535	Chapter_Ep13	script.ifb	0:Episode	42	0x358	55		dialogue	<SE0>絶対　傷つくはずがないから<BR>斬っただけなのに……	I only cut her because there was no possible way it could hurt her...	text
+I02535	Chapter_Ep13	script.ifb	0:Episode	42	0x358	55		dialogue	<SE0>絶対　傷つくはずがないから<BR>斬っただけなのに……	I only swung because I was certain I couldn't hurt her...	text
 I02536	Chapter_Ep13	script.ifb	0:Episode	43	0x391	19			data/vo_kan_005.ahx		data
 I02537	Chapter_Ep13	script.ifb	0:Episode	44	0x3a6	63		dialogue	<SE0>私だって　好きで<BR>こんな事をしている訳では<BR>ありません	I am not doing this because I enjoy it.	text
 I02538	Chapter_Ep13	script.ifb	0:Episode	45	0x3e7	19			data/vo_kan_006.ahx		data
@@ -2576,7 +2576,7 @@ I02574	Chapter_Ep13	script.ifb	0:Episode	81	0x853	105		dialogue	<SE0>分かる�
 I02575	Chapter_Ep13	script.ifb	0:Episode	82	0x8be	19			data/vo_kan_021.ahx		data
 I02576	Chapter_Ep13	script.ifb	0:Episode	83	0x8d3	83		dialogue	<SE0>アレが　一体どんな気持ちで<BR>あの子と　あなたを見てたと<BR>思ってるんですか!?	How do you think he felt, watching that child together with you!?	text
 I02577	Chapter_Ep13	script.ifb	0:Episode	84	0x928	19			data/vo_kan_022.ahx		data
-I02578	Chapter_Ep13	script.ifb	0:Episode	85	0x93d	83		dialogue	<SE0>一体　どれほど苦しんで！<BR>どれほどの　決意の元に<BR>敵を　名乗っているのか！	How terribly he suffered! How much resolve it took for him to call himself her enemy!	text
+I02578	Chapter_Ep13	script.ifb	0:Episode	85	0x93d	83		dialogue	<SE0>一体　どれほど苦しんで！<BR>どれほどの　決意の元に<BR>敵を　名乗っているのか！	Do you know how much he suffers!? How much resolve it takes to call himself her enemy!?	text
 I02579	Chapter_Ep13	script.ifb	0:Episode	86	0x992	19			data/vo_kan_023.ahx		data
 I02580	Chapter_Ep13	script.ifb	0:Episode	87	0x9a7	99		dialogue	<SE0>大切な　仲間のために<BR>泥を被り続ける　ステイルの気持ちが<BR>あなたなんかに　分かるんですか!!	Can you even imagine how Stiyl feels, playing the villain for a dear friend's sake!?	text
 I02581	Chapter_Ep13	script.ifb	0:Episode	88	0xa0c	15			MAP_TITLE_1_ADV		data
@@ -2795,7 +2795,7 @@ I02793	Chapter_Ep14	script.ifb	0:Episode	139	0xd84	56		dialogue	皆さんの学�
 I02794	Chapter_Ep14	script.ifb	0:Episode	140	0xdbe	20		dialogue	な　なんだ　ここは!?	Wh-what is this place!?	text
 I02795	Chapter_Ep14	script.ifb	0:Episode	141	0xdd4	6			kintyo		data
 I02796	Chapter_Ep14	script.ifb	0:Episode	142	0xddc	14		dialogue	…………くさい	......It stinks.	text
-I02797	Chapter_Ep14	script.ifb	0:Episode	143	0xdec	42		dialogue	コロシアムとは<BR>また違った　匂いがします	It has a different smell from the Colosseum's.	text
+I02797	Chapter_Ep14	script.ifb	0:Episode	143	0xdec	42		dialogue	コロシアムとは<BR>また違った　匂いがします	It smells different here than at the Colosseum.	text
 I02798	Chapter_Ep14	script.ifb	0:Episode	144	0xe18	54		dialogue	若く　たぎったオスたちの<BR>けだもの臭って　ヤツだね！	It's what they call the beastly stench of hot-blooded young males!	text
 I02799	Chapter_Ep14	script.ifb	0:Episode	145	0xe50	6			mekira		data
 I02800	Chapter_Ep14	script.ifb	0:Episode	146	0xe58	48		dialogue	わあっ！<BR>「ドジっ娘アキちゃん」<BR>の本が…！	Oh my! It's a "Klutzy Girl Aki-chan" book...!	text
@@ -8436,7 +8436,7 @@ I08434	Main_Gakuen	script.ifb	0:Gakuen_Bunko	17	0x1df	74		Gakuen_Bunko	５章　
 I08435	Main_Gakuen	script.ifb	0:Gakuen_Bunko	18	0x22b	72		Gakuen_Bunko	６章　大河のマンション<BR>大河が竜児を襲うシーンへ<BR>行くことができます	Chapter 6 Taiga's Apartment\nGo to the scene where Taiga attacks Ryuji.	text
 I08436	Main_Gakuen	script.ifb	0:Gakuen_Bunko	19	0x275	58		Gakuen_Bunko	７章　鳴桜邸地下<BR>奏を救うシーンへ<BR>行くことができます	Chapter 7 Beneath Meiou Manor\nGo to the scene where Kanade is saved.	text
 I08437	Main_Gakuen	script.ifb	0:Gakuen_Bunko	20	0x2b1	64		Gakuen_Bunko	８章　御崎市　夜<BR>シャナと悠二のシーンへ<BR>行くことができます	Chapter 8 Misaki City, Night\nGo to the scene with Shana and Yuji.	text
-I08438	Main_Gakuen	script.ifb	0:Gakuen_Bunko	21	0x2f3	90		Gakuen_Bunko	９章　園原中学　旭日祭前日<BR>初めて伊里野の素顔が明かされた<BR>シーンへ行くことができます	Chapter 9 Sonohara, Festival Eve\nGo to the scene where Iriya first showed her true face.	text
+I08438	Main_Gakuen	script.ifb	0:Gakuen_Bunko	21	0x2f3	90		Gakuen_Bunko	９章　園原中学　旭日祭前日<BR>初めて伊里野の素顔が明かされた<BR>シーンへ行くことができます	Chapter 9 Sonohara, Festival Eve\nGo to the scene where we first see the real Iriya.	text
 I08439	Main_Gakuen	script.ifb	0:Gakuen_Bunko	22	0x34f	74		Gakuen_Bunko	１０章　学園都市<BR>上条とステイルの戦闘する<BR>シーンへ行くことができます	Chapter 10 Academy City\nGo to the scene where Kamijou fights Stiyl.	text
 I08440	Main_Gakuen	script.ifb	0:Gakuen_Bunko	23	0x39b	60		Gakuen_Bunko	１１章　大人の国<BR>キノ誕生のシーンへ<BR>行くことができます	Chapter 11 Land of Adults\nSee how Kino became a traveler.	text
 I08441	Main_Gakuen	script.ifb	0:Gakuen_Bunko	24	0x3d9	67		Gakuen_Bunko	１２章　 御崎市　朝<BR>シャナと悠二のシーンへ<BR>行くことができます	Chapter 12 Misaki City, Morning\nGo to the scene with Shana and Yuji.	text
@@ -11797,7 +11797,7 @@ I11795	MiniGame	script.ifb	5:MiniGame_002	69	0x2c36	15			_checkKeyRepeat		data
 I11796	MiniGame	script.ifb	5:MiniGame_002	70	0x2c47	7			isExist		data
 I11797	MiniGame	script.ifb	5:MiniGame_002	71	0x2c50	13			data/sy05.adx		data
 I11798	MiniGame	script.ifb	5:MiniGame_002	72	0x2c5f	23			calcChangeSelect start.		data
-I11799	MiniGame	script.ifb	5:MiniGame_002	73	0x2c78	80		MiniGame_002	追加のコインを払えば、選ばれて<BR>いないカードからはずれ<BR>カードを１枚教えます	Pay extra coins and you'll be told one losing card among those you didn't choose.	text
+I11799	MiniGame	script.ifb	5:MiniGame_002	73	0x2c78	80		MiniGame_002	追加のコインを払えば、選ばれて<BR>いないカードからはずれ<BR>カードを１枚教えます	Pay extra coins to reveal one losing card among those you didn't choose.	text
 I11800	MiniGame	script.ifb	5:MiniGame_002	74	0x2cca	70		MiniGame_002	「はい」を選ぶと勝負、<BR>「いいえ」を選ぶと<BR>追加のコインを払います	Choose "Yes" to play your card, or "No" to pay the extra coins.	text
 I11801	MiniGame	script.ifb	5:MiniGame_002	75	0x2d12	36		MiniGame_002	コインが足りませんので<BR>勝負します	You don't have enough coins, so your card will be played.	text
 I11802	MiniGame	script.ifb	5:MiniGame_002	76	0x2d38	22		MiniGame_002	このまま勝負しますか？	Play this card as is?	text
@@ -12698,13 +12698,13 @@ I12696	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	3	0x46	8			OBJ_LOOK		data
 I12697	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	4	0x50	17			effect_manager_id		data
 I12698	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	5	0x63	8			gameData		data
 I12699	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	6	0x6d	8			flag_Get		data
-I12700	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	7	0x77	80		dialogue	ど…　どの電撃カードを<BR>持ってるのかは　図書室で<BR>図鑑を見れば　わかると思う	Wh-which Dengeki Cards you have... The encyclopedia in the library... will tell you. I think.	text
+I12700	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	7	0x77	80		dialogue	ど…　どの電撃カードを<BR>持ってるのかは　図書室で<BR>図鑑を見れば　わかると思う	Wh-which Dengeki Cards you have... The Encyclopedia in the library... will tell you. I think.	text
 I12701	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	8	0xc9	24			func_TALK_TALK_MESSAGE_L		data
 I12702	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	9	0xe3	18			iriya_kintyo_kaiwa		data
 I12703	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	10	0xf7	23			show_Charctor_id_L1_Pos		data
 I12704	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	11	0x110	20			func_TALK_WAIT_TOUCH		data
 I12705	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	12	0x126	11			TALK_RETURN		data
-I12706	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	13	0x133	74		dialogue	どの電撃カードを<BR>持ってるのかは　図書室で<BR>図鑑を見れば　わかると思う	Which Dengeki Cards you have... The encyclopedia in the library will tell you. I think.	text
+I12706	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	13	0x133	74		dialogue	どの電撃カードを<BR>持ってるのかは　図書室で<BR>図鑑を見れば　わかると思う	Which Dengeki Cards you have... The Encyclopedia in the library will tell you. I think.	text
 I12707	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	14	0x17f	15			iriya_emi_kaiwa		data
 I12708	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	15	0x190	7			flag_On		data
 I12709	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	16	0x199	19			data/vo_iri_018.ahx		data
@@ -12933,7 +12933,7 @@ I12931	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	238	0x2c2b	107		dialogue	<SE0
 I12932	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	239	0x2c98	19			data/vo_yus_014.ahx		data
 I12933	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	240	0x2cad	77		dialogue	<SE0>そういう人間に　対して<BR>なにかをいう資格は<BR>誰にもないと　俺は思うぞ	To someone like that, I don't think anyone has the right to say a thing.	text
 I12934	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	241	0x2cfc	64		dialogue	俺には　この世界のことに対して<BR>なにかをいう　資格はないだろう	I don't suppose I have any right to speak up about this world.	text
-I12935	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	242	0x2d3e	68		dialogue	これからのことは<BR>この世界のあんたが<BR>決めることだと　俺は思うぞ	What happens from here is for you, the one this world belongs to, to decide. That's what I think.	text
+I12935	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	242	0x2d3e	68		dialogue	これからのことは<BR>この世界のあんたが<BR>決めることだと　俺は思うぞ	It's your world. I think you should be the one to decide what happens next.	text
 I12936	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	243	0x2d84	11			KAIWA_KOMOE		data
 I12937	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	244	0x2d91	19			data/vo_tuk_001.ahx		data
 I12938	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	245	0x2da6	93		dialogue	<SE0>はわー　上条ちゃん！<BR>ここは　いったい　どこですかー？<BR>先生　気がついたら　ここに…	Hawaa, Kamijou-chan! Where in the world are weee? Sensei just sort of woke up here...	text
@@ -13088,7 +13088,7 @@ I13086	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	107	0x147d	19			data/vo_ara_0
 I13087	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	108	0x1492	95		dialogue	<SE0>絶夢だけでも　手に余るというのに<BR>その上　このふたりのお守とは…<BR>頭痛の種が　増えたな	Zetsumu alone is more than enough, and now we must mind these two as well... Another headache.	text
 I13088	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	109	0x14f3	89		dialogue	<SE0>アラストールに　そこまで<BR>いわれるなんて　あのふたり<BR>どんだけ　厄介者なんだよ…	If even Alastor talks about them that way, just how much trouble are those two...?	text
 I13089	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	110	0x154e	84		dialogue	わざわざ　トラブルに<BR>首を　突っ込んでくるなんて<BR>あのふたりにも　あきれたものね	Going out of their way to stick their noses into trouble... Those two are unbelievable.	text
-I13090	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	111	0x15a4	90		dialogue	絶夢だけでも　手に余るというのに<BR>弔詞の詠み手たちの　お守とは…<BR>頭痛の種が　増えたな	Zetsumu was trouble enough. Now we must mind the Chanter of Elegies and her partner too...	text
+I13090	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	111	0x15a4	90		dialogue	絶夢だけでも　手に余るというのに<BR>弔詞の詠み手たちの　お守とは…<BR>頭痛の種が　増えたな	Zetsumu was enough. Now we must mind the Chanter of Elegies and her partner... Another headache.	text
 I13091	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	112	0x1600	19			data/vo_sya_216.ahx		data
 I13092	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	113	0x1615	85		dialogue	<SE0>この世界は　初めから<BR>%NAME%と　絶夢のためだけに<BR>「創られた」世界だったのよ	From the very start, this world was "created" for %NAME% and Zetsumu alone.	text
 I13093	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	114	0x166c	19			data/vo_sya_217.ahx		data
@@ -13226,7 +13226,7 @@ I13224	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	245	0x329a	84		dialogue	あ�
 I13225	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	246	0x32f0	19			data/vo_tom_009.ahx		data
 I13226	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	247	0x3305	73		dialogue	<SE0>操緒　気がついた!?<BR>僕たち　この世界だと<BR>別々に　行動できるよ！	Misao, did you notice!? In this world, we can move around separately!	text
 I13227	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	248	0x3350	19			data/vo_mis_039.ahx		data
-I13228	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	249	0x3365	77		dialogue	<SE0>うんうん　智春！<BR>それに　あたしのこと<BR>みんなにも　見えてるみたい！	Yeah, yeah, Tomoharu! And it looks like everybody else can see me, too!	text
+I13228	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	249	0x3365	77		dialogue	<SE0>うんうん　智春！<BR>それに　あたしのこと<BR>みんなにも　見えてるみたい！	I know, Tomoharu! And it looks like everybody else can see me, too!	text
 I13229	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	250	0x33b4	19			data/vo_tom_010.ahx		data
 I13230	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	251	0x33c9	85		dialogue	<SE0>僕と操緒が　いっしょに<BR>いなくてよくて　操緒がみんなにも<BR>見えるってことは…	If Misao and I don't have to be together, and everyone else can see her, then that means...	text
 I13231	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	252	0x3420	19			data/vo_tom_011.ahx		data
@@ -13261,7 +13261,7 @@ I13259	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	280	0x3abd	85		dialogue	<SE0>
 I13260	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	281	0x3b14	19			data/vo_tom_024.ahx		data
 I13261	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	282	0x3b29	95		dialogue	<SE0>この世界で　操緒に　友だちが<BR>できたのが　うれしかったんだ<BR>操緒も　すごく喜んでたしね	So I was glad she made friends in this world. Misao was really happy about it, too.	text
 I13262	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	283	0x3b8a	19			data/vo_tom_025.ahx		data
-I13263	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	284	0x3b9f	81		dialogue	<SE0>でもキミも　春日井さんも<BR>この思い出も　消えてしまう<BR>本当に　残念だよ…	But you, and Kasugai-san, and these memories are all going to disappear. It's such a shame...	text
+I13263	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	284	0x3b9f	81		dialogue	<SE0>でもキミも　春日井さんも<BR>この思い出も　消えてしまう<BR>本当に　残念だよ…	But you and Kasugai-san will be gone. Even these memories... I wish it didn't have to end this way.	text
 I13264	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	285	0x3bf2	104		dialogue	この世界で　操緒に　友だちが<BR>できたのが　うれしかったんだけど…<BR>せめて思い出くらい　残ればいいのに	I was glad Misao made friends in this world... I wish we could at least keep the memories.	text
 I13265	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	286	0x3c5c	12			KAIWA_MIKOTO		data
 I13266	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	287	0x3c6a	19			data/vo_mik_010.ahx		data
@@ -13422,7 +13422,7 @@ I13420	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	106	0x1533	11			TALK_RETURN		
 I13421	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	107	0x1540	19			data/vo_ind_025.ahx		data
 I13422	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	108	0x1555	99		dialogue	<SE0>つまり　エンターテイナーの創った<BR>楽しい世界を　絶夢っていう<BR>謎の悪者が　壊そうとしてて…	So a mysterious bad guy called Zetsumu is trying to wreck the fun worlds Entertainers made...	text
 I13423	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	109	0x15ba	19			data/vo_ind_026.ahx		data
-I13424	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	110	0x15cf	77		dialogue	<SE0>それを　とめるために<BR>私たちが　呼び出された<BR>…って　ことなんだね？	...and we were called here to stop him. Is that what's going on?	text
+I13424	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	110	0x15cf	77		dialogue	<SE0>それを　とめるために<BR>私たちが　呼び出された<BR>…って　ことなんだね？	...and we were called here to stop that. Is that what's going on?	text
 I13425	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	111	0x161e	17			index_warai_kaiwa		data
 I13426	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	112	0x1631	109		dialogue	<SE0>そうそう　そういうこと　…らしいよ<BR>オレなんか　シャナに説明されても<BR>すぐには　わかんなかったのにさ	Yeah, yeah, that's it... I think. When Shana explained it to me, I didn't get it right away.	text
 I13427	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	113	0x16a0	89		dialogue	<SE0>軽く　説明されただけなのに<BR>あんた　飲み込み早いなぁ<BR>見かけによらず　頭いいんだ	You only got a quick rundown, but you sure catch on fast. You're smarter than you look.	text
@@ -13518,7 +13518,7 @@ I13516	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	202	0x29fb	69		dialogue	<SE0>
 I13517	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	203	0x2a42	19			data/vo_yut_013.ahx		data
 I13518	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	204	0x2a57	85		dialogue	<SE0>そう　そのことで　あんたの耳に<BR>入れておきたくてな<BR>キズナって子　いるだろ？	Yeah, and there's something about that I wanted you to know. There's a girl named Kizuna, right?	text
 I13519	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	205	0x2aae	19			data/vo_yut_014.ahx		data
-I13520	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	206	0x2ac3	87		dialogue	<SE0>春香に聞いたんだが　彼女<BR>別の世界に　連れてこられて<BR>不安がってやしないかと…	Haruka says that girl worries if people are scared, being brought to another world...	text
+I13520	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	206	0x2ac3	87		dialogue	<SE0>春香に聞いたんだが　彼女<BR>別の世界に　連れてこられて<BR>不安がってやしないかと…	Haruka told me Kizuna was worried everyone might be scared, being brought to another world...	text
 I13521	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	207	0x2b1c	19			data/vo_yut_015.ahx		data
 I13522	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	208	0x2b31	81		dialogue	<SE0>春香や　他の世界から来たみんなに<BR>あれこれ　世話を<BR>焼いてくれてるそうだ	...and that she's been looking after Haruka and everyone else from the other worlds.	text
 I13523	Rpg_Ep00_Area4	script.ifb	1:Event_Map000_04	209	0x2b84	19			data/vo_yut_016.ahx		data
@@ -13847,7 +13847,7 @@ I13845	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	102	0x127a	14			erumesu_norma
 I13846	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	103	0x128a	19			data/vo_eru_001.ahx		data
 I13847	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	104	0x129f	69		dialogue	<SE0>えー！　そんなのないよ<BR>しばらく　運転なしなんて<BR>ヒマだなぁ	Whaaat! No fair! No riding for a while? I'm gonna be so bored!	text
 I13848	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	105	0x12e6	19			data/vo_kin_104.ahx		data
-I13849	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	106	0x12fb	85		dialogue	<SE0>仕方ないだろ<BR>この建物の敷地内で　モトラドを<BR>乗り回しちゃ　いけないんだって	We have no choice. They say we're not allowed to ride a motorrad around on these grounds.	text
+I13849	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	106	0x12fb	85		dialogue	<SE0>仕方ないだろ<BR>この建物の敷地内で　モトラドを<BR>乗り回しちゃ　いけないんだって	What can I do? They said no riding a motorrad around the school grounds.	text
 I13850	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	107	0x1352	60		dialogue	（注・モトラドは　二輪車<BR>　空を　飛ばないものだけを指す）	(Note: A motorrad is a two-wheeled vehicle. The word only refers to ones that don't fly.)	text
 I13851	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	108	0x1390	19			data/vo_kin_105.ahx		data
 I13852	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	109	0x13a5	89		dialogue	<SE0>当分　ここで過ごすことになるし<BR>旅が　続けられないのに<BR>燃料も　もったいないだろ	We'll be staying here for now, and we can't go on with our journey. It'd be a waste of fuel.	text
@@ -14190,7 +14190,7 @@ I14188	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	445	0x576a	23			syujinkou_tuk
 I14189	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	446	0x5783	19			data/vo_maj_010.ahx		data
 I14190	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	447	0x5798	99		dialogue	<SE0>な～によ～　固いこと　いっちゃって<BR>人が　楽しく飲んでるのに<BR>ジャマしようって　いうの～？	What's thaaat~? Don't be such a stiff~ I'm having a nice drink here, and you wanna spoil it~?	text
 I14191	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	448	0x57fd	63		dialogue	<SE0>はぁ～…<BR>なんで　こんなのばっか<BR>集まってくるんだよ…	Haaah... Why do we only ever get people like this...?	text
-I14192	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	449	0x583e	63		dialogue	<SE0>こんなに　日の高いうちから<BR>飲んでて　体は大丈夫なのか？	Is it okay for your health to be drinking while the sun's still this high?	text
+I14192	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	449	0x583e	63		dialogue	<SE0>こんなに　日の高いうちから<BR>飲んでて　体は大丈夫なのか？	Can drinking this early in the day really be good for you?	text
 I14193	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	450	0x587f	19			data/vo_mau_004.ahx		data
 I14194	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	451	0x5894	89		dialogue	<SE0>ヒッヒ！　いつものこった<BR>どーせ　たいして　飲めやしねえ<BR>すぐに　バタンキュ～だ	Hee hee! Same as ever! She can't even hold much of it, so she'll be out cold in no time!	text
 I14195	Rpg_Ep00_Area6	script.ifb	0:Event_Map000_06	452	0x58ef	17			marchosias_deisui		data
@@ -14425,7 +14425,7 @@ I14423	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	175	0x21fb	69		dialogue	<SE0>
 I14424	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	176	0x2242	19			data/vo_min_023.ahx		data
 I14425	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	177	0x2257	71		dialogue	<SE0>きっと「とら」が　大河のことで<BR>「ドラ」は　高須くんのことだよね	I bet the "tora" is Taiga, and the "dora" is Takasu-kun!	text
 I14426	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	178	0x22a0	19			data/vo_min_024.ahx		data
-I14427	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	179	0x22b5	91		dialogue	<SE0>大河は学校で　手乗りタイガーって<BR>呼ばれてるし　高須くんの名前が<BR>竜児で　ドラゴン	At school they call Taiga the Palmtop Tiger, and the "Ryu" in Takasu-kun's Ryuji means dragon!	text
+I14427	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	179	0x22b5	91		dialogue	<SE0>大河は学校で　手乗りタイガーって<BR>呼ばれてるし　高須くんの名前が<BR>竜児で　ドラゴン	At school they call Taiga the Palmtop Tiger! And Takasu-kun's name is Ryuji. "Ryu" means dragon!	text
 I14428	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	180	0x2312	19			data/vo_min_025.ahx		data
 I14429	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	181	0x2327	87		dialogue	<SE0>トラとドラゴンの　ふたりを<BR>合わせて　とらドラってことかぁ<BR>なるほど　なるほど	"Tora" for tiger and the "dora" from "doragon"... Put them together and it's Toradora! I see!	text
 I14430	Rpg_Ep00_Area9	script.ifb	0:Event_Map000_09	182	0x2380	95		dialogue	<SE0>手乗りだけど　タイガーなんだ…<BR>ちっこくて　凶暴ってことね<BR>なにその　うまいネーミング	Palmtop, but still a tiger... So, tiny and vicious. Man, whoever came up with that is good.	text
@@ -17181,7 +17181,7 @@ I17179	Rpg_Ep04	script.ifb	0:Map000_04	133	0xc5c	19			data/vo_ind_014.ahx		data
 I17180	Rpg_Ep04	script.ifb	0:Map000_04	134	0xc71	51		dialogue	<SE0>その世界に行って<BR>なにをすれば　いいのかな？	So what should we do when we get to that world?	text
 I17181	Rpg_Ep04	script.ifb	0:Map000_04	135	0xca6	15			index_emi_kaiwa		data
 I17182	Rpg_Ep04	script.ifb	0:Map000_04	136	0xcb7	19			data/vo_kiz_054.ahx		data
-I17183	Rpg_Ep04	script.ifb	0:Map000_04	137	0xccc	99		dialogue	<SE0>白銀の星屑（ニュイ・エトワーレ）と<BR>呼ばれる　学園のアイドルの<BR>秘密に　関係があるみたいね	It seems to involve the secret of a school idol known as Silver Stardust, or "Nuit Etoile".	text
+I17183	Rpg_Ep04	script.ifb	0:Map000_04	137	0xccc	99		dialogue	<SE0>白銀の星屑（ニュイ・エトワーレ）と<BR>呼ばれる　学園のアイドルの<BR>秘密に　関係があるみたいね	It seems to involve the secret of a school idol known as Silver Stardust.	text
 I17184	Rpg_Ep04	script.ifb	0:Map000_04	138	0xd31	97		dialogue	<SE0>白銀の星屑…　はは～ん　きっと<BR>その秘密が　誰にもバレないように<BR>守ればいいってことだな	Silver Stardust, huh... Aha! I bet we just have to protect that secret so nobody ever finds out.	text
 I17185	Rpg_Ep04	script.ifb	0:Map000_04	139	0xd94	19			data/vo_kiz_055.ahx		data
 I17186	Rpg_Ep04	script.ifb	0:Map000_04	140	0xda9	93		dialogue	<SE0>「誰にも」かぁ…　ん～<BR>それは　ちょっと違うのよねぇ<BR>ま　行ってみれば　わかるでしょ	"Nobody", huh... Hmm... That's not quite it. Well, you'll see when you get there.	text
@@ -18023,7 +18023,7 @@ I18021	Rpg_Ep04	script.ifb	15:Map004_14	30	0xaaff	103		dialogue	<SE0>我々は�
 I18022	Rpg_Ep04	script.ifb	15:Map004_14	31	0xab68	24			func_TALK_TALK_MESSAGE_L		data
 I18023	Rpg_Ep04	script.ifb	15:Map004_14	32	0xab82	20			func_TALK_WAIT_TOUCH		data
 I18024	Rpg_Ep04	script.ifb	15:Map004_14	33	0xab98	19			data/vo_tai_002.ahx		data
-I18025	Rpg_Ep04	script.ifb	15:Map004_14	34	0xabad	95		dialogue	<SE0>それこそが！　星屑守護　親衛隊の！<BR>唯一無二の　使命である！<BR>白銀の星屑に　栄光あれ！	That! Is the one and only mission! Of the Stardust Guardian Fan Club! Glory to the Silver Stardust!	text
+I18025	Rpg_Ep04	script.ifb	15:Map004_14	34	0xabad	95		dialogue	<SE0>それこそが！　星屑守護　親衛隊の！<BR>唯一無二の　使命である！<BR>白銀の星屑に　栄光あれ！	That! Is the one and only mission! Of the Stardust Guardian Fan Club! Glory to Silver Stardust!	text
 I18026	Rpg_Ep04	script.ifb	15:Map004_14	35	0xac0e	19			data/vo_tai_003.ahx		data
 I18027	Rpg_Ep04	script.ifb	15:Map004_14	36	0xac23	91		dialogue	<SE0>綾瀬裕人を　亡き者にするため！<BR>春香さまになら　この命！<BR>ささげ！　ささ…　げ…？	To rid the world of Yuuto Ayase! For Haruka-sama, I would give this life! Give! Gi... ve...?	text
 I18028	Rpg_Ep04	script.ifb	15:Map004_14	37	0xac80	14			data/bgm25.adx		data
@@ -18252,10 +18252,10 @@ I18250	Rpg_Ep05	script.ifb	0:Map000_04	147	0xcf1	89		dialogue	<SE0>「ドクロ�
 I18251	Rpg_Ep05	script.ifb	0:Map000_04	148	0xd4c	10			vo_kiz_064		data
 I18252	Rpg_Ep05	script.ifb	0:Map000_04	149	0xd58	55		dialogue	<SE0>似てるんだけど？<BR>なんだよ　その含みのある言い方	Looks like ours, but? What's with that loaded tone?	text
 I18253	Rpg_Ep05	script.ifb	0:Map000_04	150	0xd91	57		dialogue	<SE0>なぐって殺す　天使とか<BR>すごく　おっかないんだけど	An angel who beats people to death sounds pretty terrifying to me.	text
-I18254	Rpg_Ep05	script.ifb	0:Map000_04	151	0xdcc	97		dialogue	<SE0>そのなぐられるのが　主人公の<BR>男の子なのよね…　それも<BR>何度も何度も　トゲ付きのバットで	The one who gets beaten is the boy who's the hero... Over and over, with a spiked bat.	text
+I18254	Rpg_Ep05	script.ifb	0:Map000_04	151	0xdcc	97		dialogue	<SE0>そのなぐられるのが　主人公の<BR>男の子なのよね…　それも<BR>何度も何度も　トゲ付きのバットで	The hero's the one who gets beaten... Over and over, with a spiked bat.	text
 I18255	Rpg_Ep05	script.ifb	0:Map000_04	152	0xe2f	10			vo_kiz_065		data
 I18256	Rpg_Ep05	script.ifb	0:Map000_04	153	0xe3b	81		dialogue	<SE0>ええ!?　トゲ付きのバットぉ!?<BR>そんな　おっかないとこ<BR>行くの　イヤだぞ！	What!? A spiked baaat!? I'm not going anywhere that scary!	text
-I18257	Rpg_Ep05	script.ifb	0:Map000_04	154	0xe8e	97		dialogue	<SE0>しかも　その主人公の男の子は<BR>将来しでかすことのせいで<BR>いろんな人から　命を狙われてるの	What's more, all sorts of people are after his life because of something he'll do in the future.	text
+I18257	Rpg_Ep05	script.ifb	0:Map000_04	154	0xe8e	97		dialogue	<SE0>しかも　その主人公の男の子は<BR>将来しでかすことのせいで<BR>いろんな人から　命を狙われてるの	And all sorts of people want him dead for something he'll do in the future.	text
 I18258	Rpg_Ep05	script.ifb	0:Map000_04	155	0xef1	10			vo_kiz_066		data
 I18259	Rpg_Ep05	script.ifb	0:Map000_04	156	0xefd	55		dialogue	<SE0>なにかを　やらかす前に<BR>抹殺しちゃえ　…って話ね	The idea is to wipe him out before he can do it, you see.	text
 I18260	Rpg_Ep05	script.ifb	0:Map000_04	157	0xf36	10			vo_kiz_067		data
@@ -18532,7 +18532,7 @@ I18530	Rpg_Ep05	script.ifb	2:Map005_01	78	0x45bd	34		dialogue	浮ついた気分
 I18531	Rpg_Ep05	script.ifb	2:Map005_01	79	0x45e1	52		dialogue	マジメに<BR>やってるつもりなんだけどなぁ<BR>トホホ…	I thought I was being serious... Aw, man...	text
 I18532	Rpg_Ep05	script.ifb	2:Map005_01	80	0x4617	50		dialogue	それにしても　この迷路<BR>ずいぶん　ヘンテコだよ？	You know, this maze is awfully weird, isn't it?	text
 I18533	Rpg_Ep05	script.ifb	2:Map005_01	81	0x464b	76		dialogue	まったくだ！　レバー引いたら<BR>物が　落ちてくるなんて<BR>なんのコントだよ！	No kidding! You pull a lever and stuff falls on you? What is this, a slapstick skit!?	text
-I18534	Rpg_Ep05	script.ifb	2:Map005_01	82	0x4699	50		dialogue	違うよ<BR>私が　言いたいのは<BR>形のことなんだよ？	That's not it. What I'm talking about is the shape, you know?	text
+I18534	Rpg_Ep05	script.ifb	2:Map005_01	82	0x4699	50		dialogue	違うよ<BR>私が　言いたいのは<BR>形のことなんだよ？	No, I mean the shape of the maze!	text
 I18535	Rpg_Ep05	script.ifb	2:Map005_01	83	0x46cd	60		dialogue	形ねぇ…<BR>ワナが　ヘンだから<BR>形も　ヘンなんじゃないの？	The shape, huh... The traps are weird, so maybe the shape's just weird too?	text
 I18536	Rpg_Ep05	script.ifb	3:Map005_02	0	0x4d1f	16			Common_Map005_02		data
 I18537	Rpg_Ep05	script.ifb	3:Map005_02	1	0x4d31	4			Trap		data
@@ -19136,7 +19136,7 @@ I19134	Rpg_Ep06	script.ifb	1:Map000_04	151	0xea0	63		dialogue	<SE0>だから！�
 I19135	Rpg_Ep06	script.ifb	1:Map000_04	152	0xee1	19			data/vo_tag_016.ahx		data
 I19136	Rpg_Ep06	script.ifb	1:Map000_04	153	0xef6	21		dialogue	<SE0>どう？　忘れた!?	Well? Did you forget!?	text
 I19137	Rpg_Ep06	script.ifb	1:Map000_04	154	0xf0d	15			taiga_emi_kaiwa		data
-I19138	Rpg_Ep06	script.ifb	1:Map000_04	155	0xf1e	89		dialogue	<SE0>ああ！　もう忘れた！　忘れました！<BR>ラブレターのことなんて！<BR>一切合財！　全部！	Yeah! I forgot! I forgot already! All about the love letter! The whole thing! Everything!	text
+I19138	Rpg_Ep06	script.ifb	1:Map000_04	155	0xf1e	89		dialogue	<SE0>ああ！　もう忘れた！　忘れました！<BR>ラブレターのことなんて！<BR>一切合財！　全部！	Yeah! I forgot! Yes, ma'am, I forgot! All about the love letter! Every last bit!	text
 I19139	Rpg_Ep06	script.ifb	1:Map000_04	156	0xf79	19			data/vo_tag_017.ahx		data
 I19140	Rpg_Ep06	script.ifb	1:Map000_04	157	0xf8e	39		dialogue	<SE0>ちっとも<BR>忘れてないじゃないッ!!	You haven't forgotten a thing!!	text
 I19141	Rpg_Ep06	script.ifb	1:Map000_04	158	0xfb7	31		dialogue	<SE0>うわ！　ちょっと待ったぁ！	Whoa! Hold on a second!	text
@@ -19899,7 +19899,7 @@ I19897	Rpg_Ep06	script.ifb	11:Map006_10	28	0x9efb	10			OBJ_DELETE		data
 I19898	Rpg_Ep06	script.ifb	11:Map006_10	29	0x9f07	7			addItem		data
 I19899	Rpg_Ep06	script.ifb	11:Map006_10	30	0x9f10	12			EVENT_CANCEL		data
 I19900	Rpg_Ep06	script.ifb	11:Map006_10	31	0x9f1e	29		dialogue	<SE0>高級傷薬を手に入れました	You got Fine Salve!	text
-I19901	Rpg_Ep06	script.ifb	11:Map006_10	32	0x9f3d	41		dialogue	<SE0>しにがみのバラッド。を手に入れました	You got Ballad of a Shinigami.!	text
+I19901	Rpg_Ep06	script.ifb	11:Map006_10	32	0x9f3d	41		dialogue	<SE0>しにがみのバラッド。を手に入れました	You got "Ballad of a Shinigami."!	text
 I19902	Rpg_Ep06	script.ifb	11:Map006_10	33	0x9f68	7			addCard		data
 I19903	Rpg_Ep06	script.ifb	11:Map006_10	34	0x9f71	8			flag_Off		data
 I19904	Rpg_Ep06	script.ifb	11:Map006_10	35	0x9f7b	17			effect_manager_id		data
@@ -20635,7 +20635,7 @@ I20633	Rpg_Ep07	script.ifb	4:Map007_03	48	0x6ba0	72		dialogue	模造品の悪魔
 I20634	Rpg_Ep07	script.ifb	4:Map007_03	49	0x6bea	72		dialogue	うわ…　穴が空いちゃってるじゃん<BR>落ちないように<BR>気をつけなきゃな…	Yikes... There's a hole in the floor. We'd better be careful not to fall in...	text
 I20635	Rpg_Ep07	script.ifb	4:Map007_03	50	0x6c34	56		dialogue	なんだ？<BR>またメモが　貼ってあるぞ<BR>え～　どれどれ…	What's this? Another note stuck up here. Uh, let's see...	text
 I20636	Rpg_Ep07	script.ifb	4:Map007_03	51	0x6c6e	30		dialogue	「第３の扉　模造品の悪魔　贄」	"Door 3: The Imitation Demon's Sacrifice"	text
-I20637	Rpg_Ep07	script.ifb	4:Map007_03	52	0x6c8e	64		dialogue	模造品の悪魔はいいけど<BR>最後の字　なんて読むんだ…？<BR>？？？	The imitation demon part's fine, but I can't make out that last word... ???	text
+I20637	Rpg_Ep07	script.ifb	4:Map007_03	52	0x6c8e	64		dialogue	模造品の悪魔はいいけど<BR>最後の字　なんて読むんだ…？<BR>？？？	I get the imitation demon part, but that last word... Sacri... what?	text
 I20638	Rpg_Ep07	script.ifb	4:Map007_03	53	0x6cd0	80		dialogue	「にえ」だと思います<BR>「生けにえ」という言葉<BR>お聞きになったことあるかと……	I believe it says "sacrifice." Perhaps you've heard the phrase "a living sacrifice"...	text
 I20639	Rpg_Ep07	script.ifb	4:Map007_03	54	0x6d22	62		dialogue	神さまなどへの　ささげものや<BR>なにかの　犠牲になることですね	It means an offering to a god or the like, or someone given up for the sake of something.	text
 I20640	Rpg_Ep07	script.ifb	4:Map007_03	55	0x6d62	62		dialogue	ん～　偽の悪魔への<BR>ささげものか…<BR>よく意味わかんないなぁ	Hmm, an offering to a fake demon... I don't really get it.	text
@@ -21211,7 +21211,7 @@ I21209	Rpg_Ep08	script.ifb	2:Map008_00	43	0x33d1	10			CAMERA_ADD		data
 I21210	Rpg_Ep08	script.ifb	2:Map008_00	44	0x33dd	15			CAMERA_MOVE_POS		data
 I21211	Rpg_Ep08	script.ifb	2:Map008_00	45	0x33ee	6			sinken		data
 I21212	Rpg_Ep08	script.ifb	2:Map008_00	46	0x33f6	52		dialogue	あ…　シャナのいった<BR>術の仕掛けって　あれかな…？	Oh... Is that the spell mechanism Shana was talking about?	text
-I21213	Rpg_Ep08	script.ifb	2:Map008_00	47	0x342c	60		dialogue	でも　術者がいない…<BR>やっぱり　怪しいのは<BR>屋上だと思う	But there's no one here casting it... I still think the roof is the suspicious part.	text
+I21213	Rpg_Ep08	script.ifb	2:Map008_00	47	0x342c	60		dialogue	でも　術者がいない…<BR>やっぱり　怪しいのは<BR>屋上だと思う	But there's no caster here... I still think we should check the roof.	text
 I21214	Rpg_Ep08	script.ifb	2:Map008_00	48	0x346a	13			CAMERA_DELETE		data
 I21215	Rpg_Ep08	script.ifb	2:Map008_00	49	0x3479	8			flag_Off		data
 I21216	Rpg_Ep08	script.ifb	2:Map008_00	50	0x3483	17			effect_manager_id		data
@@ -21327,8 +21327,8 @@ I21325	Rpg_Ep08	script.ifb	3:Map008_01	75	0x459f	44		dialogue	あ！　あの野
 I21326	Rpg_Ep08	script.ifb	3:Map008_01	76	0x45cd	14		dialogue	待つのだ　少年	Wait, boy.	text
 I21327	Rpg_Ep08	script.ifb	3:Map008_01	77	0x45dd	68		dialogue	思い出さぬか　シャナ…？<BR>市街地　高層の建築物<BR>そして　使い魔…	Do you not recall, Shana...? A city district, a towering building, and a familiar...	text
 I21328	Rpg_Ep08	script.ifb	3:Map008_01	78	0x4623	78		dialogue	うん　あのときと　同じ…<BR>きっと　マリアンヌの狙いは<BR>時間稼ぎだったのよ…	Yeah, just like last time... Marianne must've been buying time all along...	text
-I21329	Rpg_Ep08	script.ifb	3:Map008_01	79	0x4673	52		dialogue	そして　我らは　敵の術中に<BR>はまったというわけか…	And so we have fallen right into the enemy's spell...	text
-I21330	Rpg_Ep08	script.ifb	3:Map008_01	80	0x46a9	46		dialogue	敵の術に…　はまった…？<BR>どういうことだよ？	Fallen into... the enemy's spell? What do you mean?	text
+I21329	Rpg_Ep08	script.ifb	3:Map008_01	79	0x4673	52		dialogue	そして　我らは　敵の術中に<BR>はまったというわけか…	And so we have been caught in the enemy's spell...	text
+I21330	Rpg_Ep08	script.ifb	3:Map008_01	80	0x46a9	46		dialogue	敵の術に…　はまった…？<BR>どういうことだよ？	Caught in... the enemy's spell? What do you mean?	text
 I21331	Rpg_Ep08	script.ifb	3:Map008_01	81	0x46d9	54		dialogue	おそらく　この建物には<BR>なんらかの術が　仕掛けてある	There's probably some kind of spell set up in this building.	text
 I21332	Rpg_Ep08	script.ifb	3:Map008_01	82	0x4711	4			Talk		data
 I21333	Rpg_Ep08	script.ifb	3:Map008_01	83	0x4717	13			FADE_OUT_ROOF		data
@@ -22177,7 +22177,7 @@ I22175	Rpg_Ep09	script.ifb	2:Map000_04	84	0xd8f	7			GOTO_00		data
 I22176	Rpg_Ep09	script.ifb	2:Map000_04	85	0xd98	19			data/vo_kiz_109.ahx		data
 I22177	Rpg_Ep09	script.ifb	2:Map000_04	86	0xdad	93		dialogue	<SE0>「イリヤの空　ＵＦＯの夏」<BR>伊里野の世界のことは　覚えてるよね<BR>前にも　行ったんだし	"Iriya no Sora, UFO no Natsu." You remember Iriya's world, right? You've been there before.	text
 I22178	Rpg_Ep09	script.ifb	2:Map000_04	87	0xe0c	16			kizuna_emi_kaiwa		data
-I22179	Rpg_Ep09	script.ifb	2:Map000_04	88	0xe1e	87		dialogue	<SE0>オレたちの世界と　そんなに<BR>変わらないように　見えたけど<BR>絶夢が　いるからなぁ	It didn't look all that different from our world, but... Zetsumu's there, so who knows.	text
+I22179	Rpg_Ep09	script.ifb	2:Map000_04	88	0xe1e	87		dialogue	<SE0>オレたちの世界と　そんなに<BR>変わらないように　見えたけど<BR>絶夢が　いるからなぁ	It looked a lot like our world, but with Zetsumu in the picture, who knows?	text
 I22180	Rpg_Ep09	script.ifb	2:Map000_04	89	0xe77	19			data/vo_kiz_110.ahx		data
 I22181	Rpg_Ep09	script.ifb	2:Map000_04	90	0xe8c	41		dialogue	<SE0>そういうこと<BR>気を　ぬいちゃダメよ	Exactly. So don't you go letting your guard down.	text
 I22182	Rpg_Ep09	script.ifb	2:Map000_04	91	0xeb7	20			kizuna_tokuige_kaiwa		data
@@ -23096,7 +23096,7 @@ I23094	Rpg_Ep09	script.ifb	17:Map009_31	81	0x969f	6			playSE		data
 I23095	Rpg_Ep09	script.ifb	17:Map009_31	82	0x96a7	15			OBJ_PUT_EMOTION		data
 I23096	Rpg_Ep09	script.ifb	17:Map009_31	83	0x96b8	9			WAIT_TIME		data
 I23097	Rpg_Ep09	script.ifb	17:Map009_31	84	0x96c3	6			futeki		data
-I23098	Rpg_Ep09	script.ifb	17:Map009_31	85	0x96cb	81		dialogue	<SE0>俺の可愛い　頂の座　ヘカテーに<BR>汚い手で　それ以上<BR>触れないで　もらおう	I'll thank you to keep those dirty hands off my darling Supreme Throne, Hecate.	text
+I23098	Rpg_Ep09	script.ifb	17:Map009_31	85	0x96cb	81		dialogue	<SE0>俺の可愛い　頂の座　ヘカテーに<BR>汚い手で　それ以上<BR>触れないで　もらおう	I'll thank you to keep those dirty hands off my darling Hecate, the Supreme Throne.	text
 I23099	Rpg_Ep09	script.ifb	17:Map009_31	86	0x971e	10			vo_syu_009		data
 I23100	Rpg_Ep09	script.ifb	17:Map009_31	87	0x972a	61		dialogue	<SE0>千変　シュドナイ<BR>私は　あなたのものでは<BR>ありません	Thousand Changes, Sydonay. I do not belong to you.	text
 I23101	Rpg_Ep09	script.ifb	17:Map009_31	88	0x9769	10			vo_hek_003		data
@@ -23196,7 +23196,7 @@ I23194	Rpg_Ep09	script.ifb	18:Map016_10	69	0xa71d	20			suteiru_sinken_kaiwa		dat
 I23195	Rpg_Ep09	script.ifb	18:Map016_10	70	0xa733	19			data/vo_sut_018.ahx		data
 I23196	Rpg_Ep09	script.ifb	18:Map016_10	71	0xa748	65		dialogue	<SE0>次は　僕が出る<BR>アウレオルス<BR>キミにも　ジャマはさせない	I'll be going next. And I won't have you getting in my way either, Aureolus.	text
 I23197	Rpg_Ep09	script.ifb	18:Map016_10	72	0xa78b	19			data/vo_sut_019.ahx		data
-I23198	Rpg_Ep09	script.ifb	18:Map016_10	73	0xa7a0	49		dialogue	<SE0>１０万３０００冊の<BR>禁書目録は　僕のものだ	Index and her 103,000 volumes belong to me.	text
+I23198	Rpg_Ep09	script.ifb	18:Map016_10	73	0xa7a0	49		dialogue	<SE0>１０万３０００冊の<BR>禁書目録は　僕のものだ	Index is mine. All 103,000 volumes.	text
 I23199	Rpg_Ep09	script.ifb	18:Map016_10	74	0xa7d3	24			CHAPTER_TITLE_SELECT_RPG		data
 I23200	Rpg_Ep09	script.ifb	18:Map016_10	75	0xa7ed	14			funcMAP_CHANGE		data
 I23201	Rpg_Ep09	script.ifb	18:Map016_10	76	0xa7fd	17			MAPCHANGE_NONFADE		data
@@ -23462,7 +23462,7 @@ I23460	Rpg_Ep10	script.ifb	1:Map010_00	35	0x1ba5	11			CHAR_TALK_V		data
 I23461	Rpg_Ep10	script.ifb	1:Map010_00	36	0x1bb2	9			muhyoujou		data
 I23462	Rpg_Ep10	script.ifb	1:Map010_00	37	0x1bbd	27		dialogue	<SE0>絶夢の策略…　ですか？	Zetsumu's scheme... you say?	text
 I23463	Rpg_Ep10	script.ifb	1:Map010_00	38	0x1bda	10			vo_kin_052		data
-I23464	Rpg_Ep10	script.ifb	1:Map010_00	39	0x1be6	97		dialogue	<SE0>物語の主人公を　守るならともかく<BR>倒すべき敵を　守ることには<BR>行動への意欲が　生じにくい	Protecting a story's hero is one thing. It's hard to get motivated to protect its enemy.	text
+I23464	Rpg_Ep10	script.ifb	1:Map010_00	39	0x1be6	97		dialogue	<SE0>物語の主人公を　守るならともかく<BR>倒すべき敵を　守ることには<BR>行動への意欲が　生じにくい	Protecting a story's hero is one thing. Who'd want to save an enemy they're supposed to defeat?	text
 I23465	Rpg_Ep10	script.ifb	1:Map010_00	40	0x1c49	10			vo_sya_136		data
 I23466	Rpg_Ep10	script.ifb	1:Map010_00	41	0x1c55	7			odoroki		data
 I23467	Rpg_Ep10	script.ifb	1:Map010_00	42	0x1c5e	25		dialogue	<SE0>たしかに　そうですね	That's certainly true.	text
@@ -24153,7 +24153,7 @@ I24151	Rpg_Ep11	script.ifb	2:Map000_09	45	0x247e	103		dialogue	<SE0>平気さ！
 I24152	Rpg_Ep11	script.ifb	2:Map000_09	46	0x24e7	81		dialogue	<SE0>本当に悪いのは…<BR>オレが　許せないのは<BR>ああいうことを利用する　絶夢だよ	The one who's really bad... The one I can't forgive is Zetsumu, for using things like that.	text
 I24153	Rpg_Ep11	script.ifb	2:Map000_09	47	0x253a	65		dialogue	<SE0>最初は　シャナに<BR>巻き込まれただけって<BR>感じだったけどさ	At first it just felt like Shana had dragged me into all this, but...	text
 I24154	Rpg_Ep11	script.ifb	2:Map000_09	48	0x257d	47		dialogue	<SE0>オレも　絶夢と<BR>戦わなきゃって　思ったよ	Now I feel like I've got to fight Zetsumu, too.	text
-I24155	Rpg_Ep11	script.ifb	2:Map000_09	49	0x25ae	63		dialogue	<SE0>良かった<BR>やっぱり　%NAME%は<BR>そうでなくっちゃ…　ね！	I'm glad. That's the %NAME% I know... right?	text
+I24155	Rpg_Ep11	script.ifb	2:Map000_09	49	0x25ae	63		dialogue	<SE0>良かった<BR>やっぱり　%NAME%は<BR>そうでなくっちゃ…　ね！	I'm glad. Now that's the %NAME% I know!	text
 I24156	Rpg_Ep11	script.ifb	2:Map000_09	50	0x25ef	10			vo_kiz_134		data
 I24157	Rpg_Ep11	script.ifb	2:Map000_09	51	0x25fb	83		dialogue	<SE0>心配してくれたんだろ　ありがとな<BR>キズナの　そういうとこ<BR>オレ　大好きだぜ	You were worried about me, huh? Thanks. I love that about you, Kizuna.	text
 I24158	Rpg_Ep11	script.ifb	2:Map000_09	52	0x2650	15			OBJ_PUT_EMOTION		data
@@ -24600,7 +24600,7 @@ I24598	Rpg_Ep11	script.ifb	6:Map011_03	152	0x6c84	33		dialogue	<SE0>絶夢の誘
 I24599	Rpg_Ep11	script.ifb	6:Map011_03	153	0x6ca7	10			vo_sya_260		data
 I24600	Rpg_Ep11	script.ifb	6:Map011_03	154	0x6cb3	85		dialogue	<SE0>いいかいキノ　よ～く　お聞き<BR>ここで　私に負ければ<BR>絶夢の改ざんのおかげで…	Now listen up, Kino, and listen good. If you lose to me here, then thanks to Zetsumu's tampering...	text
 I24601	Rpg_Ep11	script.ifb	6:Map011_03	155	0x6d0a	10			vo_kis_007		data
-I24602	Rpg_Ep11	script.ifb	6:Map011_03	156	0x6d16	75		dialogue	<SE0>「あの男」は　助かるんだよ<BR>おまえを　助けてくれた<BR>あの男の命がね	..."that man" gets to live. The man who saved you, girl. It's his life we're talking about.	text
+I24602	Rpg_Ep11	script.ifb	6:Map011_03	156	0x6d16	75		dialogue	<SE0>「あの男」は　助かるんだよ<BR>おまえを　助けてくれた<BR>あの男の命がね	...the traveler gets to live. You'd be saving the man who saved you, girl.	text
 I24603	Rpg_Ep11	script.ifb	6:Map011_03	157	0x6d63	10			vo_kis_008		data
 I24604	Rpg_Ep11	script.ifb	6:Map011_03	158	0x6d6f	99		dialogue	<SE0>仮にも　師匠の姿を借りているなら<BR>ボクが　そういう脅しに<BR>のらないことは　ご存じでしょう？	If you're borrowing my Master's form, surely you know threats like that won't work on me?	text
 I24605	Rpg_Ep11	script.ifb	6:Map011_03	159	0x6dd4	10			vo_kin_061		data
@@ -24629,7 +24629,7 @@ I24627	Rpg_Ep11	script.ifb	6:Map011_03	181	0x704a	13			data/ev09.ahx		data
 I24628	Rpg_Ep11	script.ifb	6:Map011_03	182	0x7059	10			vo_kin_062		data
 I24629	Rpg_Ep11	script.ifb	6:Map011_03	183	0x7065	49		dialogue	<SE0>こんな精神的な　揺さぶり<BR>相手にしちゃダメ	She's just trying to shake you. Don't listen to her.	text
 I24630	Rpg_Ep11	script.ifb	6:Map011_03	184	0x7098	10			vo_sya_145		data
-I24631	Rpg_Ep11	script.ifb	6:Map011_03	185	0x70a4	43		dialogue	<SE0>ええ…　大丈夫です<BR>わかってますから	Right... I'm all right. I know.	text
+I24631	Rpg_Ep11	script.ifb	6:Map011_03	185	0x70a4	43		dialogue	<SE0>ええ…　大丈夫です<BR>わかってますから	Yes... I'm all right. I know.	text
 I24632	Rpg_Ep11	script.ifb	6:Map011_03	186	0x70d1	10			vo_kin_063		data
 I24633	Rpg_Ep11	script.ifb	6:Map011_03	187	0x70dd	29		dialogue	<SE0>ほら　続きが始まりますよ	Look, it's starting again.	text
 I24634	Rpg_Ep11	script.ifb	6:Map011_03	188	0x70fc	10			vo_har_037		data
@@ -26323,7 +26323,7 @@ I26321	Rpg_Ep13	script.ifb	11:Map000_04	52	0x35cd	19			openCharZukan_Force		data
 I26322	Rpg_Ep13	script.ifb	11:Map000_04	53	0x35e2	9			waitFrame		data
 I26323	Rpg_Ep13	script.ifb	11:Map000_04	54	0x35ed	9			CHAR_TALK		data
 I26324	Rpg_Ep13	script.ifb	11:Map000_04	55	0x35f8	6			sinken		data
-I26325	Rpg_Ep13	script.ifb	11:Map000_04	56	0x3600	81		dialogue	<SE0>つまり絶夢は　わざとみんなの<BR>動揺を誘う場面を<BR>改ざんし始めたってことね	So Zetsumu's started tampering with scenes on purpose, ones that'll shake everybody up.	text
+I26325	Rpg_Ep13	script.ifb	11:Map000_04	56	0x3600	81		dialogue	<SE0>つまり絶夢は　わざとみんなの<BR>動揺を誘う場面を<BR>改ざんし始めたってことね	So now Zetsumu's picking scenes to tamper with just to shake everyone up.	text
 I26326	Rpg_Ep13	script.ifb	11:Map000_04	57	0x3653	10			vo_kiz_156		data
 I26327	Rpg_Ep13	script.ifb	11:Map000_04	58	0x365f	11			CHAR_TALK_V		data
 I26328	Rpg_Ep13	script.ifb	11:Map000_04	59	0x366c	87		dialogue	<SE0>そう　大切な思い出や<BR>他人に　知られたくない場面と<BR>出くわすよう　仕向けるはず	Right. He'll steer us into precious memories, or scenes we don't want others to know about.	text
@@ -28135,7 +28135,7 @@ I28133	Rpg_Ep14	script.ifb	13:Map014_11	114	0x8bae	87		dialogue	<SE0>彼らの�
 I28134	Rpg_Ep14	script.ifb	13:Map014_11	115	0x8c07	10			vo_bug_003		data
 I28135	Rpg_Ep14	script.ifb	13:Map014_11	116	0x8c13	83		dialogue	<SE0>ぼくは　自動的なんだよ<BR>世界の異変を　察したときに<BR>浮かび上がってくるんだ	I'm automatic, you see. When I sense something wrong with the world, I come floating up.	text
 I28136	Rpg_Ep14	script.ifb	13:Map014_11	117	0x8c68	10			vo_bug_004		data
-I28137	Rpg_Ep14	script.ifb	13:Map014_11	118	0x8c74	53		dialogue	<SE0>だから　名を不気味な泡<BR>（ブギーポップ）という	And so my name is that of an eerie bubble: Boogiepop.	text
+I28137	Rpg_Ep14	script.ifb	13:Map014_11	118	0x8c74	53		dialogue	<SE0>だから　名を不気味な泡<BR>（ブギーポップ）という	That is why I'm called Boogiepop, the eerie bubble.	text
 I28138	Rpg_Ep14	script.ifb	13:Map014_11	119	0x8cab	10			vo_bug_005		data
 I28139	Rpg_Ep14	script.ifb	13:Map014_11	120	0x8cb7	12			OBJ_PRIORITY		data
 I28140	Rpg_Ep14	script.ifb	13:Map014_11	121	0x8cc5	4			show		data
@@ -28259,7 +28259,7 @@ I28257	Rpg_Ep15	script.ifb	0:Map000_04	108	0x883	19			data/vo_ara_061.ahx		data
 I28258	Rpg_Ep15	script.ifb	0:Map000_04	109	0x898	67		dialogue	<SE0>娘のいう通りだ<BR>おそらく　次は狩人と<BR>戦わねばならぬだろう	The girl is right. Next, we shall most likely have to fight the Hunter.	text
 I28259	Rpg_Ep15	script.ifb	0:Map000_04	110	0x8dd	14			alastor_normal		data
 I28260	Rpg_Ep15	script.ifb	0:Map000_04	111	0x8ed	43		dialogue	<SE0>狩人…<BR>フリアグネって　ヤツのことか	The Hunter... You mean that Friagne guy?	text
-I28261	Rpg_Ep15	script.ifb	0:Map000_04	112	0x91a	65		dialogue	<SE0>そういや<BR>まだ　本調子じゃないみたいなこと<BR>いってたよな	Come to think of it, he did say he wasn't back at full strength yet.	text
+I28261	Rpg_Ep15	script.ifb	0:Map000_04	112	0x91a	65		dialogue	<SE0>そういや<BR>まだ　本調子じゃないみたいなこと<BR>いってたよな	Oh yeah, Aureolus said Friagne wasn't back at full strength yet.	text
 I28262	Rpg_Ep15	script.ifb	0:Map000_04	113	0x95d	19			data/vo_ara_062.ahx		data
 I28263	Rpg_Ep15	script.ifb	0:Map000_04	114	0x972	93		dialogue	<SE0>それは　すなわち　次の戦いでは<BR>狩人フリアグネ　本来の力が<BR>発揮されると　いうことだ	Which means that in the coming battle, Friagne the Hunter will wield his true power.	text
 I28264	Rpg_Ep15	script.ifb	0:Map000_04	115	0x9d1	19			data/vo_kiz_171.ahx		data
@@ -28759,7 +28759,7 @@ I28757	Rpg_Ep15	script.ifb	4:Map015_03	98	0x79b6	46		dialogue	失われた喜び
 I28758	Rpg_Ep15	script.ifb	4:Map015_03	99	0x79e6	17			kino_sinken_kaiwa		data
 I28759	Rpg_Ep15	script.ifb	4:Map015_03	100	0x79f9	66		dialogue	ねえ　みんな<BR>そんなことより<BR>このエレベーター　使えそうだよ！	Hey, everybody! Never mind that, it looks like we can use this elevator!	text
 I28760	Rpg_Ep15	script.ifb	4:Map015_03	101	0x7a3d	32		dialogue	ああ　ホントだ<BR>使ってみようぜ	Oh yeah, you're right. Let's try it out.	text
-I28761	Rpg_Ep15	script.ifb	4:Map015_03	102	0x7a5f	90		dialogue	ご主人さま…　わたしの代わりに<BR>失われた…　喜び…が…<BR>あなたを　必ず　お守りします…	Master... In my place... the lost... joy... will always... protect you...	text
+I28761	Rpg_Ep15	script.ifb	4:Map015_03	102	0x7a5f	90		dialogue	ご主人さま…　わたしの代わりに<BR>失われた…　喜び…が…<BR>あなたを　必ず　お守りします…	Master... In my place... the lost... joy... will protect you... no matter what...	text
 I28762	Rpg_Ep15	script.ifb	4:Map015_03	103	0x7abb	31		dialogue	<SE0>美亜の尻尾を手に入れました	You got Mia's Tail!	text
 I28763	Rpg_Ep15	script.ifb	4:Map015_03	104	0x7adc	7			addCard		data
 I28764	Rpg_Ep15	script.ifb	4:Map015_03	105	0x7ae5	38		dialogue	<SE0>相馬 広香のお弁当を手に入れました	You got Hiroka Soma's Lunchbox!	text
@@ -30183,7 +30183,7 @@ I30181	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	128	0xe580	64		dialogue	あはは<BR>
 I30182	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	129	0xe5c2	20		dialogue	はい　ドクロちゃん！	Here you go, Dokuro-chan!	text
 I30183	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	130	0xe5d8	52		dialogue	ドクロちゃんは　桜くんから<BR>魂の石盤を　受け取った	Dokuro-chan received the Soul Tablet from Sakura-kun.	text
 I30184	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	131	0xe60e	84		dialogue	ゴメンね　ドクロちゃん<BR>もう僕　ドクロちゃんと<BR>遊んで　あげられそうにないんだ…	Sorry, Dokuro-chan. It looks like I can't play with you anymore...	text
-I30185	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	132	0xe664	60		dialogue	………………<BR>僕はドクロちゃんと　いられて<BR>毎日　楽し…	......... Dokuro-chan... I had so much fun with you... Every single da...	text
+I30185	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	132	0xe664	60		dialogue	………………<BR>僕はドクロちゃんと　いられて<BR>毎日　楽し…	......... Dokuro-chan... Every day I spent with you made me so hap...	text
 I30186	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	133	0xe6a2	12			OBJ_PRIORITY		data
 I30187	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	134	0xe6b0	13			OBJ_MOVE_DOWN		data
 I30188	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	135	0xe6bf	64		dialogue	爆弾使って　登場かよ<BR>おまえは　あいかわらず<BR>ムチャするな…	You used a bomb to get in here? You're as reckless as ever...	text
@@ -30191,7 +30191,7 @@ I30189	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	136	0xe701	34		dialogue	ほら　こ�
 I30190	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	137	0xe725	12		dialogue	い…　いや…	N-no...	text
 I30191	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	138	0xe733	15			OBJ_ANIME_FORCE		data
 I30192	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	139	0xe744	30		dialogue	いや！<BR>そんなの　いらない！	No! I don't want that thing!	text
-I30193	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	140	0xe764	82		dialogue	いらないって　いってるでしょ！<BR>だって　受け取ったら…<BR>受け取ったら　竜児も…	I said I don't want it! If I take it... if I take it, Ryuji, you'll...	text
+I30193	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	140	0xe764	82		dialogue	いらないって　いってるでしょ！<BR>だって　受け取ったら…<BR>受け取ったら　竜児も…	I said I don't want it! If I take it... if I take it, then you too, Ryuji...	text
 I30194	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	141	0xe7b8	80		dialogue	そう聞き分けのないこと　いうなよ<BR>おまえに　これを受け取って<BR>もらえないとさ	Don't be so stubborn. If you won't take this from me...	text
 I30195	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	142	0xe80a	86		dialogue	俺　この世界に　生まれてきた<BR>意味が　なくなっちまうんだぜ…<BR>なあ　大河　頼むよ…	Then there was no point in me being born into this world... Come on, Taiga. Please...	text
 I30196	Rpg_Ep16	script.ifb	14:MIRROR_EVENT	143	0xe862	42		dialogue	大河は　竜児から<BR>魂の石盤を　受け取った	Taiga received the Soul Tablet from Ryuji.	text
@@ -31069,9 +31069,9 @@ I31067	Rpg_Ep17	script.ifb	1:Map017_02	99	0x24da	19			syujinkou_emi_kaiwa		data
 I31068	Rpg_Ep17	script.ifb	1:Map017_02	100	0x24ef	46		dialogue	「バッカーノ！」の　物語の種を<BR>手に入れた！	You got the "Baccano!" Story Seed!	text
 I31069	Rpg_Ep17	script.ifb	1:Map017_02	101	0x251f	58		dialogue	もしかして<BR>消えちゃってたりしないよな…<BR>大丈夫かな？	It hasn't gone and disappeared on us, has it...? Is it okay?	text
 I31070	Rpg_Ep17	script.ifb	1:Map017_02	102	0x255b	22			syujinkou_komari_kaiwa		data
-I31071	Rpg_Ep17	script.ifb	1:Map017_02	103	0x2573	22		dialogue	俺　ちょっと見てきます	I'm gonna go take a quick look.	text
+I31071	Rpg_Ep17	script.ifb	1:Map017_02	103	0x2573	22		dialogue	俺　ちょっと見てきます	I'll just go take a quick look.	text
 I31072	Rpg_Ep17	script.ifb	1:Map017_02	104	0x258b	48		dialogue	あっ　野次馬は　よしなさい<BR>警察が来たら………	Ah, don't go rubbernecking. If the police come...	text
-I31073	Rpg_Ep17	script.ifb	1:Map017_02	105	0x25bd	40		dialogue	大丈夫ですよ<BR>そんなドジはしませんから	It's fine. I'm not dumb enough to slip up like that.	text
+I31073	Rpg_Ep17	script.ifb	1:Map017_02	105	0x25bd	40		dialogue	大丈夫ですよ<BR>そんなドジはしませんから	Don't worry. I won't slip up like that.	text
 I31074	Rpg_Ep17	script.ifb	1:Map017_02	106	0x25e7	72		dialogue	ああ　ああいうところは<BR>『儀式』の後には<BR>控えて欲しいものですね……	Ah... I do hope he'll curb that habit after the 'ceremony'...	text
 I31075	Rpg_Ep17	script.ifb	1:Map017_02	107	0x2631	9			evcg17_01		data
 I31076	Rpg_Ep17	script.ifb	1:Map017_02	108	0x263c	6			pictBG		data
@@ -42582,9 +42582,9 @@ I42580	System	script.ifb	16:GameData	242	0xdb8c	22		GameData	「灼眼のシャ�
 I42581	System	script.ifb	16:GameData	243	0xdba4	14		GameData	ようこの首飾り	Yoko's Necklace	text
 I42582	System	script.ifb	16:GameData	244	0xdbb4	62		GameData	改ざんを守った小説世界から一瞬で<BR>電撃学園へ戻ることができる	Instantly returns you to Dengeki Gakuen from a saved novel world.	text
 I42583	System	script.ifb	16:GameData	245	0xdbf4	12		GameData	バッカーノ！	Baccano!	text
-I42584	System	script.ifb	16:GameData	246	0xdc02	58		GameData	絶夢が改ざんした本<BR>バッカーノ！の世界へ行けるようになる	A book altered by Zetsumu. Opens the way to the world of Baccano!	text
+I42584	System	script.ifb	16:GameData	246	0xdc02	58		GameData	絶夢が改ざんした本<BR>バッカーノ！の世界へ行けるようになる	A book Zetsumu tampered with. Opens the way to the world of Baccano!	text
 I42585	System	script.ifb	16:GameData	247	0xdc3e	12		GameData	いぬかみっ！	Inukami!	text
-I42586	System	script.ifb	16:GameData	248	0xdc4c	58		GameData	絶夢が改ざんした本<BR>いぬかみっ！の世界へ行けるようになる	A book altered by Zetsumu. Opens the way to the world of Inukami!	text
+I42586	System	script.ifb	16:GameData	248	0xdc4c	58		GameData	絶夢が改ざんした本<BR>いぬかみっ！の世界へ行けるようになる	A book Zetsumu tampered with. Opens the way to the world of Inukami!	text
 I42587	System	script.ifb	16:GameData	249	0xdc88	16		GameData	ブルートザオガー	Blutsauger	text
 I42588	System	script.ifb	16:GameData	250	0xdc9a	62		GameData	%NAME%がシャナに手渡された武器<BR>とても重量のある大剣型の宝具	The weapon Shana gave %NAME%. A very heavy greatsword Treasure Tool.	text
 I42589	System	script.ifb	16:GameData	251	0xdcda	10		GameData	モデルガン	Model Gun	text
