@@ -9,9 +9,9 @@ All findings below are **verified** from ARM9 disassembly, full-ROM parsing acro
 
 ## 2. All Text Storage Formats & Ranges (**verified**)
 
-Every byte of Japanese text in the ROM lives in one of **4 locations**:
+The four known in-game string formats are below. The DS menu also has six UTF-16LE title fields in the banner. See [extraction.md](extraction.md) for the full slot inventory, including non-text entries.
 
-### A. `.ifb` Compiled Script Constant Pools (234 files, 791 classes, 42,893 pool entries, **8,977 JP strings**)
+### A. `.ifb` Compiled Script Constant Pools (234 files, 791 classes, 42,893 pool entries, **9,051 non-ASCII values**)
 - **Verified:** 234/234 `.ifb` files parsed with 0 errors and 0 JP runs in bytecode outside constant pools.
 - **Binary format (big-endian):**
   - `u16 BE`: `class_count`
@@ -23,8 +23,7 @@ Every byte of Japanese text in the ROM lives in one of **4 locations**:
     - Repeated `string_count` times: `u16 BE` `str_len`, `bytes[str_len]` (no NUL)
     - Remaining bytes up to `class_body_size`: fields, method descriptors, and bytecode referencing strings by **16-bit constant-pool index** (not byte offsets!).
 - **Pointer/relocation impact:** Resizing any string only requires updating its `u16 BE` `str_len` and its owning class's `u32 BE` `class_body_size`. No bytecode jump offsets or pointers break.
-- **Distribution by pack prefix (JP strings):**
-  - `Rpg_Ep*` (3,308), `Main_Debug` (2,353 — debug menu, check scope), `Chapter_Ep*` (1,102), `Rpg_Ep*_Area*` (1,016), `Rpg_Map_Map*` (353), `System` (291), `Main_Talk` (252 — **includes full ending staff roll**), `Main_Gakuen` (116), `Main_Menu` (76), `CardMenu` (47), `MiniGame` (34), `Battle` (14), `Main_Zukan` (10), `Main_Walk` (5).
+- **Display candidates:** 8,967 non-ASCII values including punctuation-only lines, plus 22 ASCII values. The credits in `Main_Talk` and the developer menu in `Main_Debug` are included.
 - **Important:** Many constant-pool strings are internal identifiers (class/method/variable names, filenames like `data/vo_kiz_001.ahx`, `no_gamen.iba`, `func_TALK_*`, animation labels like `muhyoujou`, `kintyo`, `musi`). Only player-visible text strings may be translated; identifiers must be preserved verbatim.
 
 ### B. `MOJI` `.bin` String Tables (597 files across 10 `.pack` archives, **11,532 total strings**, 0 errors)
@@ -57,7 +56,7 @@ Every byte of Japanese text in the ROM lives in one of **4 locations**:
   - `name.str`: 216 entries (battle skill/attack names; ID 0 = `なし`).
   - Remaining 8 `.str` files (`BG.str`, `Helper.str`, `All.str`, `BGM.str`, `CharHead.str`, `Init_All.str`, `result.str`, `Status.str`) are internal ASCII asset/animation ID tables (do NOT translate).
 
-### D. Hardcoded ARM9 `.rodata` Strings (`0x020b0798..0x020b08f5`, 16 strings)
+### D. Hardcoded ARM9 `.rodata` Strings (`0x020b0798..0x020b08f5`, 17 slots)
 - **Verified:** Exhaustive NUL-terminated Shift-JIS scan (including kanji-only) over ARM9 `.rodata` (`0x020aa000..0x020b1540`) + xref verification.
 - **Character name pointer table** (`0x020a16cc..0x020a16f4`, 11 pointers):
   - `0x020a16cc` → `0x020b07c8` `'%NAME%'`
@@ -78,23 +77,23 @@ Every byte of Japanese text in the ROM lives in one of **4 locations**:
   - `0x020b08c4` (6 B): `'%s<br>'` (proves battle results render via `NSC_Message`!)
   - `0x020b08cc` (16 B): `'を手に入れました'` (ref `0x020765e8`)
   - `0x020b08e0` (22 B): `'何も入手しませんでした'` (ref `0x020765ec`)
-- **Relocation:** Because all 16 strings are reached through 32-bit RAM pointers (`0x020a16cc..0x020a16f4` and `0x020765d8..0x020765ec`), any English string longer than its original slot can be cleanly relocated to the autoload hook block at `0x020f8760+`.
+- **Relocation:** The 17 slots have individual 32-bit RAM references. Retain `%NAME%` and `%s<br>` (ref `0x020765e4`). The other 15 can use the planned autoload block at `0x020f8760+` if needed.
 
 ## 3. Control Codes & Placeholders (**verified** — ARM9 disassembly + full corpus scan)
 
 ### `NSC_Message` tags (`.ifb`, `MOJI` non-novel, ARM9 battle results — `0x0205291c..0x02052b70`)
 | Tag | Case-insensitive | Effect | Corpus count |
 |---|---|---|---|
-| `<BR>` / `<br>` | Yes | Line break: aligns pixel cursor `r4+0x90` up to next multiple of 16, resets `x=0`, advances `y += 16` | 7,015 (`.ifb`) + 1,472 (`MOJI`) |
+| `<BR>` / `<br>` | Yes | Line break: aligns pixel cursor `r4+0x90` up to next multiple of 16, resets `x=0`, advances `y += 16` | 7,021 (`.ifb`) + 1,472 (`MOJI`) + 1 (ARM9) |
 | `<PR>` / `<pr>` | Yes | Page break / pause (`checkPRCommand`) | supported in engine |
-| `<C0>`..`<CF>` | Yes | Text palette color index (`0..15`, default `2`; `<C7>` yellow/highlight, `<C6>` red/accent) | 2,476 (`.ifb`) |
-| `<SE0>` / `<SE1>` | Yes | Text speech-blip SE off (`0`) / on (`1`) | 2,479 (`.ifb`) |
+| `<C0>`..`<CF>` | Yes | Text palette color index (`0..15`, default `2`; `<C7>` yellow/highlight, `<C6>` red/accent) | 2,503 (`.ifb`) |
+| `<SE0>` / `<SE1>` | Yes | Text speech-blip SE off (`0`) / on (`1`) | 2,520 (`.ifb`) |
 | `%NAME%` | Exact | Substituted by script engine with player-entered protagonist name | 81 (`.ifb`) + 3 (`MOJI`) + 1 (ARM9) |
 
 ### Novel Reader tags (`bunsyou1..7.bin` — `NSC_Image.hpp`, `0x02043d9c..0x02043ec8`)
 | Code | Effect | Corpus count |
 |---|---|---|
-| `<R1>base<R2>ruby<R3>` | Furigana/ruby annotation: draws `base` in `font15` (`15×15`) and centers `ruby` beside it in `font8_1` (`8×8`) | 1,808 triplets |
+| `<R1>base<R2>ruby<R3>` | Furigana/ruby annotation: draws `base` in `font15` (`15×15`) and centers `ruby` beside it in `font8_1` (`8×8`) | 1,811 starts, 1,808 separators and ends |
 | `\n` (any byte `<= 0x20`) | Column/line break (`sub r5, r5, #0x1a` = 26 px step); **warning:** raw ASCII space `0x20` triggers a line break in the unpatched novel renderer! | throughout `bunsyou1..7.bin` |
 
 ## 4. Fonts & Draw Routines (**verified**)

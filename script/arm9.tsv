@@ -1,0 +1,18 @@
+id	pack	member	owner	slot	offset	bytes	ref	box	jp	en	kind
+A00001		arm9.bin	name	9	0xb0798	4	0x20a16f0	battle-name	春香		text
+A00002		arm9.bin	name	4	0xb07a0	4	0x20a16dc	battle-name	大河		text
+A00003		arm9.bin	name	10	0xb07a8	4	0x20a16f4	battle-name	操緒		text
+A00004		arm9.bin	name	6	0xb07b0	4	0x20a16e4	battle-name	美琴		text
+A00005		arm9.bin	name	2	0xb07b8	4	0x20a16d4	battle-name	キノ		text
+A00006		arm9.bin	name	3	0xb07c0	6	0x20a16d8	battle-name	イリヤ		text
+A00007		arm9.bin	name	0	0xb07c8	6	0x20a16cc		%NAME%		data
+A00008		arm9.bin	name	1	0xb07d0	6	0x20a16d0	battle-name	シャナ		text
+A00009		arm9.bin	name	7	0xb07d8	8	0x20a16e8	battle-name	学園キノ		text
+A00010		arm9.bin	name	5	0xb07f0	12	0x20a16e0	battle-name	ドクロちゃん		text
+A00011		arm9.bin	name	8	0xb0800	12	0x20a16ec	battle-name	インデックス		text
+A00012		arm9.bin	result	0	0xb0878	22	0x20765d8	battle-result	はレベルアップしました		text
+A00013		arm9.bin	result	1	0xb0890	24	0x20765dc	battle-result	は新しい技を習得しました		text
+A00014		arm9.bin	result	2	0xb08ac	22	0x20765e0	battle-result	がレベルアップしました		text
+A00015		arm9.bin	result	3	0xb08c4	6	0x20765e4		%s<br>		data
+A00016		arm9.bin	result	4	0xb08cc	16	0x20765e8	battle-result	を手に入れました		text
+A00017		arm9.bin	result	5	0xb08e0	22	0x20765ec	battle-result	何も入手しませんでした		text

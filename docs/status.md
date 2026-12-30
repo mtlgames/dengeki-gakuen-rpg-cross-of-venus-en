@@ -2,13 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started (phase 3 Identity build done 2026-12-31). The current build is Japanese.
+- **Phase:** 5. Engine spike and marker build, not started (phase 4 Extract done 2026-12-31). The current build is Japanese.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), guard canary blocked, smoke boot route `tools/routes/boot.txt` reaches first dialogue (~2,100 frames).
   - Phase 1 (research and recon): full RE notes recorded in `docs/re/README.md`, `docs/re/rom_map.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
     - ARM9 (`759,192` B, uncompressed, no overlays, ITCM/DTCM autoloads, main arena-lo `0x020f8760` with 2 xrefs).
     - `.pack` archive format & custom LZSS (`0x01ffb024`) verified 100% (579/579 `.pack`, 12,820/12,820 entries decompressed with 0 errors).
-    - All 4 text containers mapped and verified: 234 `.ifb` constant-pool scripts (8,977 JP strings, incl. ending staff roll in `Main_Talk.pack` and leftover developer debug menu in `Main_Debug.pack`), 597 `MOJI` `.bin` tables (11,532 strings, incl. 7 short novels `bunsyou1..7.bin`, cards, items, skills, Zukan, and `mojitrans.bin`), 2 fixed-width battle `.str` tables (`btl_uni_ini.pack::{Item,name}.str`), and 16 ARM9 `.rodata` battle/result strings (`0x020b0798..0x020b08f5`).
+    - All 4 in-game text containers mapped. They include 234 `.ifb` scripts (staff roll in `Main_Talk.pack`, developer menu in `Main_Debug.pack`), 597 `MOJI` tables (7 novels, cards, items, skills, Zukan and `mojitrans.bin`), 2 fixed-width battle `.str` tables and 17 ARM9 battle/result slots.
     - Encoding & fonts verified: standard Shift-JIS (CP932) + native 1-byte half-width ASCII (`6 px`, all 94 printable ASCII glyphs already in `data/newfont.bin` 12×12 1bpp column-major) in `NSC_Message`; tags `<BR>`, `<PR>`, `<C0..F>`, `<SE0/1>`, `%NAME%`. Light novel vertical reader (`font15_1/2.bin`, `font8_1.bin`, `<R1>/<R2>/<R3>`) draws onto `page_l/r.ebp` (`0x02043c80`).
     - All 3 custom graphics formats (`.ebp`, `.bpg`/`BPG1`, `.iba`) cracked and pixel-verified; complete graphics-text survey recorded in `docs/re/graphics.md` (incl. duplicate copies across packs and 20 `.mods` FMVs).
   - Phase 2 (debug tool): full cold-boot warp library, save editor, string viewer, and FMV check verified (`scene_states.py regen` 62/62 ok in ~52s, 0 duplicate proof shots).
@@ -17,7 +17,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/msgview.lua`: hooks `NSC_Message::changeMessage` (`0x02052264`, `--debugger`), injects arbitrary hex-encoded strings via a reusable `StringPool` slot, logs `TEXT <id>`, captures PNGs, and auto-rewinds savestate for unlimited strings per cold boot.
     - FMV playback (`VoiceDebugTest`): `opening.mods`, `ending.mods`, and `warp01.mods` inspected and documented in `docs/re/graphics.md` (no spoken dialogue lines; `warp*.mods` have baked-in zooming JP title/keyword tunnels).
   - Phase 3 (identity build): `python -X utf8 tools/build.py --identity` rebuilt 579 packs and recompressed all 12,820 entries, including 234 IFB scripts, 597 MOJI tables and both battle text tables. NitroFS rebuild matched all 134,217,728 bytes (SHA-1 `fd947cdb785bd793379babed47a8196d8a6c4d5c`, 22.8 s). Cold-boot smoke passed through name entry to Kizuna's first dialogue (`work/qa/smoke/final.png`). Keep this target independent of translation edits.
-- **Next:** phase 4 (Extract). Use `tools/pack.py` and `tools/text_formats.py` for the packed text, plus the ARM9 strings in `docs/re/text.md`. Build the table codec and script files, distinguish identifiers from visible text, and prove byte roundtrips and full range coverage. Phase 3 treats string values as bytes and leaves ARM9 intact.
+  - Phase 4 (extract): `python -X utf8 tools/extract.py --check` passed. 54,918 slots in five `script/*.tsv` files roundtrip through `tbl/jp.tbl` and `tbl/banner.tbl` (1,113,691 payload bytes). The scan of 15,243 blocks found no unexplained kana or name hits. See `docs/re/extraction.md` for row keys, protected fields and control codes.
+- **Next:** phase 5. Keep `--identity` independent. Build a marker target from the original ROM using the slot readers and `tools/text_formats.py`. Respect `kind=data`, including Japanese effect and card keys. Verify provisional box groups and exclusions in-game, measure pixel widths with cold-boot shots and pass the skill's `boxes.py` gate before translation. Plan the horizontal novel renderer, name/password grid and ARM9 relocations. Handle the separate DS banner CRC when editing titles.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`) is not checked, since this ran unattended; scripted input works.
