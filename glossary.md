@@ -1,26 +1,178 @@
 # Glossary - Dengeki Gakuen RPG: Cross of Venus
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+Every card, attack, item, book title and name plate has its fixed English in `script/names.txt` (`JP = English`):
+look a name up there before inventing one.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: kept, hyphenated (Name-san). Name order: Western (given name first).
-- Romanisation source: official English names where they exist, else an earlier fan patch, else Hepburn without macrons.
+- Honorifics: kept, hyphenated (Yuuto-san, Dokuro-chan, Shizu-sama). 先生 -sensei, 先輩 -senpai. Name order: Western.
+- Romanisation: official English names where they exist (Touma Kamijou, Sydonay, Stiyl), else Hepburn without macrons.
 - Credits: English.
-- Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
+- Abbreviations: full names and terms everywhere.
+- Book titles: the official English title; without one, a translated title (names.txt).
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ or … -> ..., ！？ -> !?, ～ -> ~, ―― -> --
+- Spaces inside a Japanese line are only word breaks. Ignore them.
+- 伊里野 is a surname: Iriya. Shana always uses full names (伊里野加奈 = Kana Iriya).
+
+Tables below are enforced by `tools/batches.py check`. Separate alternate forms with `/`.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| キズナ | Kizuna | | Kizuna Kasugai, the hero's childhood friend | |
+| 春日井 | Kasugai | | | |
+| 絶夢 | Zetsumu | | the enemy | Zetsumo |
+| シャナ | Shana | | | |
+| 悠二 | Yuji | | Yuji Sakai | Yuuji |
+| アラストール | Alastor | | the voice in Shana's pendant | |
+| マージョリー | Margery | | Margery Daw | Marjorie |
+| マルコシアス | Marchosias | | the voice in Margery's book | |
+| フリアグネ | Friagne | | | |
+| マリアンヌ | Marianne | | Friagne's doll | |
+| シュドナイ | Sydonay | | | Shudonai |
+| ヘカテー | Hecate | | | |
+| ラミー | Lamies | | | Lamy, Lamie |
+| 伊里野 | Iriya | | Kana Iriya | Irino, Iria |
+| 加奈 | Kana | | | |
+| 浅羽 | Asaba | | Naoyuki Asaba | |
+| 水前寺 | Suizenji | | Kunihiro Suizenji | |
+| 榎本 | Enomoto | | | |
+| キノ | Kino | | | |
+| エルメス | Hermes | | Kino's talking motorrad | |
+| シズ | Shizu | | | |
+| 陸 | Riku | | Shizu's talking dog | |
+| インデックス | Index | | | |
+| 上条 | Kamijou | | Touma Kamijou | Kamijo |
+| 当麻 | Touma | | | Toma |
+| とうま | Touma | | Index's way of saying it | Toma |
+| 美琴 | Mikoto | | Mikoto Misaka | |
+| 御坂 | Misaka | | | |
+| 小萌 | Komoe | | Komoe Tsukuyomi, a teacher | |
+| ステイル | Stiyl | | Stiyl Magnus | Steil |
+| 神裂 | Kanzaki | | Kaori Kanzaki | |
+| アウレオルス | Aureolus | | Aureolus Izzard | |
+| 一方通行 | Accelerator / one-way | | | |
+| アクセラレータ | Accelerator | | | |
+| アレイスター | Aleister | | Aleister Crowley | |
+| 黄泉川 | Yomikawa | | Aiho Yomikawa, Anti-Skill | |
+| 春香 | Haruka | | Haruka Nogizaka | |
+| 乃木坂 | Nogizaka | | | |
+| 裕人 | Yuuto | | Yuuto Ayase | Yuto |
+| 美夏 | Mika | | Haruka's little sister | |
+| 葉月 | Hazuki | | head maid | |
+| ドクロちゃん | Dokuro-chan | | Dokuro Mitsukai | |
+| ドクロ | Dokuro | | | |
+| 桜くん | Sakura-kun | | Sakura Kusakabe, a boy | |
+| サバトちゃん | Sabato-chan | | Sabato Mihashigo | |
+| サバト | Sabato | | | |
+| 大河 | Taiga | | Taiga Aisaka | |
+| 逢坂 | Aisaka | | | |
+| 竜児 | Ryuji | | Ryuji Takasu | Ryuuji |
+| 高須 | Takasu | | | |
+| 実乃梨 | Minori | | Minori Kushieda | |
+| 櫛枝 | Kushieda | | | |
+| 北村 | Kitamura | | Yusaku Kitamura | |
+| 祐作 | Yusaku | | | |
+| 泰子 | Yasuko | | Ryuji's mother | |
+| 操緒 | Misao | | Misao Minakami, a ghost | |
+| 水無神 | Minakami | | | |
+| 智春 | Tomoharu | | Tomoharu Natsume | |
+| 嵩月 | Takatsuki | | Kanade Takatsuki | |
+| 朱浬 | Shuri | | Shuri Kurosaki | |
+| 黒崎 | Kurosaki | | | |
+| 佐伯 | Saeki | | Reishiro Saeki | |
+| 玲士朗 | Reishiro | | | |
+| 哀音 | Aine | | | |
+| 翡翠 | Hisui | | | |
+| ブギーポップ | Boogiepop | | | |
+| ホロ | Holo | | wolf goddess | Horo |
+| ロレンス | Lawrence | | | |
+| フィーロ | Firo | | Firo Prochainezo | |
+| セラード | Szilard | | Szilard Quates | |
+| エニス | Ennis | | | |
+| マイザー | Maiza | | | |
+| ようこ | Yoko | | | |
+| 啓太 | Keita | | Keita Kawahira | |
+| 川平 | Kawahira | | | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 電撃学園 | Dengeki Gakuen | | the hero's school | |
+| 園原中学校 | Sonohara Middle School / Sonohara Middle | | | |
+| 学園都市 | Academy City | | | |
+| 第七学区 | District 7 | | | |
+| 第六学区 | District 6 | | | |
+| コロシアム | Colosseum | | | |
+| 白城学園高校 | Hakujo High School / Hakujo High | | | |
+| 聖ゲルニカ学園 | Saint Guernica Academy | | | |
+| ルルネルグ | Lulunerg | | | |
+| 鳴桜邸 | Meiou Manor | | password メイオウテイ = Meiou Manor | |
+| 御崎市 | Misaki City | | | |
+| 依田デパート | Yoda Department Store / Yoda Dept. Store | | | |
+| 大人の国 | Land of Adults | | | |
+| 乃木坂邸 | Nogizaka Manor | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| エンターテイナー | Entertainer / Entertainers | | people whose stories create worlds | |
+| 物語の種 | Story Seed / Seed of the Story | | | |
+| 魂の石盤 | Soul Tablet / Soul Tablets | | | |
+| 魔法陣 | magic circle | | | |
+| 電撃カード | Dengeki Card | | | |
+| コアカード | Core Card | | | |
+| ユニットカード | Unit Card | | | |
+| アビリティカード | Ability Card | | | |
+| 闘属性 | Fight attribute / Fight-attribute / Fight Attribute | | 闘 Fight, 恋 Love, 知 Mind, 無 Neutral | |
+| 恋属性 | Love attribute / Love-attribute / Love Attribute | | | |
+| 知属性 | Mind attribute / Mind-attribute / Mind Attribute | | | |
+| 無属性 | Neutral attribute / Neutral-attribute / Neutral Attribute | | | |
+| チェインアタック | Chain Attack | | | |
+| チェインバースト | Chain Burst | | | |
+| 電撃文庫図鑑 | Dengeki Bunko Encyclopedia | | | |
+| フレイムヘイズ | Flame Haze | | plural Flame Hazes | |
+| 炎髪灼眼の討ち手 | Flame-Haired Burning-Eyed Hunter | | Shana's title | |
+| 弔詞の詠み手 | Chanter of Elegies | | Margery's title | |
+| 天壌の劫火 | Flame of Heaven | | Alastor's title | |
+| 紅世の徒 | Crimson Denizen / Denizen | | also 徒 alone | |
+| 紅世の王 | Crimson Lord | | | |
+| 紅世 | Crimson | | the Crimson Realm | |
+| 封絶 | Fuzetsu | | | |
+| 自在法 | Unrestricted Method | | | |
+| 自在式 | Unrestricted Formula | | | |
+| 宝具 | Treasure Tool | | | |
+| 存在の力 | Power of Existence | | | |
+| ミステス | Mystes | | | |
+| トーチ | Torch / Torches | | | |
+| 燐子 | Rinne | | | |
+| 贄殿遮那 | Nietono no Shana | | Shana's sword | |
+| 零時迷子 | Reiji Maigo | | | |
+| ブルートザオガー | Blutsauger | | the hero's sword | |
+| 魔術師 | sorcerer / sorcerers | | | mage, wizard, magician |
+| 魔術 | magic / magical / sorcery / sorcerer / spell | | | |
+| 魔導書 | grimoire / grimoires | | | |
+| 幻想殺し | Imagine Breaker | | | |
+| 歩く教会 | Walking Church | | | |
+| 必要悪の教会 | Necessarius | | | |
+| 超電磁砲 | Railgun | | | |
+| 警備員 | Anti-Skill / guard / security | | Academy City only | |
+| 魔女狩りの王 | Innocentius | | | |
+| 禁書目録 | Index | | | |
+| パースエイダー | persuader / persuaders | | a gun, in Kino's world | |
+| モトラド | motorrad | | a motorcycle, in Kino's world | |
+| エスカリボルグ | Excalibolg | | Dokuro's spiked bat | |
+| 手乗りタイガー | Palmtop Tiger | | | |
+| 機巧魔神 | Asura Machina | | read アスラ・マキーナ | |
+| アスラ・マキーナ | Asura Machina | | | |
+| ベリアル・ドール | Belial Doll | | | |
+| 演操者 | Handler | | read ハンドラー | |
+| 射影体 | projection | | Misao's state | |
+| 白銀の星屑 | Silver Stardust | | Haruka's nickname, read ニュイ・エトワーレ | |
+| ブラックマンタ | Black Manta | | Iriya's fighter | |
+| 旭日祭 | Kyokujitsu Festival | | Sonohara's school festival | |
+| 防空壕 | air-raid shelter / shelter | | | |
 
 ## Decisions from earlier batches

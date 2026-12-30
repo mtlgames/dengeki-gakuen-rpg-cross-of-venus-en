@@ -74,17 +74,36 @@ def identity(jobs=4):
     return image
 
 
+def english():
+    """script/*.tsv into the retail cart. Rows with no English yet stay Japanese; the reader needs English pages."""
+    from english import insert, rows
+    from entext import NOVEL, encode, group
+    values, left = {}, 0
+    for row in rows():
+        box = group(row) if row["kind"] != "data" else None
+        if not box:
+            continue
+        if row["en"]:
+            values[row["id"]] = encode(row, row["en"], box)
+        elif box == NOVEL:
+            values[row["id"]] = b"(not translated yet)"
+        left += not row["en"] and box != "debug"
+    print(f"{len(values)} English rows, {left} still Japanese")
+    return insert(values, horizontal=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--identity", action="store_true",
-                        help="unpack and repack the Japanese game, requiring exact equality (current default)")
+                        help="unpack and repack the Japanese game instead, requiring exact equality")
     parser.add_argument("--jobs", type=int, default=4, help="parallel pack workers")
     args = parser.parse_args()
     start = time.monotonic()
-    image = identity(args.jobs)
-    OUTPUT.parent.mkdir(exist_ok=True)
-    OUTPUT.write_bytes(image)
-    print(f"{OUTPUT.relative_to(ROOT)} identical, {len(image)} bytes, "
+    image = identity(args.jobs) if args.identity else english()
+    output = ROOT / "build/identity.nds" if args.identity else OUTPUT
+    output.parent.mkdir(exist_ok=True)
+    output.write_bytes(image)
+    print(f"{output.relative_to(ROOT)} {'identical, ' if args.identity else ''}{len(image)} bytes, "
           f"SHA-1 {hashlib.sha1(image).hexdigest()} ({time.monotonic()-start:.1f}s)")
 
 
