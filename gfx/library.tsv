@@ -222,4 +222,4 @@ MiniGame/mg01_01.iba	0	37,57,49,14	#006b31	library_feltright	Turns Left	30,58,56
 MiniGame/mg01_01.iba	0	69,83,25,12	#006b31	library_felt	Turns	61,84,40,12
 MiniGame/mg01_01.iba	0	164,83,25,12	#006b31	library_felt	Coins	156,84,40,12
 MiniGame/mg02_01.iba	0	69,83,25,12	#006b31	library_felt	Coins	61,84,40,12
-MiniGame/mg02_01.iba	0	169,83,14,12	#006b31	library_felt	Bet	156,84,40,12
+MiniGame/mg02_01.iba	0	169,83,14,12	#006b31	library_felt	Payout	152,84,48,12

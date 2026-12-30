@@ -78,7 +78,7 @@ Tables below are enforced by `tools/batches.py check`. Separate alternate forms 
 | 泰子 | Yasuko | | Ryuji's mother | |
 | 操緒 | Misao | | Misao Minakami, a ghost | |
 | 水無神 | Minakami | | | |
-| 智春 | Tomoharu | | Tomoharu Natsume | |
+| 智春 | Tomoharu / Tomo | | Tomoharu Natsume. "Tomo" only where the text gives the reading トモ (Misao) | |
 | 嵩月 | Takatsuki | | Kanade Takatsuki | |
 | 朱浬 | Shuri | | Shuri Kurosaki | |
 | 黒崎 | Kurosaki | | | |
@@ -103,7 +103,7 @@ Tables below are enforced by `tools/batches.py check`. Separate alternate forms 
 | 電撃学園 | Dengeki Gakuen | | the hero's school | |
 | 園原中学校 | Sonohara Middle School / Sonohara Middle | | | |
 | 学園都市 | Academy City | | | |
-| 第七学区 | District 7 | | | |
+| 第七学区 | District 7 / Academy City Sewers | | the sewers' name leaves the district out | |
 | 第六学区 | District 6 | | | |
 | コロシアム | Colosseum | | | |
 | 白城学園高校 | Hakujo High School / Hakujo High | | | |
@@ -111,9 +111,13 @@ Tables below are enforced by `tools/batches.py check`. Separate alternate forms 
 | ルルネルグ | Lulunerg | | | |
 | 鳴桜邸 | Meiou Manor | | the password メイオウテイ is Meioutei | |
 | 御崎市 | Misaki City | | | |
-| 依田デパート | Yoda Department Store / Yoda Dept. Store | | | |
+| 依田デパート | Yoda Department Store | | | |
 | 大人の国 | Land of Adults | | | |
 | 乃木坂邸 | Nogizaka Manor | | | |
+| 封獄聖堂 | Sealed Cathedral | | Lulunerg, map banner of chapter 5 | |
+| 墓石の広間 | Tomb Hall | | Zetsumu's castle | |
+| 墓標の丘 | Tomb Hill | | Zetsumu's castle | |
+| 外次元 | Beyond Space and Time | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -174,6 +178,7 @@ Tables below are enforced by `tools/batches.py check`. Separate alternate forms 
 | ブラックマンタ | Black Manta | | Iriya's fighter | |
 | 旭日祭 | Kyokujitsu Festival | | Sonohara's school festival | |
 | 防空壕 | air-raid shelter / shelter | | | |
+| 科學部入部届 | Science Club Enrollment Form | | a picture in the encyclopedia | |
 | 屍拾い | Corpse Collector | | Lamies | |
 | 仮装舞踏会 | Bal Masque | | read バル・マスケ | |
 | 三柱臣 | Trinity | | read トリニティ | |

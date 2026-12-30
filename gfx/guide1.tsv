@@ -52,6 +52,13 @@ Main_Gakuen_Sub/mn28_05_1.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	The Y
 Main_Gakuen_Sub/mn28_05_2.iba	0	34,9,150,13	flat	guide1_head	5. Special Moves	38,8,160,15
 Main_Gakuen_Sub/mn28_05_2.iba	0	36,37,23,8	rows	guide1_mini	Special Moves	31,36,34,10
 Main_Gakuen_Sub/mn28_05_2.iba	0	183,47,31,11	flat	guide1_inset	EP Cost	182,47,33,11
+Main_Gakuen_Sub/mn28_05_2.iba	0	43,53,22,5	#181000	guide1_thumbc	Dengeki	40,52,28,7
+Main_Gakuen_Sub/mn28_05_2.iba	0	59,62,10,4	flat	guide1_thumbdark	Move Name	48,61,32,6
+Main_Gakuen_Sub/mn28_05_2.iba	0	102,62,13,4	flat	guide1_thumbdark	EP Cost	101,61,17,6
+Main_Gakuen_Sub/mn28_05_2.iba	0	38,68,42,5	#100800	guide1_thumb	Helm Splitter	38,67,48,7
+Main_Gakuen_Sub/mn28_05_2.iba	0	38,75,42,5	#100800	guide1_thumb	Imagine Break	38,73,48,7
+Main_Gakuen_Sub/mn28_05_2.iba	0	38,81,42,5	#100800	guide1_thumb	Sanpaku Glare	38,80,48,7
+Main_Gakuen_Sub/mn28_05_2.iba	0	32,96,72,8	flat	guide1_thumb	A special move that swings the sword\ndown with brute force.	33,95,88,13
 Main_Gakuen_Sub/mn28_05_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
 Main_Gakuen_Sub/mn28_05_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Special Moves level up the more you\nuse them, becoming more powerful.	28,132,216,28
 Main_Gakuen_Sub/mn28_06_1.iba	0	34,9,150,13	flat	guide1_head	6. Switching	38,8,160,15
@@ -61,9 +68,13 @@ Main_Gakuen_Sub/mn28_06_2.iba	0	34,9,150,13	flat	guide1_head	6. Switching	38,8,1
 Main_Gakuen_Sub/mn28_06_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
 Main_Gakuen_Sub/mn28_06_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	While waiting in reserve, HP and EP\nslowly recover on their own.	28,132,216,28
 Main_Gakuen_Sub/mn28_06_3.iba	0	34,9,150,13	flat	guide1_head	6. Switching	38,8,160,15
+Main_Gakuen_Sub/mn28_06_3.iba	0	58,66,20,5	#181000	guide1_thumbc	Index	48,65,40,7
+Main_Gakuen_Sub/mn28_06_3.iba	0	181,67,19,4	#181000	guide1_thumbc	Haruka Nogizaka	160,66,60,6
 Main_Gakuen_Sub/mn28_06_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
 Main_Gakuen_Sub/mn28_06_3.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Switch Helpers with the L Button or\nR Button. Waiting Helpers also\nslowly recover EP on their own.	28,132,216,43
 Main_Gakuen_Sub/mn28_06_4.iba	0	34,9,150,13	flat	guide1_head	6. Switching	38,8,160,15
+Main_Gakuen_Sub/mn28_06_4.iba	0	58,66,20,5	#181000	guide1_thumbc	Index	48,65,40,7
+Main_Gakuen_Sub/mn28_06_4.iba	0	181,67,19,4	#181000	guide1_thumbc	Haruka Nogizaka	160,66,60,6
 Main_Gakuen_Sub/mn28_06_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
 Main_Gakuen_Sub/mn28_06_4.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Switching Helpers also changes the\ndeck on the lower screen, letting\nyou use different kinds of cards.	28,132,216,43
 Main_Gakuen_Sub/mn28_07_1.iba	0	34,9,150,13	flat	guide1_head	7. Chain Attack	38,8,160,15

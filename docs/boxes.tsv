@@ -15,7 +15,7 @@ quote	px	1	work/qa/marker/buy/f000680.png	1 2 One ASCII opener before a selected
 confirm	px	18	work/qa/marker/boot/f001610.png	1 I09644 Name check reserves the opener and five double-width letters.
 purchase	stored	28	work/qa/marker/buy/f000680.png	2 I08747 One closing quote beside the item then a new line above Yes and No.
 input	none	36	work/qa/marker/states/name_entry.png	1 I09614 Centred x20..236 above the typed name.
-slot	px	30	work/qa/marker/states/save_screen.png	1 I09820 x40..220 beside the slot number. Allow for the level column on a used save.
+slot	px	35	work/qa/marker/states/save_screen.png	1 I09820 x40..250, a line of its own under name and level.
 slot-prefix	none	8	work/qa/marker/load/final.png	1 I09864 Centred slot label followed by a one-digit slot number.
 slot-action	none	22	work/qa/marker/load/final.png	1 I09865 Same row after the slot number. 31 combined cells.
 notice	px	32	work/qa/marker/states/card_menu.png	3 I00264 x20..212. Also cap smaller question boxes at 32, reserve a row for buttons.
@@ -37,7 +37,7 @@ card-join	px	12	work/qa/marker/growth/final.png	2 I00335 Up to 8 after card name
 card-points	px	16	work/qa/marker/growth/final.png	1 I00336 After 12 cells of label and 2 of points.
 card-confirm	none	30	work/qa/marker/growth/f000980.png	1 I00329 x38..218 over buttons in the lower inset.
 filter	none	22	work/qa/marker/stock2/final.png	1 I00376 x60..192 before the filter panel edge at x200.
-novel	stored	38	work/qa/marker/states/novel_reader.png	13 M06745 x14..242, y6..186, 14 px pitch. One LF-delimited page per MOJI slot.
+novel	px	29	work/qa/marker/states/novel_reader.png	16 M06745 sideways page: lines run down from y9 to y182, the first at x232..243, 14 px pitch to the left. One LF-delimited page per MOJI slot. English has its own renderer, so Japanese widths do not compare; batches.py lint holds the 29.
 books	px	31	work/qa/marker/book/f000770.png	1 M00018 x33..219 before the encyclopedia scrollbar.
 CharacterList	none	31	work/qa/marker/charlist/f000620.png	1 M00880 x36..222 between the pointer and scrollbar.
 CardList	px	22	work/qa/marker/cards/f000580.png	1 M10948 x20..152 before price. Also x36..168 in growth before the points.

@@ -7,13 +7,13 @@ Main_Menu_Sub/mn04_base.iba	0	100,62,58,14	flat	pill	New Game	89,61,80,16
 Main_Menu_Sub/mn04_base.iba	0	100,94,58,14	flat	pill	Load	89,93,80,16
 Main_Menu_Sub/mn04_base.iba	0	100,126,58,14	flat	pill	Settings	89,125,80,16
 Main_Menu/mn05_00l.iba	0	28,4,52,18	rows	title	Load	16,4,74,18
-Main_Menu/mn05_00l.iba	0	201,9,32,15	flat	pill	Delete	196,9,40,15
-Main_Menu/mn05_00l.iba	0	43,32,28,14	#dead31	header	Name	42,31,30,15
-Main_Menu/mn05_00l.iba	0	63,65,39,14	#dead31	mainmenu_goldsmall	Play Time	63,64,41,16
-Main_Menu/mn05_00l.iba	0	43,86,28,14	#dead31	header	Name	42,85,30,15
-Main_Menu/mn05_00l.iba	0	63,119,39,14	#dead31	mainmenu_goldsmall	Play Time	63,118,41,16
-Main_Menu/mn05_00l.iba	0	43,140,28,14	#dead31	header	Name	42,139,30,15
-Main_Menu/mn05_00l.iba	0	63,173,39,14	#dead31	mainmenu_goldsmall	Play Time	63,172,41,16
+Main_Menu/mn05_00l.iba	0	201,9,32,15	flat	pill	Delete	201,9,34,15
+Main_Menu/mn05_00l.iba	0	43,32,28,14	#dead31	header	Name	43,31,27,15
+Main_Menu/mn05_00l.iba	0	63,65,39,14	#dead31	mainmenu_playtime	Play Time	62,64,40,16
+Main_Menu/mn05_00l.iba	0	43,86,28,14	#dead31	header	Name	43,85,27,15
+Main_Menu/mn05_00l.iba	0	63,119,39,14	#dead31	mainmenu_playtime	Play Time	62,118,40,16
+Main_Menu/mn05_00l.iba	0	43,140,28,14	#dead31	header	Name	43,139,27,15
+Main_Menu/mn05_00l.iba	0	63,173,39,14	#dead31	mainmenu_playtime	Play Time	62,172,40,16
 Main_Menu/mn05_00s.iba	0	28,4,52,18	rows	title	Save	18,4,70,18
 Main_Menu/mn11_01.iba	*	12,2,75,18	rows	button	Consumables	13,2,76,18
 Main_Menu/mn11_02.iba	*	31,2,40,18	rows	button	Key Items	8,2,88,18

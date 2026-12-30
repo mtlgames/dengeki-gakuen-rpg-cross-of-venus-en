@@ -7,3 +7,6 @@ guide1_count	FiraSansCondensed-Bold.ttf	12	#181000	-	c	0.8	12	0
 guide1_caption	FiraSansCondensed-Bold.ttf	12	#736b5a	-	c	0.8	12	0
 guide1_mini	FiraSansCondensed-Bold.ttf	8	#ffffff	-	c	0.7	8	0
 guide1_inset	FiraSansCondensed-Bold.ttf	11	#181000	-	c	0.8	11	0
+guide1_thumb	FiraSansExtraCondensed-Bold.ttf	7	#f7f7f7	-	l	0.6	6	0
+guide1_thumbc	FiraSansExtraCondensed-Bold.ttf	7	#f7f7f7	-	c	0.6	6	0
+guide1_thumbdark	FiraSansExtraCondensed-Bold.ttf	6	#4a3908	-	c	0.6	6	0

@@ -37,7 +37,7 @@ def test_occupied_cells():
     with pytest.raises(ValueError):
         marker.measure("dialogue", "A\nB\n" + "x"*35, limits)
     with pytest.raises(ValueError):
-        marker.measure("novel", "a\n"*13 + "b", limits)
+        marker.measure("novel", "a\n"*16 + "b", limits)
     with pytest.raises(ValueError):
         marker.measure("purchase", '">', limits)
 

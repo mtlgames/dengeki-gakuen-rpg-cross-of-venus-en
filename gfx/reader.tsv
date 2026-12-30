@@ -32,9 +32,3 @@ Main_Gakuen/mn26_sousa2.iba	0	232,12,23,154	tile:0,0,8,8	reader_guidetitle	Short
 Main_Gakuen/mn26_sousa2.iba	0	44,8,14,181	tile:0,0,8,8	reader_guide	D-Pad (Up/Down): Move cursor	44,10,14,178
 Main_Gakuen/mn26_sousa2.iba	0	26,8,14,181	tile:0,0,8,8	reader_guide	D-Pad (Right): OK	26,10,14,178
 Main_Gakuen/mn26_sousa2.iba	0	8,8,14,181	tile:0,0,8,8	reader_guide	D-Pad (Left): Cancel	8,10,14,178
-Main_Gakuen/mn26_03_01.iba	0	0,0,1,1	keep		
-Main_Gakuen/mn26_04_00.iba	0	0,0,1,1	keep		
-Main_Gakuen/mn26_04_01.iba	0	0,0,1,1	keep		
-Main_Gakuen_Sub2/mn26_03_02_on.iba	0	0,0,1,1	keep		
-Main_Gakuen_Sub2/mn26_03_02_on.iba	1	0,0,1,1	keep		
-Main_Gakuen/page_l.ebp	0	0,0,1,1	keep		

@@ -125,3 +125,20 @@ All 20 `.mods` files are 256×192 Mobiclip (`MODS`) videos with embedded audio (
 - `data/opening.mods` (5.87 MB, 2,140 frames @ 20 fps = **107.0s**, 24 kHz audio) — anime/gameplay promotional OP with vocal theme song. **No spoken dialogue lines** and no burned-in lyrics/credits; gameplay montage clips contain brief small Japanese battle UI/skill labels (`ボム`, `連打ち`, etc.) and the game logo (`電撃学園RPG Cross of Venus`).
 - `data/ending.mods` (996 KB, 780 frames @ 30 fps = **26.0s**, 16.384 kHz audio) — animated open light novel flipping through character portrait illustrations (Shana, Misao, Taiga, Dokuro, Haruka, Index, Kino, Iriya, Kizuna, Protagonist) and closing cover art. **No readable Japanese text and no spoken dialogue.**
 - `data/warp01.mods`..`data/warp15.mods`, `data/warp17_bk/ik/ok.mods` (18 files, 160 frames @ 20 fps = **8.0s** each, 16 kHz audio) — blue light-tunnel world-warp transitions when entering each novel world. **No spoken dialogue**, but zooming **Japanese keyword phrases and novel titles** are baked into the video frames (e.g. `warp01.mods`: `夏休み最後の夜`, `園原市立園原中学校`, `夜のプール`, `第三種接近遭遇`, `イリヤの空 UFOの夏`). Re-encoding `.mods` requires a proprietary Mobiclip encoder; flagged as a non-blocking note in `docs/status.md` (default: keep original `.mods` FMVs unless the owner requests re-encoding/subtitling).
+
+---
+
+## 4. Redraws
+
+`gfx/survey.tsv` is the list the build and the checks use: one row per picture with `redraw` (and its group) or `kept`
+(and the reason). It replaces the tables of section 2 where they differ. Pictures the first survey missed: festival
+boards and school signs on the maps (`Rpg_Map_Map001`, `Rpg_Map_Map009`), the letter floor of `map06_01_down`, the
+science club form (`evcg07_02`, `evcg07_03`), the small screens inside the tutorial pages, the attribute words of
+`teki_zoku*` and the plates of the bookshelf.
+
+- `gfx/<group>.tsv`: picture, frames, area, how to clear it, style, text, box. `gfx/styles*.tsv`: font, size, colours,
+  outline, alignment, narrowest letter width, line pitch, turn.
+- `python -X utf8 tools/redraw.py check [--group G]` fails on a survey row without a recipe, text that doesn't fit, more
+  colours than the picture has, or a picture that grew.
+- `python -X utf8 tools/redraw.py sheet REGEX --group G --zoom 3 --out FILE` shows the original beside the new picture.
+- `python -X utf8 tools/gfx.py` decodes and re-encodes all 9,613 pictures of the cart and compares them.

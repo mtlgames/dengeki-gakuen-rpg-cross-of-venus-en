@@ -10,6 +10,7 @@ from struct import pack_into, unpack_from
 import sys
 
 from ifb_asm import END, NAMES, Op, Patch, push, read, simple, write
+import reader
 
 PAGES = (("ABCDEFG HIJKLMN",
           "OPQRSTU VWXYZ  ",
@@ -160,6 +161,7 @@ SCRIPTS = {
     "Menu_Waza": {"main": plate(0xB2, 0xC6)},
     "PersonParamSub": {"PersonParamSub": plate(0x119, 0x12D)},
     "GameData": {"GameData": game_data},
+    "Gakuen_Tanpen": reader.METHODS,
 }
 
 
@@ -281,7 +283,7 @@ def main():
     rom = NintendoDSRom(SOURCE.read_bytes())
     patch_arm(bytearray(rom.arm9))
     seen = []
-    for stem in ("Main_Menu", "Main_Walk", "Main_System", "System"):
+    for stem in ("Main_Menu", "Main_Walk", "Main_System", "System", "Main_Gakuen"):
         for name, block in unpack_archive(rom.getFileByName(f"data/{stem}.pack")):
             for cls in fmt.read_ifb(block) if name.endswith(".ifb") else ():
                 if patch_class(cls):

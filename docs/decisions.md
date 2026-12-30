@@ -16,3 +16,22 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | `codex` through the skill's `review_agent.py` (harness setting; it wins over any other entry here). |
 | D9 | 2026-12-31 | Publishing | - | No GitHub release and no change to the repo's visibility: the run ends at a built and verified release zip. |
 | D10 | 2026-12-31 | Phase handoff | local checkpoint or push | The unattended harness explicitly requests a commit and push to main at the phase boundary. D9 remains in force. |
+
+## Defaults chosen while translating
+
+Nobody was there to ask, so these are the project's own choices. The owner can overrule any of them.
+
+| # | Date | Question | Choice and reason |
+|---|---|---|---|
+| T1 | 2026-12-31 | Name and password entry | English keyboard, ABC and QWERTY pages. Names up to 8 letters, passwords up to 13; the case typed doesn't matter for passwords. A Japanese save loads with the hero named "Dengeki", since its name has no English letters. |
+| T2 | 2026-12-31 | Kana and kanji puzzles | Rebuilt so they can be solved in English: chapter 5 levers spell Excalibolg (Ex, c, a, li, bo, l, g), the chapter 6 floor letters spell PALMTOP, chapter 7 passwords are Meioutei, Asura Machina and Belial Doll, the chapter 9 stone reads GUTS. |
+| T3 | 2026-12-31 | Short story reader | The DS stays held sideways, as the menus and controls of the reader are drawn. The left page comes first, right on the D-pad turns forward and the scroll bar runs left to right (Japanese books go the other way). 29 letters by 16 lines a page. |
+| T4 | 2026-12-31 | Title logo | "Cross of Venus" was already English. The small Japanese line above it reads DENGEKI GAKUEN RPG; the katakana reading below it is gone. |
+| T5 | 2026-12-31 | Book titles | Official English titles where one was published, otherwise translated. Pictures of the Japanese books and the cards made from their covers stay as printed. |
+| T6 | 2026-12-31 | Attribute icons | N, F, L, M for Neutral, Fight, Love, Mind: the icons are 16 pixels wide, and the menus spell the words out. |
+| T7 | 2026-12-31 | Encyclopedia tabs | The Japanese order stays (it is the order in the data), so the tabs read A, Ka, Sa, Ta, Na, Ha, Ma, Ya, Ra, Wa. |
+| T8 | 2026-12-31 | Chapter cards | "Chapter N" with the English title. The foreign readings printed over two titles (Nuit Étoile, Asura Machina) are dropped from the cards. |
+| T9 | 2026-12-31 | Recipes, not art | Redrawn pictures are described in `gfx/*.tsv` and drawn on the player's own ROM by the build, so the repo holds no game art. |
+| T10 | 2026-12-31 | Dokuro-chan's coarser jokes | The joke stays, in the milder of two possible wordings where school-age characters are the target. |
+| T11 | 2026-12-31 | Developer menu (`Main_Debug.pack`) | Not translated: no player can open it. |
+| T12 | 2026-12-31 | Word-tunnel videos (`warp*.mods`) | Stay Japanese for now: no free encoder for the format. Listed in `docs/status.md` for the owner. |

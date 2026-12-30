@@ -11,3 +11,11 @@ Short notes on rough edges encountered while running `translate-retro-game` work
 - **`references/platform-nds.md`** Check the order of crt0 operations. CX9J clears static BSS after copying autoloads. Raising the BSS end to match the new arena low erases the payload.
 - **`references/pipeline.md`** Thousands of full-length debug markers with the same byte sum delay CX9J's StringPool loader past scripted inputs. Vary both fill and length and keep a full-width sample on screen.
 - **`references/emulator-qa.md`** A translated pool can lose a bucket used by a debug warp. The transient short-story selector needs an allocated bucket at sum(bytes) modulo 1024 = 896. Combat result shots also need selection by visible ID because the frame varies.
+
+- **`references/graphics.md` §Edit:** a picture of mirrored tiles (H flip in the quad list) can be drawn a pixel off by the 3D hardware. Compare redraws in the emulator, not only in the decoder.
+- **`references/graphics.md`:** first surveys miss text inside pictures of screens (tutorial pages) and on map backgrounds. Sweep maps in crops at zoom 2, not at half size.
+- **`references/graphics.md`:** keep redraws as recipes (area, style, text) that the build applies to the player's ROM. No art in git, a style change is one line, and a check can read the English.
+- **`scripts/emu.py` (DeSmuME):** touch input never reaches this game, on the original ROM too. Use the D-pad in routes and warps.
+- **`references/platform-nds.md`:** a reader for a DS held sideways needs more than turned text: page order, turning keys and the scroll bar follow the Japanese right-to-left book and live in the script bytecode, not in the ARM9.
+- **`scripts/review_agent.py` with codex:** 31 batch reviews and 33 story reviews ran 6 at a time without trouble. Ask for a machine-readable `### Fixes` block (id, weight, new text) and apply it with a script; about 1 in 60 fixes breaks a width or glossary rule.
+- **`scripts/hooks/guard_bash.py`:** `python -X utf8 - <<'E'` with any backslash escape is blocked, and an empty heredoc opens the interactive prompt of Python 3.14, which waits for ever in a background shell.

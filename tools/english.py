@@ -70,10 +70,11 @@ def novel(arm, rom):
     for ch in range(33, 127):
         at = (ch + 0x213) * 18
         bits = int.from_bytes(src[at:at+9], "little")
-        for y in range(12):
-            for x in (0, 2, 4):
-                pair = bits >> (12*x+y)
-                dest[pos] = 0xcc - (1 if pair & 1 else 0) - (16 if pair & 4096 else 0)
+        # turned a quarter clockwise: 12 wide, 6 high, the letter's top on the right
+        for x in range(6):
+            for y in range(11, 0, -2):
+                pair = bits >> (12*x + y-1)
+                dest[pos] = 0xcc - (pair >> 1 & 1) - 16*(pair & 1)
                 pos += 1
     rom.setFileByName("data/font15_1.bin", dest)
 

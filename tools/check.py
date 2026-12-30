@@ -36,9 +36,7 @@ def main():
     if failed:
         print("failed:", ", ".join(failed))
         return 1
-    # lint also fails rows with no English, so commits during the translation use the plain check.
-    drafting = any((ROOT / "work/tl").glob("b*.tsv")) and not (ROOT / "work/tl/done").exists()
-    for tool, extra in (("lint.py", []), ("batches.py", ["check" if drafting else "lint"])):
+    for tool, extra in (("lint.py", []), ("batches.py", ["lint"])):
         path = ROOT / "tools" / tool
         if path.exists() and (tool != "batches.py" or (ROOT / "work" / "tl").exists() or (ROOT / "script").exists()):
             rc = subprocess.call(PY + [str(path)] + extra, cwd=ROOT, stdin=subprocess.DEVNULL)

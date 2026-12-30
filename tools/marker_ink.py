@@ -24,7 +24,12 @@ def masks(path):
     return [[row[::stride].translate(table) for row in scan] for table in tables]
 
 
-def locate(font, path, text):
+def upright(scan):
+    """A shot of the story reader as the player sees it, with the DS held sideways."""
+    return [bytes(row[x] for row in scan) for x in range(255, -1, -1)]
+
+
+def locate(font, path, text, turned=False):
     columns = []
     for c in text:
         at = 0 if c == " " else (ord(c) + 0x213)*18
@@ -33,6 +38,8 @@ def locate(font, path, text):
     lines = [bytes((col >> y) & 1 for col in columns) for y in range(12)]
     key = max(range(12), key=lambda i: sum(lines[i]))
     for scan in masks(path):
+        if turned:
+            scan = upright(scan)
         for y in range(len(scan)-11):
             x = scan[y+key].find(lines[key])
             while x >= 0:
@@ -68,7 +75,7 @@ def check(boxes):
         group, _, _, shot, note = line.split("\t")
         code = note.split()[1]
         label = f"[{code}]" if len(code) == 6 else code
-        if not locate(font, shot, label):
+        if not locate(font, shot, label, group == "novel"):
             missing.append(group + " " + label)
     for i in range(0, 96, 32):
         if not locate(font, WORK / "probes/m0001_ascii.png", ASCII[i:i+32]):
