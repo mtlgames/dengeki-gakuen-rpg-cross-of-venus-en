@@ -13,4 +13,4 @@ Addresses are for the clean Japanese dump (`DENGEKI-RPG` / `CX9J`, SHA-1 in `rom
 |---|---|---|
 | [rom_map.md](rom_map.md) | Prior work, NDS header, ARM9/autoload/free space, NitroFS inventory, `.pack` archive & LZSS compression, `Main_Debug.pack` | verified |
 | [text.md](text.md) | Text containers (`.ifb`, `MOJI` `.bin`, `.str`, ARM9 `.rodata`), encoding, control codes, `newfont.bin` & `NSC_Message`, novel vertical reader (`font15`/`font8`), name entry | verified |
-| [graphics.md](graphics.md) | `.ebp`, `.bpg` (`BPG1`), `.iba` formats, complete graphics-text survey, duplicate assets, `.mods` FMVs | verified (FMV speech/text pending Phase 2 warp) |
+| [graphics.md](graphics.md) | `.ebp`, `.bpg` (`BPG1`), `.iba` formats, complete graphics-text survey, duplicate assets, `.mods` FMVs | verified |

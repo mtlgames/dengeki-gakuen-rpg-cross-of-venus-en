@@ -7,7 +7,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`    (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dengeki_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Doctor:   `python -X utf8 tools/doctor_check.py` (setup check; smokes the original dump)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dengeki_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 tools/skill.py emu.py build/dengeki_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom rom/dengeki.nds --warp tools/debug/warp.lua --out work/states --jobs 4 --sav-cases "work/saves/*.dsv" --sav-route "900 -;6 a;140 -;6 down;30 -;6 a;140 -;6 a;60 -;6 left;30 -;6 a;180 -;6 a;160 -" --sav-flag 0x0005=0x01`
+- Msgview:  `python -X utf8 tools/skill.py emu.py rom/dengeki.nds --out work/qa/msgview --script tools/debug/msgview.lua --debugger --var "STRINGS_FILE='<tsv>'" --frames 4000` (save editor: `tools/debug/save.py`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - New clone: `git config core.hooksPath tools/hooks`

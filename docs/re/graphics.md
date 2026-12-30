@@ -120,8 +120,8 @@ Scope ruling (**Decision D5**): Translate all graphics text (titles, menus, bann
 
 ---
 
-## 3. Mobiclip FMVs (`.mods`, 20 files — **header verified**, audio/visual content pending Phase 2 warp)
-All 20 `.mods` files are 256×192 Mobiclip (`MODS`) videos with embedded audio (`acodec = 0x20003`):
-- `data/opening.mods` (5.87 MB, 2,140 frames @ 20 fps = **107.0s**, 24 kHz audio) — anime OP; check in Phase 2/8 for song lyrics, credits, or spoken lines.
-- `data/ending.mods` (996 KB, 780 frames @ 30 fps = **26.0s**, 16.384 kHz audio) — ending movie; check in Phase 2/8 for drawn JP text or spoken lines.
-- `data/warp01.mods`..`data/warp15.mods`, `data/warp17_bk/ik/ok.mods` (18 files, 160 frames @ 20 fps = **8.0s** each, 16 kHz audio) — world-warp transitions when entering each novel world; check in Phase 2/8 whether they contain Japanese title logos or voiced lines.
+## 3. Mobiclip FMVs (`.mods`, 20 files — **verified** via `VoiceDebugTest` in-emulator playback)
+All 20 `.mods` files are 256×192 Mobiclip (`MODS`) videos with embedded audio (`acodec = 0x20003`), inspected in Phase 2 by playing them in-game via `DebugMenu` -> `VoiceDebugTest` (`Y` button):
+- `data/opening.mods` (5.87 MB, 2,140 frames @ 20 fps = **107.0s**, 24 kHz audio) — anime/gameplay promotional OP with vocal theme song. **No spoken dialogue lines** and no burned-in lyrics/credits; gameplay montage clips contain brief small Japanese battle UI/skill labels (`ボム`, `連打ち`, etc.) and the game logo (`電撃学園RPG Cross of Venus`).
+- `data/ending.mods` (996 KB, 780 frames @ 30 fps = **26.0s**, 16.384 kHz audio) — animated open light novel flipping through character portrait illustrations (Shana, Misao, Taiga, Dokuro, Haruka, Index, Kino, Iriya, Kizuna, Protagonist) and closing cover art. **No readable Japanese text and no spoken dialogue.**
+- `data/warp01.mods`..`data/warp15.mods`, `data/warp17_bk/ik/ok.mods` (18 files, 160 frames @ 20 fps = **8.0s** each, 16 kHz audio) — blue light-tunnel world-warp transitions when entering each novel world. **No spoken dialogue**, but zooming **Japanese keyword phrases and novel titles** are baked into the video frames (e.g. `warp01.mods`: `夏休み最後の夜`, `園原市立園原中学校`, `夜のプール`, `第三種接近遭遇`, `イリヤの空 UFOの夏`). Re-encoding `.mods` requires a proprietary Mobiclip encoder; flagged as a non-blocking note in `docs/status.md` (default: keep original `.mods` FMVs unless the owner requests re-encoding/subtitling).
