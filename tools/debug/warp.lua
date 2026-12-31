@@ -10,6 +10,7 @@
 --   GOD=1   Keep party HP/EP topped up in GameData
 --   NOENC=1 Disable random battles (m_GD_Debug_BattleSwitch = 0)
 --   FAST=1  Fast message speed (m_GD_Message_Speed = 2) + max money/coins
+--   PLAYER={c1,..,c8}  the player's name as keyboard codes, set at the warp (name plates: status, party, skills)
 --
 -- SCENE_FLAG / SCENE_VAL (passed by scene_states.py regen):
 --   0x0001 = active GameData.scene_GetCurrentSystem() 16-bit string hash == SCENE_VAL
@@ -496,6 +497,12 @@ L.on_frame(function(n)
       if sc.setup then sc.setup(fields) end
       if PARTY then
         set_gd_int(fields, 36, 0x7ff)
+      end
+      if PLAYER then
+        local aid = gd_int(fields, 27) -- m_GD_PlayerNameCode
+        local aptr = hptr(ADDR_ARR_TABLE + aid * 4)
+        if aptr == 0 or u32(ADDR_ARR_LEN + aid * 4) < #PLAYER then error("warp.lua: no name array") end
+        for i, code in ipairs(PLAYER) do set_gd_int(aptr, i - 1, code) end
       end
       local ok, err = set_scene_stack(fields, sc.boot, sc.ev or sc.boot, sc.ev_int)
       if not ok then error("warp.lua: set_scene_stack(" .. sc.boot .. ") failed: " .. tostring(err)) end

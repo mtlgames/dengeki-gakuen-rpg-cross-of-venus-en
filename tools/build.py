@@ -74,9 +74,9 @@ def identity(jobs=4):
     return image
 
 
-def english():
-    """script/*.tsv into the retail cart. Rows with no English yet stay Japanese; the reader needs English pages."""
-    from english import insert, rows
+def english_values():
+    """({id: the bytes the build stores}, rows still Japanese). The reader needs English pages."""
+    from english import rows
     from entext import NOVEL, encode, group
     values, left = {}, 0
     for row in rows():
@@ -88,6 +88,13 @@ def english():
         elif box == NOVEL:
             values[row["id"]] = b"(not translated yet)"
         left += not row["en"] and box != "debug"
+    return values, left
+
+
+def english():
+    """script/*.tsv into the retail cart. Rows with no English yet stay Japanese."""
+    from english import insert
+    values, left = english_values()
     print(f"{len(values)} English rows, {left} still Japanese")
     return insert(values, horizontal=True, pictures=True)
 

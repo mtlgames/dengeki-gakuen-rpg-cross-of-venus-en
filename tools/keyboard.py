@@ -163,6 +163,8 @@ SCRIPTS = {
     "GameData": {"GameData": game_data},
     "Gakuen_Tanpen": reader.METHODS,
 }
+# The pack members that hold those classes. The build rewrites each one, with or without text rows in it.
+MEMBERS = tuple((stem, "script.ifb") for stem in ("Main_Gakuen", "Main_Menu", "Main_System", "Main_Walk", "System"))
 
 
 def patch_class(cls):
@@ -236,20 +238,52 @@ FINISH = """
     strbeq r2, [r1, #2]
     b #0x{:x}
 """
+# writeSyujinkou's copy of one glyph into the plate (64x16, 4bpp, rows of 32 bytes), 7 pixels wide at pixel r4: eight
+# 8-pixel cells would fill the plate, and the panel's frame hides its first three columns. r2 = the glyph's first row,
+# r7 = its column in moji.ebp, r0 = the plate's row, r3 = 0. A clear pixel becomes colour 1, the plate's background.
+PLATE_LOOP = """
+    mov r8, r0
+row:
+    add sb, r2, r3
+    add sb, r7, sb, lsl #7
+    add sl, r8, r3, lsl #5
+    mov r1, #0
+pixel:
+    ldrb fp, [sb, r1, lsr #1]
+    tst r1, #1
+    movne fp, fp, lsr #4
+    ands fp, fp, #0xf
+    moveq fp, #1
+    add ip, r4, r1
+    ldrb lr, [sl, ip, lsr #1]
+    tst ip, #1
+    andeq lr, lr, #0xf0
+    orreq lr, lr, fp
+    andne lr, lr, #0x0f
+    orrne lr, lr, fp, lsl #4
+    strb lr, [sl, ip, lsr #1]
+    add r1, r1, #1
+    cmp r1, #7
+    blt pixel
+    add r3, r3, #1
+    cmp r3, #12
+    blt row
+"""
+# (first instruction, end, original first word, code)
+PLATE = (0x02044444, 0x020444A4, 0xE0808004, PLATE_LOOP)
 # (address, original word, new instruction). The first three raise the argument counts the natives are registered with;
-# the rest is writeSyujinkou: 8 letters of 8 pixels instead of 5 of 12, counted by the byte.
+# the rest is writeSyujinkou: 8 letters of 7 pixels instead of 5 of 12, counted by the byte.
 WORDS = [
     (0x0203D134, 0xE3A03005, "mov r3, #8"),
     (0x0203D160, 0xE1A03001, "mov r3, #13"),
     (0x0203A448, 0xE3A03006, "mov r3, #9"),
-    (0x02044370, 0xE3A0200C, "mov r2, #8"),
+    (0x02044370, 0xE3A0200C, "mov r2, #7"),
     (0x02044374, 0xE591102C, "ldr r1, [r1, #0x44]"),
     (0x0204437C, 0xE0811FA1, "mov r0, r0"),
     (0x02044380, 0xE1A010C1, "mov r0, r0"),
     (0x02044388, 0xE3510005, "cmp r1, #8"),
     (0x0204438C, 0xC3A01005, "movgt r1, #8"),
-    (0x0204448C, 0xE3510006, "cmp r1, #4"),
-    (0x020444B4, 0xE2844006, "add r4, r4, #4"),
+    (0x020444B4, 0xE2844006, "add r4, r4, #7"),  # now the letter's pixel, not its byte
 ]
 BASE = 0x02000000
 # (first free instruction, literal load of the buffer to keep, end of the room, text loop)
@@ -264,6 +298,11 @@ def patch_arm(arm):
         if unpack_from("<I", arm, at - BASE)[0] != old:
             raise ValueError(f"{at:#x} is {unpack_from('<I', arm, at - BASE)[0]:#x}")
         arm[at-BASE:at-BASE+4] = asm(new, at)
+    start, end, old, loop = PLATE
+    code = asm(loop, start)
+    if unpack_from("<I", arm, start - BASE)[0] != old or len(code) != end - start:
+        raise ValueError(f"name plate loop moved from {start:#x}, or does not fit")
+    arm[start-BASE:end-BASE] = code
     for start, load, end, loop in LOOPS:
         if unpack_from("<II", arm, start - BASE)[0] != 0xE3A03000 or unpack_from("<I", arm, load - BASE)[0] >> 12 != 0xE59F1:
             raise ValueError(f"transMoji moved from {start:#x}")
@@ -283,15 +322,15 @@ def main():
     rom = NintendoDSRom(SOURCE.read_bytes())
     patch_arm(bytearray(rom.arm9))
     seen = []
-    for stem in ("Main_Menu", "Main_Walk", "Main_System", "System", "Main_Gakuen"):
+    for stem, member in MEMBERS:
         for name, block in unpack_archive(rom.getFileByName(f"data/{stem}.pack")):
-            for cls in fmt.read_ifb(block) if name.endswith(".ifb") else ():
+            for cls in fmt.read_ifb(block) if name == member else ():
                 if patch_class(cls):
                     read(cls.code)
                     seen.append(cls.name.decode())
     if sorted(seen) != sorted(SCRIPTS):
         raise ValueError(f"patched {seen}")
-    print(f"keyboard: {len(set(LETTERS))-1} letters, {len(seen)} scripts and {len(WORDS)+len(LOOPS)} code places fit")
+    print(f"keyboard: {len(set(LETTERS))-1} letters, {len(seen)} scripts and {len(WORDS)+len(LOOPS)+1} code places fit")
 
 
 if __name__ == "__main__":

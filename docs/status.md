@@ -17,7 +17,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Opening movie: 11 special-move plates, the logo line, the club form and the attribute badges in English (`tools/opening.py`, `gfx/video/opening.tsv`).
     - Names drawn into pictures and videos are compared with the script by `tools/labels.py`, part of `translation_check.py`.
   - Phase 6, third review: card logos and art damaged by the cover takeover are fixed (all 125 cards looked at beside the originals).
-  - Phase 7 (insert, fit, check): proof is `python -X utf8 tools/insert_check.py` (tests, translation check, build, a file-by-file comparison with the dump, `docs/polish.md`). `docs/polish.md` is fully ticked.
+  - Phase 7 (insert, fit, check): proof is `python -X utf8 tools/insert_check.py` (tests, translation check, build, the cart against the dump down to strings, bytecode and `arm9` ranges, `docs/polish.md`). `docs/polish.md` is fully ticked.
+  - Phase 7 review fixes (C1, I1): the `PersonParamSub` name-plate patch now reaches the cart, and the plate draws 8 letters 7 px apart so the panel frame hides none (seen on the party, status and special moves screens with `--var "PLAYER={...}"` on the warp). The check fails on a missed patch, a stray `arm9` or bytecode byte, or a missing write.
 - **Next:** phase 8, the QA tour: a manifest of contact sheets from cold-boot warps, verdicts by codex (`review_agent.py`), `inkbox.py`, stress saves, `textcover.py`; set its `check` in `docs/status.json`.
 - **To look at in phase 8** (not checked in the emulator yet):
   - all 59 warp scenes load on the English build and were looked at once, small (`work/qa/en_states/`); the full tour with verdicts is still to come;

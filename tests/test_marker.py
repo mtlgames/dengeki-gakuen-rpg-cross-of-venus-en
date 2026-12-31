@@ -8,6 +8,7 @@ from ndspy import _common
 
 sys.path.append(str(Path(__file__).resolve().parents[1] / "tools"))
 import english
+import insert_check
 import marker
 import text_formats as fmt
 
@@ -57,12 +58,27 @@ def test_nested_edits_preserve_ids_and_code():
     cls = fmt.ScriptClass(b"Talk", [b"key", b"message", b"resource"], b"\x01\x02")
     block = fmt.write_ifb([cls, cls])
     row = {"id": "I00001", "owner": "1:Talk", "slot": "1"}
-    a, b = fmt.read_ifb(english.member(block, [(row, b"longer than before")]))
+    a, b = fmt.read_ifb(english.member(block, [(row, b"longer than before")], []))
     assert a == cls and b.code == cls.code
     assert b.strings == [b"key", b"longer than before", b"resource"]
     data = fmt.write_moji([b"a", b"b", b"c"])
     edits = [({"id": "M00001", "slot": "0"}, b"new value")]
-    assert fmt.read_moji(english.member(data, edits)) == [b"new value", b"b", b"c"]
+    assert fmt.read_moji(english.member(data, edits, [])) == [b"new value", b"b", b"c"]
+
+
+def test_cart_check_fails_stray_and_missing_writes():
+    cls = lambda name, code, text=b"jp": fmt.ScriptClass(name, [b"key", text], code)
+    old = fmt.write_ifb([cls(b"Talk", b"\x01"), cls(b"PersonParamSub", b"\x02")])
+    check = lambda talk, plate, edits={(0, 1): b"en"}: insert_check.member_stray(
+        "m", "script.ifb", old, fmt.write_ifb([talk, plate]), edits, False)
+    talk, plate = cls(b"Talk", b"\x01", b"en"), cls(b"PersonParamSub", b"\x03")
+    assert not check(talk, plate)
+    assert check(cls(b"Talk", b"\x09", b"en"), plate)  # bytecode of a class no patch owns
+    assert check(talk, cls(b"PersonParamSub", b"\x02"))  # a patch that was not applied
+    assert check(cls(b"Talk", b"\x01"), plate)  # a row that was not put in
+    assert check(talk, plate, {})  # a string with no row
+    assert insert_check.member_stray("m", "a.iba", b"a", b"b", {}, False)
+    assert insert_check.member_stray("m", "a.iba", b"a", b"a", {}, True)
 
 
 def test_autoload_keeps_bss_clear_below_payload():
