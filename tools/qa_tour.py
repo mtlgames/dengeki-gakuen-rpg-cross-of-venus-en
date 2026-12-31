@@ -206,12 +206,12 @@ def build_jobs(is_en: bool) -> list[dict]:
 
     add("card_menu_stock", scene="card_menu", frames=1450,
         vars_=["CARDS=1"],
-        extra=STOCK + "100 -;4 y;90 -;4 b;60 -;4 down;60 -;4 down;80 -",
-        shots=[850, 1380], cols=1, sheet_zoom=2)
+        extra=STOCK + "140 -;4 y;90 -;4 b;60 -;4 down;60 -;4 down;80 -",
+        shots=[890, 1420], cols=1, sheet_zoom=2)
 
     add("shop_item", scene="shop_item", frames=1250,
         extra="90 -;6 a;100 -;6 a;80 -;6 a;90 -;6 b;60 -;6 b;60 -;6 down;30 -;6 a;100 -",
-        shots=[580, 680, 770, 1140], cols=2)
+        shots=[580, 770, 1140], cols=1, sheet_zoom=2)
 
     add("shop_card", scene="shop_card", frames=1450,
         extra="90 -;6 a;100 -;6 a;80 -;6 a;80 -;6 b;60 -;6 b;60 -;6 down;30 -;6 a;90 -;6 b;60 -;6 down;30 -;6 a;90 -",
@@ -242,7 +242,7 @@ def build_jobs(is_en: bool) -> list[dict]:
             "6 up;60 -;"               # back to menu
             "6 right;40 -;6 right;40 -;6 a;80 -"  # Close Book -> Yes/No confirm!
         ),
-        shots=[170, 270, 380, 520, 650, 920, 1280], cols=4)
+        shots=[170, 380, 650, 920, 1280], cols=1, sheet_zoom=2)
 
     add("tutorials", scene="tutorials_dir", frames=1200,
         extra="260 -;" + "6 down;24 -;" * 14 + "80 -;6 a;80 -;6 a;80 -",
@@ -262,11 +262,11 @@ def build_jobs(is_en: bool) -> list[dict]:
 
     add("zukan_book", scene="zukan_book", frames=1450,
         extra="60 -;6 b;60 -;6 r;60 -;6 down;20 -;6 down;20 -;6 a;90 -",
-        shots=[770, 1020, 1200, 1380], cols=2)
+        shots=[770, 1020, 1380], cols=1, sheet_zoom=2)
 
     add("zukan_char", scene="zukan_char", frames=1350,
         extra="60 -;6 r;80 -;6 b;60 -;6 down;20 -;6 a;90 -",
-        shots=[620, 1020, 1120, 1300], cols=2)
+        shots=[620, 1020, 1300], cols=1, sheet_zoom=2)
 
     add("zukan_card", scene="zukan_card", frames=1450,
         extra="60 -;6 r;80 -;6 b;60 -;6 l;60 -;6 a;90 -",
@@ -327,10 +327,11 @@ def build_jobs(is_en: bool) -> list[dict]:
                 shots=[640, 820, 1000, 1180, 1360, 1540], cols=3,
                 dialogue_crop=dcrop)
         else:
+            shots = [480, 720, 880, 1080, 1280, 1480] if ch == "ch01" else [480, 680, 880, 1080, 1280, 1480]
             add(ch, scene=ch, frames=1550,
                 vars_=v,
                 extra="200 -;" + "6 a;90 -;" * 10,
-                shots=[480, 680, 880, 1080, 1280, 1480], cols=3,
+                shots=shots, cols=3,
                 dialogue_crop=dcrop)
 
     # === 6. Movies (In-game playback + decoded frames of opening and all 18 warps) ===

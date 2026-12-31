@@ -2,12 +2,12 @@ group	wrap	line_max	shot	note
 dialogue	self	36	work/qa/marker/states/ch01.png	3 I14712 x16..232. Cap line three at 34 before the arrow at x228.
 map	none	38	work/qa/marker/states/menu_item.png	1 I31259 x20..248 on the red location strip.
 choice	none	12	work/qa/marker/travel/final.png	1 I13284 Youko's travel selector, x92..164 between the pointer and equal right margin.
-speaker	none	18	work/qa/marker/states/ch01.png	1 I41216 x16..124 inside the 130 px nameplate.
+speaker	px	18	work/qa/marker/states/ch01.png	1 I41216 x16..124 inside the 130 px nameplate.
 debug	px	33	work/qa/marker/states/debug_menu.png	1 I03388 x50..248. Battle setup uses x34. Longer JP diagnostics extend beyond the screen.
 cursor	none	2	work/qa/marker/states/debug_menu.png	1 46 x30..42 before the debug selection.
 fighter	none	14	work/qa/marker/levelup.png	1 A00006 x14..98 before the result suffix.
-battle-name	none	26	work/qa/marker/attack.png	1 B00353 x50..206 inside the centred attack banner.
-battle-Item	none	30	work/qa/marker/loot.png	1 B00217 x14..194 above the result suffix. Also 31 bytes before NUL.
+battle-name	px	26	work/qa/marker/attack.png	1 B00353 x50..206 inside the centred attack banner.
+battle-Item	px	30	work/qa/marker/loot.png	1 B00217 x14..194 above the result suffix. Also 31 bytes before NUL.
 battle-result	px	20	work/qa/marker/levelup.png	1 A00013 x98..218 after reserving 14 for a name. Item results use a separate second line.
 drop	none	16	work/qa/marker/loot.png	1 A00016 Second row after item and <br>. Keep the combined message at 50 bytes.
 default	none	8	work/qa/marker/player.png	1 I42462 Eight cells for the fallback player name in a joined result.

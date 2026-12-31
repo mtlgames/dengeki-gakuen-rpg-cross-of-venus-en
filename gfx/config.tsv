@@ -73,13 +73,13 @@ Main_Menu_Sub/mn07_00.iba	0	90,138,57,14	#181000	config_dim	Default	83,139,72,13
 Main_Menu_Sub/mn07_00.iba	0	171,139,49,13	#181000	config_dim	Custom	160,139,72,13
 Main_Menu_Sub/mn07_00.iba	0	34,163,86,13	#181000	config_gold	Restore Defaults	23,163,104,14
 Main_Menu_Sub/mn07_00.iba	0	156,163,52,13	#181000	config_gold	Done	136,163,96,14
-Main_Menu|Main_System/ac01_name.iba	0	0,1,64,14	#181000	config_name	Misao Minakami	0,0,64,16
-Main_Menu|Main_System/bd01_name.iba	0	0,1,64,14	#181000	config_name	Dokuro	0,0,64,16
-Main_Menu|Main_System/id01_name.iba	0	0,1,64,14	#181000	config_name	Index	0,0,64,16
-Main_Menu|Main_System/id09_name.iba	0	0,1,64,14	#181000	config_name	Mikoto Misaka	0,0,64,16
-Main_Menu|Main_System/is01_name.iba	0	0,1,64,14	#181000	config_name	Kana Iriya	0,0,64,16
-Main_Menu|Main_System/kt01_name.iba	0	0,1,64,14	#181000	config_name	Kino	0,0,64,16
-Main_Menu|Main_System/nh01_name.iba	0	0,1,64,14	#181000	config_name	Haruka Nogizaka	0,0,64,16
-Main_Menu/or01_name.iba	0	0,1,64,14	#181000	config_name	Dengeki	0,0,64,16
-Main_Menu|Main_System/ss01_name.iba	0	0,1,64,14	#181000	config_name	Shana	0,0,64,16
-Main_Menu|Main_System/td01_name.iba	0	0,1,64,14	#181000	config_name	Taiga Aisaka	0,0,64,16
+Main_Menu|Main_System/ac01_name.iba	0	0,1,64,14	#181000	config_name	Misao Minakami	3,0,58,16
+Main_Menu|Main_System/bd01_name.iba	0	0,1,64,14	#181000	config_name	Dokuro	3,0,58,16
+Main_Menu|Main_System/id01_name.iba	0	0,1,64,14	#181000	config_name	Index	3,0,58,16
+Main_Menu|Main_System/id09_name.iba	0	0,1,64,14	#181000	config_name	Mikoto Misaka	3,0,58,16
+Main_Menu|Main_System/is01_name.iba	0	0,1,64,14	#181000	config_name	Kana Iriya	3,0,58,16
+Main_Menu|Main_System/kt01_name.iba	0	0,1,64,14	#181000	config_name	Kino	3,0,58,16
+Main_Menu|Main_System/nh01_name.iba	0	0,1,64,14	#181000	config_name	Haruka Nogizaka	3,0,58,16
+Main_Menu/or01_name.iba	0	0,1,64,14	#181000	config_name	Dengeki	3,0,58,16
+Main_Menu|Main_System/ss01_name.iba	0	0,1,64,14	#181000	config_name	Shana	3,0,58,16
+Main_Menu|Main_System/td01_name.iba	0	0,1,64,14	#181000	config_name	Taiga Aisaka	3,0,58,16

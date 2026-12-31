@@ -544,7 +544,7 @@ I00542	Chapter_Ep01	script.ifb	0:Episode	30	0x2d3	19			data/vo_kiz_006.ahx		data
 I00543	Chapter_Ep01	script.ifb	0:Episode	31	0x2e8	95		dialogue	<SE0>シャナ　イリヤ　キノ<BR>インデックス…　彼女たちと一緒に<BR>本当に　戦うことになるなんて…	Shana, Iriya, Kino, Index... To think we'd really end up fighting alongside those girls...	text
 I00544	Chapter_Ep01	script.ifb	0:Episode	32	0x349	19			deleteShowMessage_L		data
 I00545	Chapter_Ep01	script.ifb	0:Episode	33	0x35e	15			delete_Charctor		data
-I00546	Chapter_Ep01	script.ifb	0:Episode	34	0x36f	26		dialogue	日常から　わずか５分の距離	Only five minutes away from everyday life.	text
+I00546	Chapter_Ep01	script.ifb	0:Episode	34	0x36f	26		dialogue	日常から　わずか５分の距離	Only five minutes from daily life	text
 I00547	Chapter_Ep01	script.ifb	0:Episode	35	0x38b	31			func_TALK_TALK_MESSAGE_CENTER_L		data
 I00548	Chapter_Ep01	script.ifb	0:Episode	36	0x3ac	16			data/owl3200.adx		data
 I00549	Chapter_Ep01	script.ifb	0:Episode	37	0x3be	7			playBGM		data
@@ -15579,7 +15579,7 @@ I15577	Rpg_Ep02	script.ifb	2:Map000_04	55	0x7ef	37		dialogue	<SE0>じゃあ　�
 I15578	Rpg_Ep02	script.ifb	2:Map000_04	56	0x816	10			vo_sya_039		data
 I15579	Rpg_Ep02	script.ifb	2:Map000_04	57	0x822	11			CHAR_TALK_V		data
 I15580	Rpg_Ep02	script.ifb	2:Map000_04	58	0x82f	12			Menu_Warning		data
-I15581	Rpg_Ep02	script.ifb	2:Map000_04	59	0x83d	36		dialogue	「キノの旅」の世界へ<BR>行きますか？	Go to the world of Kino's Journey?	text
+I15581	Rpg_Ep02	script.ifb	2:Map000_04	59	0x83d	36		dialogue	「キノの旅」の世界へ<BR>行きますか？	Go to the world of\n"Kino's Journey"?	text
 I15582	Rpg_Ep02	script.ifb	2:Map000_04	60	0x863	4			main		data
 I15583	Rpg_Ep02	script.ifb	2:Map000_04	61	0x869	14			m_GD_ResultAns		data
 I15584	Rpg_Ep02	script.ifb	2:Map000_04	62	0x879	7			flag_On		data
@@ -20210,7 +20210,7 @@ I20208	Rpg_Ep07	script.ifb	0:Map000_04	97	0x787	10			scene_Jump		data
 I20209	Rpg_Ep07	script.ifb	0:Map000_04	98	0x793	19			data/vo_sya_096.ahx		data
 I20210	Rpg_Ep07	script.ifb	0:Map000_04	99	0x7a8	37		dialogue	<SE0>じゃあ　行くわよ！<BR>いいわね!?	All right, let's go! Ready!?	text
 I20211	Rpg_Ep07	script.ifb	0:Map000_04	100	0x7cf	12			Menu_Warning		data
-I20212	Rpg_Ep07	script.ifb	0:Map000_04	101	0x7dd	42		dialogue	「アスラクライン」の世界へ<BR>行きますか？	Go to the world of "Asura Cryin'"?	text
+I20212	Rpg_Ep07	script.ifb	0:Map000_04	101	0x7dd	42		dialogue	「アスラクライン」の世界へ<BR>行きますか？	Go to the world of\n"Asura Cryin'"?	text
 I20213	Rpg_Ep07	script.ifb	0:Map000_04	102	0x809	4			main		data
 I20214	Rpg_Ep07	script.ifb	0:Map000_04	103	0x80f	14			m_GD_ResultAns		data
 I20215	Rpg_Ep07	script.ifb	0:Map000_04	104	0x81f	13			data/ev05.ahx		data
@@ -22155,7 +22155,7 @@ I22153	Rpg_Ep09	script.ifb	2:Map000_04	62	0xc19	20			func_TALK_WAIT_TOUCH		data
 I22154	Rpg_Ep09	script.ifb	2:Map000_04	63	0xc2f	15			delete_Charctor		data
 I22155	Rpg_Ep09	script.ifb	2:Map000_04	64	0xc40	19			deleteShowMessage_L		data
 I22156	Rpg_Ep09	script.ifb	2:Map000_04	65	0xc55	12			Menu_Warning		data
-I22157	Rpg_Ep09	script.ifb	2:Map000_04	66	0xc63	52		dialogue	「イリヤの空　ＵＦＯの夏」の<BR>世界へ　行きますか？	Go to the world of "Iriya no Sora, UFO no Natsu"?	text
+I22157	Rpg_Ep09	script.ifb	2:Map000_04	66	0xc63	52		dialogue	「イリヤの空　ＵＦＯの夏」の<BR>世界へ　行きますか？	Go to the world of\n"Iriya no Sora, UFO no Natsu"?	text
 I22158	Rpg_Ep09	script.ifb	2:Map000_04	67	0xc99	4			main		data
 I22159	Rpg_Ep09	script.ifb	2:Map000_04	68	0xc9f	14			m_GD_ResultAns		data
 I22160	Rpg_Ep09	script.ifb	2:Map000_04	69	0xcaf	13			data/ev05.ahx		data
@@ -24044,7 +24044,7 @@ I24042	Rpg_Ep11	script.ifb	1:Map000_04	81	0xcac	10			scene_Jump		data
 I24043	Rpg_Ep11	script.ifb	1:Map000_04	82	0xcb8	37		dialogue	<SE0>じゃあ　行くわよ！<BR>いいわね!?	All right, let's go! Ready!?	text
 I24044	Rpg_Ep11	script.ifb	1:Map000_04	83	0xcdf	10			vo_sya_143		data
 I24045	Rpg_Ep11	script.ifb	1:Map000_04	84	0xceb	12			Menu_Warning		data
-I24046	Rpg_Ep11	script.ifb	1:Map000_04	85	0xcf9	36		dialogue	「キノの旅」の世界へ<BR>行きますか？	Go to the world of Kino's Journey?	text
+I24046	Rpg_Ep11	script.ifb	1:Map000_04	85	0xcf9	36		dialogue	「キノの旅」の世界へ<BR>行きますか？	Go to the world of\n"Kino's Journey"?	text
 I24047	Rpg_Ep11	script.ifb	1:Map000_04	86	0xd1f	4			main		data
 I24048	Rpg_Ep11	script.ifb	1:Map000_04	87	0xd25	14			m_GD_ResultAns		data
 I24049	Rpg_Ep11	script.ifb	1:Map000_04	88	0xd35	13			data/ev05.ahx		data
@@ -29154,7 +29154,7 @@ I29152	Rpg_Ep16	script.ifb	2:Map016_00	29	0x3b53	15			getOnceInstance		data
 I29153	Rpg_Ep16	script.ifb	2:Map016_00	30	0x3b64	12			m_GD_RpgMenu		data
 I29154	Rpg_Ep16	script.ifb	2:Map016_00	31	0x3b72	4			show		data
 I29155	Rpg_Ep16	script.ifb	2:Map016_00	32	0x3b78	13			m_GD_Dokuhaku		data
-I29156	Rpg_Ep16	script.ifb	2:Map016_00	33	0x3b87	24		dialogue	１６章　絶夢の居城　墓地	Chapter 16: Zetsumu's Castle - Cemetery	text
+I29156	Rpg_Ep16	script.ifb	2:Map016_00	33	0x3b87	24		dialogue	１６章　絶夢の居城　墓地	Chapter 16 Zetsumu's Castle Cemetery	text
 I29157	Rpg_Ep16	script.ifb	2:Map016_00	34	0x3ba1	13			m_GD_MapTitle		data
 I29158	Rpg_Ep16	script.ifb	2:Map016_00	35	0x3bb0	9			set_title		data
 I29159	Rpg_Ep16	script.ifb	2:Map016_00	36	0x3bbb	8			flag_Off		data
@@ -30946,7 +30946,7 @@ I30944	Rpg_Ep17	script.ifb	0:Map017_01	113	0xae2	48		dialogue	この近辺の　
 I30945	Rpg_Ep17	script.ifb	0:Map017_01	114	0xb14	102		dialogue	わっちは　神と呼ばれて　長いこと<BR>この土地に　縛られていたがよ<BR>神なんてほど偉いもんじゃありんせん	Long have I been called a god and bound to this land, but I'm nothing so grand as that.	text
 I30946	Rpg_Ep17	script.ifb	0:Map017_01	115	0xb7c	38		dialogue	わっちゃあ　ホロ以外の<BR>何者でもない	I am Holo, and naught else.	text
 I30947	Rpg_Ep17	script.ifb	0:Map017_01	116	0xba4	14			bgImage_Delete		data
-I30948	Rpg_Ep17	script.ifb	0:Map017_01	117	0xbb4	40		dialogue	ふたりの　出逢うシーンが<BR>見えたはずよ	You should've seen how those two met.	text
+I30948	Rpg_Ep17	script.ifb	0:Map017_01	117	0xbb4	40		dialogue	ふたりの　出逢うシーンが<BR>見えたはずよ	You must have seen the moment those two first met.	text
 I30949	Rpg_Ep17	script.ifb	0:Map017_01	118	0xbde	64		dialogue	いきなりだったから<BR>ちょっと　カゲキな感じで<BR>驚いたけどね…	It came out of nowhere, and it was kinda racy, so it caught me off guard...	text
 I30950	Rpg_Ep17	script.ifb	0:Map017_01	119	0xc20	22			syujinkou_komari_kaiwa		data
 I30951	Rpg_Ep17	script.ifb	0:Map017_01	120	0xc38	52		dialogue	でも　あれが　この世界のカギになる<BR>シーンなんだな	But that scene's the key to this world, huh?	text
@@ -31046,7 +31046,7 @@ I31044	Rpg_Ep17	script.ifb	1:Map017_02	76	0x20f0	96		dialogue	あそこは名目
 I31045	Rpg_Ep17	script.ifb	1:Map017_02	77	0x2152	30			func_TALK_TALK_MESSAGE_L_ALPHA		data
 I31046	Rpg_Ep17	script.ifb	1:Map017_02	78	0x2172	106		dialogue	……それに　メンバー以外の人間を<BR>ボディガードにつけて　あの酒のことを<BR>知られたら　厄介ですからな……	...Moreover, should an outsider hired as a bodyguard learn of that liquor, it would be awkward...	text
 I31047	Rpg_Ep17	script.ifb	1:Map017_02	79	0x21de	44		dialogue	エニス<BR>車で　酒とバーンズを<BR>迎えに行け	Ennis. Take the car and fetch the liquor and Barnes.	text
-I31048	Rpg_Ep17	script.ifb	1:Map017_02	80	0x220c	4		dialogue	はい	Yes	text
+I31048	Rpg_Ep17	script.ifb	1:Map017_02	80	0x220c	4		dialogue	はい	Yes.	text
 I31049	Rpg_Ep17	script.ifb	1:Map017_02	81	0x2212	66		dialogue	それとな<BR>もしバーンズが　１滴でも<BR>手を出したりしていたら……	And one more thing. If Barnes has touched so much as a single drop...	text
 I31050	Rpg_Ep17	script.ifb	1:Map017_02	82	0x2256	86		dialogue	構う事はない　殺しておけ<BR>それと　保存にしくじって<BR>酒をダメにしていた場合も　殺せ	Don't hesitate. Kill him. And if he stored the liquor badly and ruined it, kill him then too.	text
 I31051	Rpg_Ep17	script.ifb	1:Map017_02	83	0x22ae	16		dialogue	……了解しました	...Understood.	text
@@ -31215,7 +31215,7 @@ I31213	Rpg_Ep17	script.ifb	2:Map017_03	98	0x4455	50		dialogue	………………
 I31214	Rpg_Ep17	script.ifb	2:Map017_03	99	0x4489	6		dialogue	ようこ	Yoko.	text
 I31215	Rpg_Ep17	script.ifb	2:Map017_03	100	0x4491	80		dialogue	ほう　いっちょまえに<BR>人間らしい名前　持ってるんだな<BR>よし　いいか？　ようこ	Oho, you've got a proper human name and everything. All right, listen up, Yoko.	text
 I31216	Rpg_Ep17	script.ifb	2:Map017_03	101	0x44e3	84		dialogue	俺様は　川平啓太　分かってると<BR>思うが　お前の　ご主人様だ<BR>以後　啓太様と呼べ！	I'm the great Keita Kawahira! As you know, I'm your master. From now on, call me Keita-sama!	text
-I31217	Rpg_Ep17	script.ifb	2:Map017_03	102	0x4539	4		dialogue	はい	Yes	text
+I31217	Rpg_Ep17	script.ifb	2:Map017_03	102	0x4539	4		dialogue	はい	Yes.	text
 I31218	Rpg_Ep17	script.ifb	2:Map017_03	103	0x453f	78		dialogue	え…　えっと　俺が<BR>この笛を吹いたら　どこにいても<BR>ちゃんと　くるんだぞ？	U-um... When I blow this whistle, you come to me, no matter where you are, okay?	text
 I31219	Rpg_Ep17	script.ifb	2:Map017_03	104	0x458f	56		dialogue	そ…　それから<BR>俺の言うことは<BR>何でも　聞くんだぞ？	A-and also... you do anything I say, okay?	text
 I31220	Rpg_Ep17	script.ifb	2:Map017_03	105	0x45c9	84		dialogue	はい　何でもしますから<BR>どうか　ようこを　末永く<BR>可愛がってくださいね　ケイタ様	Yes, Yoko will do anything. So please cherish her for ever and ever, Keita-sama.	text

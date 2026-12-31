@@ -40,9 +40,12 @@ def export_all() -> tuple[int, int]:
         sid = row["id"]
         strings_lines.append(f"{sid}\t{hex_id(sid)}")
         n_strings += 1
+        if box == "banner":
+            continue
         jp = marker.visible(row["jp"]).replace("\n", r"\n").replace("\t", " ")
         en_raw = row["en"] or row["jp"]
-        en = marker.visible(en_raw).replace("\n", r"\n").replace("\t", " ")
+        en_wrapped = "\n".join(entext.wrap(box, en_raw)) if row["en"] else en_raw
+        en = marker.visible(en_wrapped).replace("\n", r"\n").replace("\t", " ")
         text_lines.append(f"{sid}\t{box}\t{jp}\t{en}")
     (build_dir / "strings.tsv").write_text("\n".join(strings_lines) + "\n", encoding="utf-8")
     (build_dir / "text.tsv").write_text("\n".join(text_lines) + "\n", encoding="utf-8")
