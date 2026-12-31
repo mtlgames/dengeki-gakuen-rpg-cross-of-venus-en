@@ -2122,7 +2122,7 @@ I02120	Chapter_Ep10	script.ifb	0:Episode	107	0x931	16		dialogue	……………�
 I02121	Chapter_Ep10	script.ifb	0:Episode	108	0x943	5			ikari		data
 I02122	Chapter_Ep10	script.ifb	0:Episode	109	0x94a	26		dialogue	くさいの　いやあああああ！	Nooooooo! I hate that smeeeeell!	text
 I02123	Chapter_Ep10	script.ifb	0:Episode	110	0x966	7			tukkomi		data
-I02124	Chapter_Ep10	script.ifb	0:Episode	111	0x96f	62		dialogue	ああもう　騒ぐなよ！<BR>あの魔法使いに<BR>逃げられちゃうだろ！	Oh, for crying out loud, pipe down! That wizard's gonna get away!	text
+I02124	Chapter_Ep10	script.ifb	0:Episode	111	0x96f	62		dialogue	ああもう　騒ぐなよ！<BR>あの魔法使いに<BR>逃げられちゃうだろ！	Oh, for crying out loud, pipe down! That sorcerer's gonna get away!	text
 I02125	Chapter_Ep10	script.ifb	0:Episode	112	0x9af	7			odoroki		data
 I02126	Chapter_Ep10	script.ifb	0:Episode	113	0x9b8	50		dialogue	ばぼ　ばぼぶぶばびば<BR>どごべ　びっばんばぼぶべ？	Where do you thigk thad sorcerer wedt?	text
 I02127	Chapter_Ep10	script.ifb	0:Episode	114	0x9ec	12		dialogue	ばばびばべん	I'b afraid I dod't dow.	text
@@ -2137,11 +2137,11 @@ I02135	Chapter_Ep10	script.ifb	0:Episode	122	0xb09	66		dialogue	下水道に　�
 I02136	Chapter_Ep10	script.ifb	0:Episode	123	0xb4d	60		dialogue	下水道に　逃げ込むから<BR>悪いヤツっていうのは<BR>ちょっと…	I dunno if running into a sewer is what makes him a bad guy...	text
 I02137	Chapter_Ep10	script.ifb	0:Episode	124	0xb8b	40		dialogue	見失う前に　ステイルを<BR>追いかけるわよ	We're going after Stiyl before we lose sight of him.	text
 I02138	Chapter_Ep10	script.ifb	0:Episode	125	0xbb5	28		dialogue	なんだか<BR>妙なフンイキね…	Something feels off about this place...	text
-I02139	Chapter_Ep10	script.ifb	0:Episode	126	0xbd3	84		dialogue	あの魔法使いが　なにかワナを<BR>仕掛けたのかもしれません<BR>気をつけて　進みましょう	That wizard may have set some kind of trap. Let's proceed with care.	text
+I02139	Chapter_Ep10	script.ifb	0:Episode	126	0xbd3	84		dialogue	あの魔法使いが　なにかワナを<BR>仕掛けたのかもしれません<BR>気をつけて　進みましょう	That sorcerer may have set some kind of trap. Let's proceed with care.	text
 I02140	Chapter_Ep10	script.ifb	0:Episode	127	0xc29	88		dialogue	これだけ　景色が変わらないと<BR>同じところを　ぐるぐると<BR>まわっている気分になります…	With the scenery never changing, I feel as if we're going around and around in circles...	text
 I02141	Chapter_Ep10	script.ifb	0:Episode	128	0xc83	44		dialogue	学生寮は　似たような建物<BR>ばっかりだからね	That's because all the dorms look alike.	text
 I02142	Chapter_Ep10	script.ifb	0:Episode	129	0xcb1	62		dialogue	ホント<BR>ワケわかんなくなるわね<BR>なんか　イライラしてきた…	Seriously, it's making my head spin. Ugh, I'm starting to get annoyed...	text
-I02143	Chapter_Ep10	script.ifb	0:Episode	130	0xcf1	58		dialogue	ともかく　ここを出て<BR>あの魔法使いを<BR>追いかけましょう	In any case, let's get out of here and go after that wizard.	text
+I02143	Chapter_Ep10	script.ifb	0:Episode	130	0xcf1	58		dialogue	ともかく　ここを出て<BR>あの魔法使いを<BR>追いかけましょう	In any case, let's get out of here and go after that sorcerer.	text
 I02144	Chapter_Ep10	script.ifb	0:Episode	131	0xd2d	80		dialogue	封絶の間は　静かですね<BR>まるで世界が　ここだけ<BR>切り取られてしまったようです	It's so quiet during a Fuzetsu. As if this one spot had been cut out of the world.	text
 I02145	Chapter_Ep10	script.ifb	0:Episode	132	0xd7f	7			rsinken		data
 I02146	Chapter_Ep10	script.ifb	0:Episode	133	0xd88	74		dialogue	世界の一部を　切り取る…<BR>封絶の説明としては<BR>かなり　わかりやすいわね	Cutting out a piece of the world... As explanations of a Fuzetsu go, that's pretty clear.	text
@@ -9862,7 +9862,7 @@ I09860	Main_Menu	script.ifb	14:Menu_SaveLoad	69	0x991a	11			getKeyState		data
 I09861	Main_Menu	script.ifb	14:Menu_SaveLoad	70	0x9927	9			se_cancel		data
 I09862	Main_Menu	script.ifb	14:Menu_SaveLoad	71	0x9932	9			se_accept		data
 I09863	Main_Menu	script.ifb	14:Menu_SaveLoad	72	0x993d	12			Menu_Warning		data
-I09864	Main_Menu	script.ifb	14:Menu_SaveLoad	73	0x994b	8		Menu_SaveLoad	スロット	Slot	text
+I09864	Main_Menu	script.ifb	14:Menu_SaveLoad	73	0x994b	8		Menu_SaveLoad	スロット	Slot 	text
 I09865	Main_Menu	script.ifb	14:Menu_SaveLoad	74	0x9955	18		Menu_SaveLoad	をロードしますか？	: load this data?	text
 I09866	Main_Menu	script.ifb	14:Menu_SaveLoad	75	0x9969	8			loadData		data
 I09867	Main_Menu	script.ifb	14:Menu_SaveLoad	76	0x9973	19			load data return = 		data
@@ -23384,7 +23384,7 @@ I23382	Rpg_Ep10	script.ifb	0:Map000_04	90	0x6be	39		dialogue	<SE0>どうした�
 I23383	Rpg_Ep10	script.ifb	0:Map000_04	91	0x6e7	10			vo_kiz_121		data
 I23384	Rpg_Ep10	script.ifb	0:Map000_04	92	0x6f3	79		dialogue	<SE0>「とある魔術の禁書目録」<BR>インデックスの　世界のことは<BR>覚えてるよね？	"A Certain Magical Index." You remember Index's world, right?	text
 I23385	Rpg_Ep10	script.ifb	0:Map000_04	93	0x744	10			vo_kiz_118		data
-I23386	Rpg_Ep10	script.ifb	0:Map000_04	94	0x750	105		dialogue	<SE0>たしか前は　火を使う魔法使いが<BR>出てきて　危なかったんだよな<BR>…で　今度は　なにすればいいんだ？	That fire wizard showed up last time, and it got pretty hairy. ...So what's the job now?	text
+I23386	Rpg_Ep10	script.ifb	0:Map000_04	94	0x750	105		dialogue	<SE0>たしか前は　火を使う魔法使いが<BR>出てきて　危なかったんだよな<BR>…で　今度は　なにすればいいんだ？	That fire sorcerer showed up last time, and it got pretty hairy. ...So what's the job now?	text
 I23387	Rpg_Ep10	script.ifb	0:Map000_04	95	0x7bb	7			tokuige		data
 I23388	Rpg_Ep10	script.ifb	0:Map000_04	96	0x7c4	55		dialogue	<SE0>その炎の魔術師<BR>ステイル＝マグヌスの命を　守るの	You're going to protect that fire sorcerer's life. Stiyl Magnus.	text
 I23389	Rpg_Ep10	script.ifb	0:Map000_04	97	0x7fd	10			vo_kiz_119		data
@@ -23486,7 +23486,7 @@ I23484	Rpg_Ep10	script.ifb	1:Map010_00	59	0x1dc5	25			func_TALK_TALK_MESSAGE_L2	
 I23485	Rpg_Ep10	script.ifb	1:Map010_00	60	0x1de0	20			func_TALK_WAIT_TOUCH		data
 I23486	Rpg_Ep10	script.ifb	1:Map010_00	61	0x1df6	10			OBJ_DELETE		data
 I23487	Rpg_Ep10	script.ifb	1:Map010_00	62	0x1e02	13			CAMERA_DELETE		data
-I23488	Rpg_Ep10	script.ifb	1:Map010_00	63	0x1e11	74		dialogue	あッ　あいつ！<BR>たしか　火を使う魔法使い<BR>でも　やっつけたはずなのに…	Ah, it's him! That fire wizard! But I thought we already beat him...	text
+I23488	Rpg_Ep10	script.ifb	1:Map010_00	63	0x1e11	74		dialogue	あッ　あいつ！<BR>たしか　火を使う魔法使い<BR>でも　やっつけたはずなのに…	Ah, it's him! That fire sorcerer! But I thought we already beat him...	text
 I23489	Rpg_Ep10	script.ifb	1:Map010_00	64	0x1e5d	10			CHAR_TALK2		data
 I23490	Rpg_Ep10	script.ifb	1:Map010_00	65	0x1e69	54		dialogue	また　なにか<BR>仕掛けるつもりかもしれない<BR>追うわよ	He may be up to something again. After him!	text
 I23491	Rpg_Ep10	script.ifb	1:Map010_00	66	0x1ea1	40		dialogue	どこへ　行くの？<BR>ステイルを　追うわよ	Where are you going? We're going after Stiyl.	text
@@ -23595,7 +23595,7 @@ I23593	Rpg_Ep10	script.ifb	3:Map010_02	68	0x2b14	7			EV_1002		data
 I23594	Rpg_Ep10	script.ifb	3:Map010_02	69	0x2b1d	10			scene_Jump		data
 I23595	Rpg_Ep10	script.ifb	3:Map010_02	70	0x2b29	9			MAPCHANGE		data
 I23596	Rpg_Ep10	script.ifb	3:Map010_02	71	0x2b34	6			komari		data
-I23597	Rpg_Ep10	script.ifb	3:Map010_02	72	0x2b3c	44		dialogue	いったい　あの魔法使い<BR>どこ行ったんだ…？	Where the heck did that wizard go...?	text
+I23597	Rpg_Ep10	script.ifb	3:Map010_02	72	0x2b3c	44		dialogue	いったい　あの魔法使い<BR>どこ行ったんだ…？	Where the heck did that sorcerer go...?	text
 I23598	Rpg_Ep10	script.ifb	3:Map010_02	73	0x2b6a	10			CHAR_TALK2		data
 I23599	Rpg_Ep10	script.ifb	3:Map010_02	74	0x2b76	6			sinken		data
 I23600	Rpg_Ep10	script.ifb	3:Map010_02	75	0x2b7e	22		dialogue	あッ！　見て　あそこ！	Ah! Look, over there!	text
@@ -23689,7 +23689,7 @@ I23687	Rpg_Ep10	script.ifb	4:Map010_03	13	0x3f7e	9			CHAR_TALK		data
 I23688	Rpg_Ep10	script.ifb	4:Map010_03	14	0x3f89	6			sinken		data
 I23689	Rpg_Ep10	script.ifb	4:Map010_03	15	0x3f91	76		dialogue	？？？　なんか　ここ<BR>おかしな　フンイキだな<BR>見た目は　普通なんだけど…	Huh? Something feels weird about this place. It looks normal enough, but...	text
 I23690	Rpg_Ep10	script.ifb	4:Map010_03	16	0x3fdf	10			CHAR_TALK2		data
-I23691	Rpg_Ep10	script.ifb	4:Map010_03	17	0x3feb	86		dialogue	あの魔法使いが　なにかワナを<BR>仕掛けたのかもしれませんね<BR>気をつけて　進みましょう	That wizard may have set some kind of trap. Let's proceed with care.	text
+I23691	Rpg_Ep10	script.ifb	4:Map010_03	17	0x3feb	86		dialogue	あの魔法使いが　なにかワナを<BR>仕掛けたのかもしれませんね<BR>気をつけて　進みましょう	That sorcerer may have set some kind of trap. Let's proceed with care.	text
 I23692	Rpg_Ep10	script.ifb	4:Map010_03	18	0x4043	12			EVENT_CANCEL		data
 I23693	Rpg_Ep10	script.ifb	5:Map010_04	0	0x4132	16			Common_Map010_04		data
 I23694	Rpg_Ep10	script.ifb	5:Map010_04	1	0x4144	3			RPG		data

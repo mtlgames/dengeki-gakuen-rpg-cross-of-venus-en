@@ -378,6 +378,7 @@ local SCENES = {
   novel_reader   = { boot = "Gakuen_Tanpen", ev_int = 0, setup = unlock_all },
   novel_menu     = { boot = "Gakuen_Tanpen", ev_int = 0, setup = unlock_all, queue = function() wait(150); tap("right", 1, 40) end },
   tutorials      = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(1, 2); wait(120); tap("a", 1, 60); tap("down", 1, 16); tap("a", 1, 90); tap("a", 1, 40) end },
+  tutorials_dir  = { boot = "Gakuen_Tutorial", setup = unlock_all },
   shop_item      = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(3, 0) end },
   shop_card      = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(3, 1) end },
   casino         = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(2, 4) end },
@@ -399,6 +400,8 @@ local SCENES = {
   -- === Maps (field) ===
   map_school     = { boot = "DebugMenu", queue = function() queue_map(0, 0) end },
   map_ch01       = { boot = "DebugMenu", queue = function() queue_map(0, 1) end },
+  map_ch07       = { boot = "DebugMenu", queue = function() queue_map(1, 2) end },
+  movie_viewer   = { boot = "DebugMenu", queue = function() queue_debug_pick(1, 1) end },
 
   -- === All 16 Main Chapters + 3 S-Chapters ===
   ch01           = { boot = "DebugMenu", queue = function() queue_chapter(0, 0) end },
@@ -532,6 +535,27 @@ L.on_frame(function(n)
       L.press(key, tonumber(count))
     end
     EXTRA = nil
+  end
+  -- Chapter 7 password door helper: once on Map007_00 (after MAPSelectStart), set flags 700, 750, 753
+  -- so Map007_01::Initialize registers PASSWORD at (8, 22), then teleport to (9, 22) facing left.
+  if CH7_DOOR and fields ~= 0 then
+    local sys = get_scene_info(fields)
+    if sys == "Walk" and gd_int(fields, GD_MAP_ID) == 7 and gd_int(fields, GD_AREA_ID) == 0 and not ch7_flags_set then
+      set_gd_flag_bit(fields, 700)
+      set_gd_flag_bit(fields, 750)
+      set_gd_flag_bit(fields, 753)
+      ch7_flags_set = true
+      L.log("CH7_FLAGS_SET frame " .. n)
+    end
+    if sys == "Walk" and gd_int(fields, GD_MAP_ID) == 7 and gd_int(fields, GD_AREA_ID) == 1 and not ch7_teleported then
+      set_gd_int(fields, 4, 8)
+      set_gd_int(fields, 5, 22)
+      set_gd_int(fields, 6, 1)
+      set_gd_int(fields, 7, 8*16)
+      set_gd_int(fields, 8, 22*16)
+      ch7_teleported = true
+      L.log("CH7_DOOR_TELEPORT frame " .. n)
+    end
   end
   -- Ten-byte CardStatus records observed before/after buying two cards.
   if CARDS and n == 200 then

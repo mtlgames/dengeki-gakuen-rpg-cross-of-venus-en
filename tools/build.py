@@ -110,6 +110,9 @@ def main():
     output = ROOT / "build/identity.nds" if args.identity else OUTPUT
     output.parent.mkdir(exist_ok=True)
     output.write_bytes(image)
+    if not args.identity:
+        import qa_export
+        qa_export.export_all()
     print(f"{output.relative_to(ROOT)} {'identical, ' if args.identity else ''}{len(image)} bytes, "
           f"SHA-1 {hashlib.sha1(image).hexdigest()} ({time.monotonic()-start:.1f}s)")
 

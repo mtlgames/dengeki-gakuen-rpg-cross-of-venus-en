@@ -130,11 +130,14 @@ def suggestions(report):
 
 
 def main():
+    global AGENT
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=("export", "run", "status", "fixes", "polish"))
     ap.add_argument("file", nargs="?", type=Path)
     ap.add_argument("--jobs", type=int, default=6)
+    ap.add_argument("--agent", default=AGENT)
     args = ap.parse_args()
+    AGENT = args.agent
     if args.command == "export":
         return export()
     if args.command == "polish":
