@@ -14,8 +14,9 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-31 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
 | D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | `codex` through the skill's `review_agent.py` (harness setting; it wins over any other entry here). |
-| D9 | 2026-12-31 | Publishing | - | No GitHub release and no change to the repo's visibility: the run ends at a built and verified release zip. |
+| D9 | 2026-12-31 | Publishing | - | (Replaced by D11.) No GitHub release and no change to the repo's visibility: the run ends at a built and verified release zip. |
 | D10 | 2026-12-31 | Phase handoff | local checkpoint or push | The unattended harness explicitly requests a commit and push to main at the phase boundary. D9 remains in force. |
+| D11 | 2027-01-01 | Publishing v1.0 | - | The owner asked to publish and then clean up: the repo goes public with a GitHub release `v1.0`, then `clean.py` frees the disk. Replaces D9. |
 
 ## Defaults chosen while translating
 
